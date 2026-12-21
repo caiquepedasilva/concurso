@@ -1,0 +1,10 @@
+{
+  "fonte": "docs/fase_7_8_9_estrategia.md — Relatório 9",
+  "lacunas": [
+    { "id": 1, "titulo": "Definição de cargo na PC-TO", "texto": "Os 3 editais já foram publicados (17–18/12/2026), mas o cargo a disputar ainda não foi escolhido (Delegado já descartado; falta decidir entre Oficial Investigador em 25/04/2027 e Perito Oficial em 18/04/2027)." },
+    { "id": 2, "titulo": "PRF Policial, PRF Administrativo e INSS Técnico sem edital", "texto": "Há apenas pedidos no MGI (PRF: 269 policiais + 264 administrativos; INSS: ~8.500 a 10 mil vagas). Sem banca definida nem confirmação de edital próprio vs. CPNU." },
+    { "id": 3, "titulo": "Edital de 2014 do PRF Administrativo defasado", "texto": "A referência (FUNCAB 2014) tem mais de 12 anos; disciplinas, pesos e banca podem mudar completamente." },
+    { "id": 4, "titulo": "Bancos de questões fechados", "texto": "Qconcursos, TEC Concursos e Gran Questões exigem login/assinatura; não foram extraídas estatísticas de incidência por subassunto desses portais." },
+    { "id": 5, "titulo": "Histórico individual do candidato", "texto": "Não havia registro de acertos/erros por disciplina. Este sistema passa a registrá-los (simulados e caderno de erros), apenas no navegador.", "enderecada": true }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "fonte": "docs/fase_7_8_9_estrategia.md — Relatório 7",
+  "criterios": [
+    "Presença nos editais analisados",
+    "Peso/quantidade oficial de itens nas provas",
+    "Grau de compartilhamento entre os concursos",
+    "Atualidade legislativa",
+    "Curva de dificuldade de aprendizagem"
+  ],
+  "aviso": "Alta prioridade indica maior retorno estratégico na preparação simultânea, não garantia de cobrança idêntica em editais futuros ainda não publicados.",
+  "itens": [
+    { "id": "p-portugues", "nivel": "ALTA", "titulo": "Língua Portuguesa", "disciplinas": ["portugues"], "justificativa": "Presente nos 4 concursos; maior peso isolado no Bloco I da PRF Policial (~18 itens), INSS P1 (~15 itens) e PRF Adm (peso 2 = 24/90 pts). O padrão Cebraspe exige treino contínuo de reescrita e interpretação." },
+    { "id": "p-constitucional", "nivel": "ALTA", "titulo": "Direito Constitucional (núcleo comum)", "disciplinas": ["constitucional"], "justificativa": "Direitos Fundamentais + Administração Pública (arts. 37–41); presente nos 4 concursos; base estruturante das demais disciplinas jurídicas." },
+    { "id": "p-administrativo", "nivel": "ALTA", "titulo": "Direito Administrativo + Lei nº 8.112/90", "disciplinas": ["administrativo"], "justificativa": "Presente nos 4 concursos; exige atenção às atualizações da Lei nº 14.133/2021 e da Lei nº 14.230/2021." },
+    { "id": "p-previdenciario", "nivel": "ALTA", "titulo": "Direito Previdenciário / Seguridade Social", "disciplinas": ["previdenciario"], "justificativa": "~58% da prova do INSS Técnico (70 de 120 itens) e alta complexidade normativa (EC 103/2019, Dec. 3.048/99, Leis 8.212/91, 8.213/91 e 8.742/93)." },
+    { "id": "p-transito", "nivel": "ALTA", "titulo": "Legislação de Trânsito (CTB e CONTRAN)", "disciplinas": ["transito"], "justificativa": "25% da prova da PRF Policial (30 itens + mínimo eliminatório de 10 pts) e normas alteradas após 2021 (Res. 969/22, 985/22, 1.031/26)." },
+    { "id": "p-penal", "nivel": "ALTA", "titulo": "Direito Penal e Processual Penal (parte comum)", "disciplinas": ["penal", "processual-penal"], "justificativa": "Compartilhados entre dois concursos policiais, com destaque para a PC-TO, cujo edital Cebraspe é o mais iminente." },
+
+    { "id": "p-etica", "nivel": "MÉDIA", "titulo": "Ética no Serviço Público", "disciplinas": ["etica"], "justificativa": "Presente nos 3 concursos federais; conteúdo curto e de alto retorno por hora estudada." },
+    { "id": "p-informatica", "nivel": "MÉDIA", "titulo": "Informática", "disciplinas": ["informatica"], "justificativa": "Presente em PRF Policial, PRF Adm, INSS e peso nº 1 no PC-TO Oficial Investigador (17/80 questões); 5/100 no Delegado." },
+    { "id": "p-rlm", "nivel": "MÉDIA", "titulo": "Raciocínio Lógico-Matemático e Estatística", "disciplinas": ["rlm", "estatistica"], "justificativa": "Núcleo comum nos 3 federais e 15 questões somadas (10 RLM + 5 Estatística) no PC-TO Oficial Investigador." },
+    { "id": "p-leg-especial", "nivel": "MÉDIA", "titulo": "Legislação Penal Especial e Direitos Humanos", "disciplinas": ["leg-especial", "direitos-humanos"], "justificativa": "PRF Policial + PC-TO; alto volume de leis extravagantes, com estudo contínuo por blocos." },
+    { "id": "p-pcto-regional", "nivel": "MÉDIA", "titulo": "História/Geografia do TO, Legislação Estadual e Contabilidade Geral", "disciplinas": ["conhecimentos-to", "leg-estadual-to", "contabilidade"], "justificativa": "Específicas da PC-TO, mas urgentes: provas em 18 e 25 de abril de 2027." },
+
+    { "id": "p-adm-arq", "nivel": "BAIXA", "titulo": "Administração e Arquivologia (PRF Administrativo)", "disciplinas": ["administracao", "arquivologia", "leg-prf"], "justificativa": "Exclusivas de um edital de 2014 ainda sem autorização; manter em dose de manutenção ou acelerar após autorização." },
+    { "id": "p-fisica-geo", "nivel": "BAIXA", "titulo": "Física, Geopolítica e Língua Estrangeira (PRF Policial)", "disciplinas": ["fisica", "geopolitica", "lingua-estrangeira"], "justificativa": "Exclusivas da PRF Policial (5 a 8 itens cada); entram gradualmente ou após consolidar o núcleo comum + Trânsito." },
+    { "id": "p-exclusivas", "nivel": "BAIXA", "titulo": "Disciplinas exclusivas de Delegado e específicas de Perito", "disciplinas": ["criminologia", "civil", "empresarial", "tributario", "ambiental", "medicina-legal", "perito-especifico"], "justificativa": "Dependem da escolha do cargo na PC-TO; não devem consumir carga horária pesada antes dessa definição." }
+  ],
+  "ajustesPorFoco": {
+    "pcto-oficial": {
+      "fonte": "docs/fase_7_8_9_estrategia.md — Relatório 7 (Informática 'sobe de importância') e Relatório 8 (plano provisório PC-TO)",
+      "nivel": { "p-informatica": "ALTA", "p-rlm": "ALTA", "p-pcto-regional": "ALTA" },
+      "nota": "Para Oficial Investigador, reforçar Informática (17/80), Matemática/RLM + Estatística (15/80), Contabilidade Geral (5) e História/Geografia do TO (4)."
+    },
+    "pcto-delegado": {
+      "fonte": "docs/fase_7_8_9_estrategia.md — Relatório 8 (plano provisório PC-TO)",
+      "nivel": { "p-exclusivas": "ALTA", "p-pcto-regional": "ALTA" },
+      "nota": "Delegado exige redefinição profunda de carga horária: Penal (25 q.) + Processual Penal (15 q.), peça, prova oral e matérias exclusivas."
+    },
+    "pcto-perito": {
+      "fonte": "docs/fase_7_8_9_estrategia.md — Relatório 8 (plano provisório PC-TO)",
+      "nivel": { "p-exclusivas": "ALTA" },
+      "nota": "Para Perito, confirme se sua graduação está entre as 9 áreas do edital e reserve carga expressiva para os Conhecimentos Específicos da área."
+    }
+  }
+}

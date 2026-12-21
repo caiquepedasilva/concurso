@@ -1,0 +1,85 @@
+{
+  "dataReferencia": "2026-12-21",
+  "fonteGeral": "docs/fase_1_diagnostico.md; docs/fase_2_editais.md",
+  "provas": [
+    { "data": "2027-04-18", "rotulo": "PC-TO — Delegado e Perito Oficial", "cargos": ["pcto-perito", "pcto-delegado"] },
+    { "data": "2027-04-25", "rotulo": "PC-TO — Oficial Investigador", "cargos": ["pcto-oficial"] }
+  ],
+  "concursos": [
+    {
+      "id": "prf-policial",
+      "nome": "PRF Policial",
+      "orgao": "PRF",
+      "cargo": "Policial Rodoviário Federal",
+      "banca": "Cebraspe",
+      "ultimoEdital": "Edital nº 1/2021 (18/01/2021)",
+      "situacao": "Validade encerrada em ago/2026. MP nº 1.405/2026 criou 1.000 cargos; pedido de 269 vagas no MGI (mai/2026). Sem autorização, banca ou edital.",
+      "status": "incerto",
+      "formato": { "tipo": "CE", "descricao": "120 itens Certo/Errado + discursiva + etapas físicas, médicas e psicológicas", "itens": 120, "acerto": 1, "erro": -1, "branco": 0 },
+      "estrutura": "Bloco I: 55 itens (mín. 15,00 pts); Bloco II: 30 itens (mín. 10,00 pts); Bloco III: 35 itens (mín. 10,00 pts); mínimo global 50,00 pts",
+      "fonte": "docs/fase_1_diagnostico.md §2.1; docs/fase_3_bancas.md §1.C"
+    },
+    {
+      "id": "prf-adm",
+      "nome": "PRF Administrativo",
+      "orgao": "PRF",
+      "cargo": "Agente Administrativo",
+      "banca": "FUNCAB (2014)",
+      "ultimoEdital": "Edital nº 01/2014 (DOU 08/04/2014)",
+      "situacao": "Sem concurso desde 2014. Pedido de 264 vagas no MGI (mai/2026). Sem autorização, banca ou edital; o formato de 2014 pode não se repetir.",
+      "status": "incerto",
+      "formato": { "tipo": "ME", "descricao": "60 questões de múltipla escolha (A–E), 90 pontos, mínimo de 30% (27 pts)", "itens": 60, "acerto": 1, "erro": 0, "branco": 0 },
+      "estrutura": "Conhecimentos básicos: 24 questões (36 pts). Específicos: 36 questões (54 pts, peso 1,5 cada)",
+      "fonte": "docs/fase_1_diagnostico.md §2.2; docs/fase_3_bancas.md §2"
+    },
+    {
+      "id": "inss-tecnico",
+      "nome": "INSS — Técnico do Seguro Social",
+      "orgao": "INSS",
+      "cargo": "Técnico do Seguro Social",
+      "banca": "Cebraspe",
+      "ultimoEdital": "Edital nº 1/2022 (12/09/2022)",
+      "situacao": "Validade encerrada em 04/05/2025. Pedidos no MGI (~10 mil vagas entre Técnico e Analista), sem autorização, banca ou edital para Técnico.",
+      "status": "incerto",
+      "formato": { "tipo": "CE", "descricao": "120 itens Certo/Errado (P1: 50 básicos; P2: 70 específicos) + Curso de Formação", "itens": 120, "acerto": 1, "erro": -1, "branco": 0 },
+      "estrutura": "P1: 50 itens (mín. 10,00 pts); P2: 70 itens (mín. 21,00 pts); mínimo global 36,00 pts",
+      "fonte": "docs/fase_1_diagnostico.md §2.3; docs/fase_3_bancas.md §1.C"
+    },
+    {
+      "id": "pcto",
+      "nome": "PC-TO — Polícia Civil do Tocantins",
+      "orgao": "PC-TO",
+      "cargo": "Oficial Investigador, Delegado e Perito Oficial",
+      "banca": "Cebraspe (Contrato nº 2555/2026)",
+      "ultimoEdital": "Editais nº 1/2026 (17–18/12/2026)",
+      "situacao": "EDITAIS PUBLICADOS: 452 vagas imediatas. Inscrições de 11/01 a 01/02/2027. Provas em 18/04/2027 (Delegado e Perito) e 25/04/2027 (Oficial Investigador).",
+      "status": "confirmado",
+      "formato": { "tipo": "ME", "descricao": "Múltipla escolha A–E; acerto +1,00; erro/branco 0,00 (sem penalidade)", "acerto": 1, "erro": 0, "branco": 0 },
+      "estrutura": "Cargos: ver lista de cargos",
+      "fonte": "docs/fase_1_diagnostico.md §2.4; docs/fase_2_editais.md §4"
+    }
+  ],
+  "cargos": [
+    {
+      "id": "pcto-oficial", "concurso": "pcto", "nome": "PC-TO — Oficial Investigador", "vagas": 323,
+      "prova": "2027-04-25", "itens": 80, "minimo": 40,
+      "detalhes": "Nível superior em qualquer área + CNH B; inicial R$ 7.917,97; taxa R$ 220,00. Objetiva (80 q., mín. 40 pts), discursiva (redação até 15 linhas), exames médicos, TAF, psicológico, investigação social e CFP (ESPOL-TO).",
+      "fonte": "docs/fase_1_diagnostico.md §2.4; docs/fase_2_editais.md §4.1"
+    },
+    {
+      "id": "pcto-perito", "concurso": "pcto", "nome": "PC-TO — Perito Oficial", "vagas": 60,
+      "prova": "2027-04-18", "itens": null, "minimo": null,
+      "detalhes": "Nível superior específico (9 áreas: Contábeis/Economia [2], Eng. Elétrica/Eletrônica/Redes/Telecom [3], Computação/TI [4], Agrárias/Veterinária [3], Trânsito/Transportes/Física/Seg. Trabalho [2], Química/Farmácia [2], Eng. Civil/Arquitetura [3], Fonoaudiologia [1], Medicina Legal/Medicina [40]) + conselho (quando aplicável) + CNH B; inicial R$ 17.694,68; taxa R$ 300,00.",
+      "fonte": "docs/fase_1_diagnostico.md §2.4; docs/fase_2_editais.md §4.3"
+    },
+    {
+      "id": "pcto-delegado", "concurso": "pcto", "nome": "PC-TO — Delegado de Polícia", "vagas": 69,
+      "prova": "2027-04-18", "itens": 100, "minimo": 50, "oculto": true,
+      "detalhes": "Bacharelado em Direito + 3 anos de atividade jurídica ou policial + CNH B; inicial R$ 21.901,70; taxa R$ 320,00. Objetiva (100 q., mín. 50 pts), discursiva com peça prático-profissional, prova oral e de títulos. Cargo descartado pelo candidato: dados mantidos, ocultos por padrão.",
+      "fonte": "docs/fase_1_diagnostico.md §2.4; docs/fase_2_editais.md §4.2"
+    },
+    { "id": "prf-policial", "concurso": "prf-policial", "nome": "PRF — Policial Rodoviário Federal", "vagas": null, "prova": null, "itens": 120, "minimo": 50, "detalhes": "Sem edital novo. Referência: Edital nº 1/2021 (1.500 vagas + 500 em cadastro de reserva; nível superior + CNH B).", "fonte": "docs/fase_1_diagnostico.md §2.1" },
+    { "id": "prf-adm", "concurso": "prf-adm", "nome": "PRF — Agente Administrativo", "vagas": null, "prova": null, "itens": 60, "minimo": 27, "detalhes": "Sem edital novo. Referência: Edital nº 01/2014 (216 vagas, nível médio).", "fonte": "docs/fase_1_diagnostico.md §2.2" },
+    { "id": "inss-tecnico", "concurso": "inss-tecnico", "nome": "INSS — Técnico do Seguro Social", "vagas": null, "prova": null, "itens": 120, "minimo": 36, "detalhes": "Sem edital novo. Referência: Edital nº 1/2022 (1.000 vagas imediatas + CR; nível médio).", "fonte": "docs/fase_1_diagnostico.md §2.3" }
+  ]
+}
