@@ -1,0 +1,90 @@
+{
+  "fonte": "docs/fase_7_8_9_estrategia.md — Relatório 8",
+  "horasSemana": 12,
+  "disponibilidade": "2 horas/dia × 6 dias/semana (4 concursos simultâneos)",
+  "regra": "A carga NÃO é dividida igualmente: prioriza o Núcleo Comum (4 concursos), o Núcleo Policial (PRF + PC-TO) e os blocos de maior peso específico (Previdenciário e Trânsito). Sugestão por dia: 1h30 de teoria/lei seca/revisão + 30 min de questões estilo Cebraspe, ou blocos de 1h + 1h.",
+  "alternancia": "Quinzenal: semanas 1–2 do mês usam a primeira opção; semanas 3–4 (e 5, tratada como 4) usam a segunda. Ética: 1ª/3ª semanas; Leg. Especial/DH: 2ª/4ª.",
+  "dias": [
+    {
+      "dia": "Segunda", "foco": "Matéria universal (4 concursos); maior peso nos Blocos I/P1.",
+      "blocos": [
+        { "disc": "portugues", "rotulo": "Língua Portuguesa (teoria, coesão, reescrita)", "min": 60 },
+        { "disc": "portugues", "rotulo": "Questões Cebraspe de Português + revisão", "min": 60 }
+      ]
+    },
+    {
+      "dia": "Terça", "foco": "Núcleo jurídico comum aos 4 concursos.",
+      "blocos": [
+        { "disc": "constitucional", "rotulo": "Direito Constitucional (núcleo comum)", "min": 60 },
+        { "disc": "administrativo", "rotulo": "Direito Administrativo + Lei nº 8.112/90", "min": 60 }
+      ]
+    },
+    {
+      "dia": "Quarta", "foco": "58% da prova do INSS; exige constância pela densidade.",
+      "blocos": [
+        { "disc": "previdenciario", "rotulo": "Direito Previdenciário (Seguridade e benefícios)", "min": 60 },
+        { "disc": "previdenciario", "rotulo": "Questões Cebraspe de Previdenciário", "min": 60 }
+      ]
+    },
+    {
+      "dia": "Quinta", "foco": "Trânsito = 25% da PRF; Penal/CPP = base compartilhada PRF + PC-TO.",
+      "blocos": [
+        { "disc": "transito", "rotulo": "Legislação de Trânsito (CTB e resoluções vigentes)", "min": 60 },
+        { "disc": "penal", "rotulo": "Direito Penal / Processual Penal (núcleo comum)", "min": 60 }
+      ]
+    },
+    {
+      "dia": "Sexta", "foco": "Cobertura das matérias básicas federais e do núcleo policial complementar.",
+      "blocos": [
+        { "alternancia": [
+          { "semanas": [1, 2], "disc": "informatica", "rotulo": "Informática" },
+          { "semanas": [3, 4], "disc": "rlm", "rotulo": "Raciocínio Lógico" }
+        ], "min": 60 },
+        { "alternancia": [
+          { "semanas": [1, 3], "disc": "etica", "rotulo": "Ética no Serviço Público" },
+          { "semanas": [2, 4], "disc": "leg-especial", "rotulo": "Legislação Especial / Direitos Humanos" }
+        ], "min": 60 }
+      ]
+    },
+    {
+      "dia": "Sábado", "foco": "Consolidação de erros, caderno de erros e adaptação ao estilo Cebraspe.",
+      "blocos": [
+        { "disc": "revisao", "rotulo": "Revisão ativa da semana", "min": 60 },
+        { "disc": "simulado", "rotulo": "Mini-simulado misto / questões por banca", "min": 60 }
+      ]
+    },
+    { "dia": "Domingo", "foco": "Descanso obrigatório (preserva o ritmo de longo prazo).", "descanso": true, "blocos": [] }
+  ],
+  "reforcos": {
+    "geral": {
+      "titulo": "Fase pré-edital / pré-definição do cargo PC-TO",
+      "itens": ["Siga a grade base. Disciplinas exclusivas de Delegado/Perito não devem consumir carga pesada antes da definição do cargo."]
+    },
+    "pcto-oficial": {
+      "titulo": "Oficial Investigador (323 vagas — prova em 25/04/2027)",
+      "itens": [
+        "A grade já cobre Português, Constitucional, Administrativo, Penal, CPP, Leg. Especial, DH, Informática e RLM/Estatística.",
+        "Reforçar Informática (17 de 80 questões).",
+        "Reforçar Matemática/RLM + Estatística (15 de 80 questões).",
+        "Incluir Contabilidade Geral (5 q.) e História/Geografia do Tocantins (4 q.)."
+      ]
+    },
+    "pcto-perito": {
+      "titulo": "Perito Oficial (60 vagas — prova em 18/04/2027)",
+      "itens": [
+        "Verificar se sua graduação está entre as 9 áreas do edital.",
+        "Reservar carga horária expressiva para os Conhecimentos Específicos da área."
+      ]
+    },
+    "pcto-delegado": {
+      "titulo": "Delegado (69 vagas — prova em 18/04/2027)",
+      "itens": [
+        "Redefinição profunda de carga: Penal (25 q.) + Processual Penal (15 q.).",
+        "Peça prático-profissional, prova oral e matérias exclusivas (Criminologia, Civil, Empresarial, Tributário, Ambiental, Medicina Legal, Leg. Estadual e História/Geografia do TO)."
+      ]
+    },
+    "prf-policial": { "titulo": "PRF Policial (sem edital)", "itens": ["A grade base já prioriza Trânsito (25% da prova) e o núcleo penal.", "Física, Geopolítica e Língua Estrangeira entram gradualmente."] },
+    "prf-adm": { "titulo": "PRF Administrativo (sem edital)", "itens": ["Administração e Arquivologia ficam em dose de manutenção até haver autorização do concurso."] },
+    "inss-tecnico": { "titulo": "INSS Técnico (sem edital)", "itens": ["A quarta-feira inteira é dedicada ao Previdenciário (58% da prova)."] }
+  }
+}

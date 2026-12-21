@@ -1,0 +1,208 @@
+{
+  "fonte": "docs/fase_2_editais.md (itens/pesos e legislação); docs/fase_5_cruzamento.md (classificação)",
+  "nota": "Valores com '~' são aproximações dos relatórios (Fase 3/5). 'i' = número de itens/questões usado em ordenações; null = não informado.",
+  "classificacoes": {
+    "universal": "Núcleo universal (todos os concursos)",
+    "federal": "Núcleo federal (PRF Policial, PRF Adm, INSS) — algumas também no PC-TO",
+    "policial": "Núcleo policial (PRF Policial + PC-TO)",
+    "exclusivo": "Exclusiva de um concurso/cargo"
+  },
+  "disciplinas": [
+    {
+      "id": "portugues", "nome": "Língua Portuguesa", "classificacao": "universal",
+      "legislacao": "Manual de Redação da Presidência da República (3ª ed.)",
+      "resumo": "Interpretação, coesão, morfossintaxe, reescrita e redação oficial. Padrão Cebraspe exige treino contínuo de reescrita.",
+      "cargos": {
+        "prf-policial": { "i": 18, "t": "~18 itens", "p": "Alta" },
+        "prf-adm": { "i": 12, "t": "12 q. (peso 2)", "p": "Média" },
+        "inss-tecnico": { "i": 15, "t": "~15 itens", "p": "Média a alta" },
+        "pcto-oficial": { "i": 10, "t": "10 q." },
+        "pcto-delegado": { "i": 8, "t": "8 q." },
+        "pcto-perito": { "i": null, "t": "presente" }
+      }
+    },
+    {
+      "id": "constitucional", "nome": "Direito Constitucional", "classificacao": "universal",
+      "legislacao": "CF/1988: arts. 5º–17 (direitos fundamentais) e 37–41 (Administração Pública); PRF Pol.: arts. 20–24, 84–86, 142, 144 e Título VIII; PRF Adm: arts. 1º–135; INSS: Título II e arts. 37–41",
+      "resumo": "Núcleo comum: Direitos e Garantias Fundamentais e Administração Pública. Segurança Pública (art. 144) é decisiva para PRF e PC-TO.",
+      "cargos": {
+        "prf-policial": { "i": 7, "t": "7 itens", "p": "Média a alta" },
+        "prf-adm": { "i": 6, "t": "6 q. (peso 1,5)", "p": "Média" },
+        "inss-tecnico": { "i": 6, "t": "~6–7 itens", "p": "Média a alta" },
+        "pcto-oficial": { "i": 5, "t": "5 q." },
+        "pcto-delegado": { "i": 8, "t": "8 q." },
+        "pcto-perito": { "i": null, "t": "noções" }
+      }
+    },
+    {
+      "id": "administrativo", "nome": "Direito Administrativo", "classificacao": "universal",
+      "legislacao": "CF/1988; Lei nº 8.112/1990; Lei nº 14.133/2021 (substituiu a Lei nº 8.666/1993); Lei nº 8.429/1992 com a Lei nº 14.230/2021; Lei nº 9.654/1998 (carreira PRF)",
+      "resumo": "Organização administrativa, atos, poderes, agentes (Lei 8.112/90), controle e responsabilidade civil. Licitações: usar somente a Lei 14.133/2021.",
+      "cargos": {
+        "prf-policial": { "i": 7, "t": "7 itens", "p": "Média a alta" },
+        "prf-adm": { "i": 6, "t": "6 q. (peso 1,5)", "p": "Média" },
+        "inss-tecnico": { "i": 5, "t": "~5–6 itens", "p": "Média a alta" },
+        "pcto-oficial": { "i": 5, "t": "5 q." },
+        "pcto-delegado": { "i": 8, "t": "8 q." },
+        "pcto-perito": { "i": null, "t": "noções" }
+      }
+    },
+    {
+      "id": "etica", "nome": "Ética no Serviço Público", "classificacao": "federal",
+      "legislacao": "Decreto nº 1.171/1994; Decreto nº 6.029/2007; Decreto nº 9.203/2017 (PRF Policial); Lei nº 8.112/1990",
+      "resumo": "Conteúdo curto e de alto retorno por hora estudada. Decreto 1.171/94 é a base comum.",
+      "cargos": {
+        "prf-policial": { "i": 6, "t": "6 itens", "p": "Média" },
+        "prf-adm": { "i": 6, "t": "6 q. (peso 1)", "p": "Média" },
+        "inss-tecnico": { "i": 5, "t": "~5–6 itens", "p": "Média" }
+      }
+    },
+    {
+      "id": "rlm", "nome": "Raciocínio Lógico-Matemático", "classificacao": "federal",
+      "legislacao": "Não se aplica",
+      "resumo": "Conjuntos, contagem, probabilidade, razão/proporção, porcentagem; lógica proposicional (INSS/PRF Adm); funções e estatística (PRF Policial).",
+      "cargos": {
+        "prf-policial": { "i": 6, "t": "6 itens", "p": "Média a alta" },
+        "prf-adm": { "i": 6, "t": "6 q. (peso 1)", "p": "Média" },
+        "inss-tecnico": { "i": 6, "t": "~6 itens", "p": "Média" },
+        "pcto-oficial": { "i": 10, "t": "10 q. (Matemática e RLM)" }
+      }
+    },
+    {
+      "id": "estatistica", "nome": "Estatística", "classificacao": "exclusivo",
+      "legislacao": "Não se aplica",
+      "resumo": "Disciplina própria apenas no PC-TO Oficial Investigador (no PRF Policial, noções de estatística estão dentro de RLM).",
+      "cargos": { "pcto-oficial": { "i": 5, "t": "5 q." } }
+    },
+    {
+      "id": "informatica", "nome": "Noções de Informática", "classificacao": "federal",
+      "legislacao": "Documentação oficial Windows/Office/LibreOffice",
+      "resumo": "Windows, Office/LibreOffice, redes, navegação, e-mail e segurança da informação. Peso nº 1 no PC-TO Oficial Investigador (17 de 80 questões).",
+      "cargos": {
+        "prf-policial": { "i": 7, "t": "7 itens", "p": "Média a alta" },
+        "prf-adm": { "i": 6, "t": "6 q. (peso 1,5)", "p": "Média" },
+        "inss-tecnico": { "i": 5, "t": "~5 itens (só MS Office)", "p": "Média" },
+        "pcto-oficial": { "i": 17, "t": "17 q. (maior peso)" },
+        "pcto-delegado": { "i": 5, "t": "5 q." }
+      }
+    },
+    {
+      "id": "penal", "nome": "Direito Penal", "classificacao": "policial",
+      "legislacao": "Código Penal (DL nº 2.848/1940): Parte Geral e Título XI (crimes contra a administração pública)",
+      "resumo": "Teoria do crime e crimes contra a administração pública são a base comum entre PRF Policial e PC-TO.",
+      "cargos": {
+        "prf-policial": { "i": 5, "t": "5 itens", "p": "Média a alta" },
+        "pcto-oficial": { "i": 5, "t": "5 q." },
+        "pcto-delegado": { "i": 25, "t": "25 q." },
+        "pcto-perito": { "i": null, "t": "noções" }
+      }
+    },
+    {
+      "id": "processual-penal", "nome": "Direito Processual Penal", "classificacao": "policial",
+      "legislacao": "CPP (DL nº 3.689/1941); Lei nº 9.099/1995 (TCO)",
+      "resumo": "Ação penal, TCO, provas, flagrante, preventiva e liberdade provisória.",
+      "cargos": {
+        "prf-policial": { "i": 5, "t": "5 itens", "p": "Média a alta" },
+        "pcto-oficial": { "i": 5, "t": "5 q." },
+        "pcto-delegado": { "i": 15, "t": "15 q." },
+        "pcto-perito": { "i": null, "t": "noções" }
+      }
+    },
+    {
+      "id": "leg-especial", "nome": "Legislação Penal Especial", "classificacao": "policial",
+      "legislacao": "Leis 8.069/90, 8.072/90, 9.099/95, 9.455/97, 9.605/98, 10.826/03, 11.343/06, 12.037/09, 12.830/13, 13.344/16, 13.869/19; Decretos 1.655/95 e 9.662/19; Lei 13.022/14",
+      "resumo": "Alto volume de leis extravagantes; estudar por blocos de leis.",
+      "cargos": {
+        "prf-policial": { "i": 6, "t": "6 itens", "p": "Alta" },
+        "pcto-oficial": { "i": 4, "t": "4 q." },
+        "pcto-perito": { "i": null, "t": "noções" }
+      }
+    },
+    {
+      "id": "direitos-humanos", "nome": "Direitos Humanos", "classificacao": "policial",
+      "legislacao": "CF/1988; DUDH (1948); Pacto de San José da Costa Rica (Decreto nº 678/1992)",
+      "resumo": "Proteção constitucional e internacional dos direitos humanos.",
+      "cargos": {
+        "prf-policial": { "i": 5, "t": "5 itens", "p": "Média" },
+        "pcto-oficial": { "i": 5, "t": "5 q." }
+      }
+    },
+    {
+      "id": "transito", "nome": "Legislação de Trânsito (CTB + CONTRAN)", "classificacao": "exclusivo",
+      "legislacao": "Lei nº 9.503/1997 (CTB, com Lei nº 14.071/2020); Lei nº 5.970/1973; Resoluções do CONTRAN vigentes (ex.: 969/2022, 985/2022, 1.031/2026)",
+      "resumo": "25% da prova da PRF Policial (30 itens) com mínimo eliminatório de 10 pts. Atenção: muitas resoluções do edital de 2021 foram revogadas ou consolidadas.",
+      "cargos": { "prf-policial": { "i": 30, "t": "30 itens (25%)", "p": "Muito alta" } }
+    },
+    {
+      "id": "fisica", "nome": "Noções de Física", "classificacao": "exclusivo",
+      "legislacao": "Não se aplica",
+      "resumo": "Cinemática, dinâmica, trabalho/energia, quantidade de movimento e estática, aplicados à dinâmica veicular.",
+      "cargos": { "prf-policial": { "i": 5, "t": "5 itens", "p": "Média a alta" } }
+    },
+    {
+      "id": "geopolitica", "nome": "Geopolítica Brasileira", "classificacao": "exclusivo",
+      "legislacao": "Não se aplica",
+      "resumo": "Brasil no cenário internacional, população, meio ambiente, infraestrutura, transportes e fronteiras.",
+      "cargos": { "prf-policial": { "i": 5, "t": "5 itens", "p": "Média" } }
+    },
+    {
+      "id": "lingua-estrangeira", "nome": "Língua Estrangeira (Inglês ou Espanhol)", "classificacao": "exclusivo",
+      "legislacao": "Não se aplica",
+      "resumo": "Compreensão de texto escrito e itens gramaticais relevantes para o sentido.",
+      "cargos": { "prf-policial": { "i": 8, "t": "8 itens", "p": "Média" } }
+    },
+    {
+      "id": "administracao", "nome": "Noções de Administração", "classificacao": "exclusivo",
+      "legislacao": "Não se aplica",
+      "resumo": "Administração geral e pública, gestão de pessoas, materiais, processos e OSM.",
+      "cargos": { "prf-adm": { "i": 6, "t": "6 q. (peso 1,5)", "p": "Média" } }
+    },
+    {
+      "id": "arquivologia", "nome": "Noções de Arquivologia", "classificacao": "exclusivo",
+      "legislacao": "Lei nº 8.159/1991",
+      "resumo": "Gestão documental, ciclo de vida, tabelas de temporalidade e preservação.",
+      "cargos": { "prf-adm": { "i": 6, "t": "6 q. (peso 1,5)", "p": "Média" } }
+    },
+    {
+      "id": "leg-prf", "nome": "Legislação Relativa à PRF", "classificacao": "exclusivo",
+      "legislacao": "CF art. 144; CTB art. 20; Decreto nº 1.655/1995; Decreto nº 9.662/2019 (substituiu o Decreto nº 6.061/2007)",
+      "resumo": "Competências institucionais da PRF. Relacionada entre PRF Policial (Leg. Especial/Dir. Adm.) e PRF Administrativo.",
+      "cargos": { "prf-adm": { "i": 6, "t": "6 q. (peso 1,5)", "p": "Média" } }
+    },
+    {
+      "id": "previdenciario", "nome": "Seguridade Social e Direito Previdenciário", "classificacao": "exclusivo",
+      "legislacao": "CF arts. 194–204; EC nº 103/2019; Leis 8.212/91, 8.213/91, 8.742/93, 10.855/04; Decreto nº 3.048/99; CP arts. 168-A, 313-A, 313-B, 337-A",
+      "resumo": "~58% da prova do INSS Técnico (70 de 120 itens), com foco em situações hipotéticas.",
+      "cargos": { "inss-tecnico": { "i": 70, "t": "70 itens (~58%)", "p": "Muito alta" } }
+    },
+    {
+      "id": "conhecimentos-to", "nome": "História e Geografia do Tocantins", "classificacao": "exclusivo",
+      "legislacao": "Lei Federal nº 14.735/2023; Lei TO nº 3.461/2019 (Estatuto PC-TO); Lei TO nº 4.653/2025",
+      "resumo": "Conhecimentos regionais, presentes em todos os cargos PC-TO.",
+      "cargos": {
+        "pcto-oficial": { "i": 4, "t": "4 q." },
+        "pcto-delegado": { "i": 4, "t": "4 q." },
+        "pcto-perito": { "i": null, "t": "presente" }
+      }
+    },
+    {
+      "id": "contabilidade", "nome": "Contabilidade Geral", "classificacao": "exclusivo",
+      "legislacao": "Não se aplica",
+      "resumo": "Novidade do edital 2026 (inexistente em 2014): 5 questões no Oficial Investigador.",
+      "cargos": { "pcto-oficial": { "i": 5, "t": "5 q." } }
+    },
+    { "id": "criminologia", "nome": "Criminologia", "classificacao": "exclusivo", "legislacao": "", "resumo": "Exclusiva do Delegado PC-TO.", "cargos": { "pcto-delegado": { "i": 5, "t": "5 q." } } },
+    { "id": "civil", "nome": "Direito Civil", "classificacao": "exclusivo", "legislacao": "", "resumo": "Exclusiva do Delegado PC-TO.", "cargos": { "pcto-delegado": { "i": 5, "t": "5 q." } } },
+    { "id": "empresarial", "nome": "Direito Empresarial", "classificacao": "exclusivo", "legislacao": "", "resumo": "Exclusiva do Delegado PC-TO.", "cargos": { "pcto-delegado": { "i": 4, "t": "4 q." } } },
+    { "id": "tributario", "nome": "Direito Tributário", "classificacao": "exclusivo", "legislacao": "", "resumo": "Exclusiva do Delegado PC-TO.", "cargos": { "pcto-delegado": { "i": 4, "t": "4 q." } } },
+    { "id": "ambiental", "nome": "Direito Ambiental e legislação complementar", "classificacao": "exclusivo", "legislacao": "", "resumo": "Exclusiva do Delegado PC-TO.", "cargos": { "pcto-delegado": { "i": 3, "t": "3 q." } } },
+    { "id": "medicina-legal", "nome": "Medicina Legal", "classificacao": "exclusivo", "legislacao": "", "resumo": "Exclusiva do Delegado PC-TO.", "cargos": { "pcto-delegado": { "i": 3, "t": "3 q." } } },
+    { "id": "leg-estadual-to", "nome": "Legislação Estadual (TO)", "classificacao": "exclusivo", "legislacao": "Lei TO nº 3.461/2019 (Estatuto da PC-TO); Lei TO nº 4.653/2025", "resumo": "Exclusiva do Delegado PC-TO (3 q.).", "cargos": { "pcto-delegado": { "i": 3, "t": "3 q." } } },
+    {
+      "id": "perito-especifico", "nome": "Conhecimentos Específicos da área (Perito)", "classificacao": "exclusivo",
+      "legislacao": "",
+      "resumo": "Conhecimentos técnico-científicos da graduação do Perito Oficial (9 áreas; 40 das 60 vagas em Medicina Legal).",
+      "cargos": { "pcto-perito": { "i": null, "t": "conforme área" } }
+    }
+  ]
+}

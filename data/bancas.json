@@ -1,0 +1,46 @@
+{
+  "fonte": "docs/fase_3_bancas.md",
+  "notaMetodologica": "Não foram inventados percentuais estatísticos: só contagens oficiais de questões/itens e regras de aplicação verificadas em editais, cadernos e gabaritos.",
+  "bancas": [
+    {
+      "id": "cebraspe",
+      "nome": "Cebraspe (CESPE)",
+      "resumo": "Banca central da preparação: organizou PRF Policial (2021) e INSS Técnico (2022) e está contratada para a PC-TO (2026).",
+      "modelos": [
+        { "nome": "Certo ou Errado (120 itens)", "uso": "PRF Policial 2021, INSS Técnico 2022, PCDF 2021", "regra": "+1,00 por acerto, −1,00 por erro, 0,00 em branco/marcação dupla. Exige gestão de risco: deixar em branco itens de dúvida absoluta." },
+        { "nome": "Múltipla escolha A–E", "uso": "PC-MA, PC-PE e os 3 editais da PC-TO 2026", "regra": "+1,00 por acerto; erro/branco 0,00 (sem penalidade)." }
+      ],
+      "distratores": [
+        "Troca ou restrição de conceitos: termos absolutos (sempre, nunca, exclusivamente, apenas, em qualquer hipótese) em regras que admitem exceções legais.",
+        "Inversão de prazos, competências e requisitos: quóruns, carência/decadência (INSS), atribuições entre órgãos de trânsito (PRF) ou entre autoridades (Processo Penal).",
+        "Itens parcialmente corretos: primeira oração fiel à lei e segunda com extrapolação ou erro sutil — ler até o ponto final.",
+        "Reescrita e coesão em Português: conectores, pronomes e tempos verbais testando correção gramatical e manutenção do sentido."
+      ],
+      "porOrgao": [
+        { "orgao": "PRF Policial (2021)", "texto": "Bloco I: 55 itens (Português ~18, Língua Estrangeira 8, Informática 7, RLM 6, Ética 6, Física 5, Geopolítica 5). Bloco II: 30 itens de Trânsito (25%), com 4 anulações no gabarito definitivo (itens 67, 69, 76 e 83 do caderno padrão) em 10 itens anulados na prova. Bloco III: 35 itens (Adm 7, Const 7, Leg. Especial 6, Penal 5, Proc. Penal 5, DH 5). Perfil: aplicação prática + literalidade normativa." },
+        { "orgao": "INSS Técnico (2022)", "texto": "P1: 50 itens básicos. P2: 70 itens específicos (~58%) de Seguridade/Previdenciário. Perfil: situações hipotéticas com personagens fictícios (carência, qualidade de segurado, período de graça, acumulação, benefícios após a EC 103/2019)." },
+        { "orgao": "PC-TO (2026)", "texto": "Oficial Investigador (80 q.): Informática 17, Português 10, Matemática/RLM 10, Contabilidade 5, Estatística 5. Delegado (100 q.): Penal 25 e Proc. Penal 15 (40% da objetiva) + discursiva, peça e prova oral. Perito: básicos + específicos da área (40 das 60 vagas em Medicina Legal)." }
+      ]
+    },
+    {
+      "id": "funcab",
+      "nome": "FUNCAB (referência histórica — PRF Administrativo 2014)",
+      "resumo": "Edital nº 01/2014: 60 questões de múltipla escolha (A–E), 90 pontos, mínimo eliminatório de 30% (27 pts).",
+      "modelos": [
+        { "nome": "Múltipla escolha A–E (60 questões)", "uso": "PRF Administrativo 2014", "regra": "Básicos: 24 q. (Português 12 q. peso 2; Ética 6; RL 6). Específicos: 36 q. de peso 1,5 (6 por disciplina)." }
+      ],
+      "distratores": [
+        "Enunciados objetivos e diretos; comandos clássicos (\"Assinale a alternativa correta\", \"Exceto\").",
+        "Forte cobrança de literalidade legal (CF, Lei 8.112/90, decretos da PRF) e definições conceituais."
+      ],
+      "porOrgao": [],
+      "limitacao": "A prova tem mais de 12 anos. Não se deve presumir que um futuro concurso mantenha a FUNCAB ou o mesmo formato; o perfil serve só como referência histórica do cargo."
+    }
+  ],
+  "dificuldade": [
+    { "nivel": "Fácil", "criterio": "Cobrança direta de definição básica ou literalidade de artigo central, sem exceções complexas." },
+    { "nivel": "Média", "criterio": "Aplicação de regra legal a situação hipotética simples, ou identificação de exceção expressa / relação de coesão textual." },
+    { "nivel": "Difícil", "criterio": "Integração entre dois ou mais dispositivos/disciplinas, jurisprudência recente ou divergente, cálculo ou análise de caso complexo com múltiplos requisitos." }
+  ],
+  "raciocinio": ["Literalidade", "Interpretação", "Aplicação prática", "Lógico", "Conceitual", "Integração"]
+}
