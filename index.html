@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Painel de Estudos — Concursos PRF, INSS e PC-TO</title>
+  <meta name="description" content="Painel de estudos e simulados para PRF, INSS e PC-TO, construído a partir dos relatórios das fases 1 a 9.">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="pular" href="#app">Pular para o conteúdo</a>
+  <header class="topo">
+    <div class="topo-in">
+      <h1>Painel de Estudos</h1>
+      <label class="foco">
+        <span>Foco</span>
+        <select id="foco" aria-label="Cargo em foco"></select>
+      </label>
+    </div>
+    <nav id="nav" aria-label="Seções">
+      <a href="#/visao">Visão geral</a>
+      <a href="#/editais">Editais</a>
+      <a href="#/prioridades">Prioridades</a>
+      <a href="#/plano">Plano semanal</a>
+      <a href="#/legislacao">Base legal</a>
+      <a href="#/bancas">Bancas</a>
+      <a href="#/simulado">Simulado</a>
+      <a href="#/erros">Caderno de erros</a>
+      <a href="#/banco">Banco de questões</a>
+      <a href="#/progresso">Progresso</a>
+    </nav>
+  </header>
+
+  <main id="app" tabindex="-1"><p class="carregando">Carregando…</p></main>
+
+  <footer class="rodape">
+    <label class="chk"><input type="checkbox" id="chk-delegado"> Mostrar o cargo Delegado (descartado)</label>
+    <p>Dados extraídos dos relatórios em <code>docs/</code>. Questões inéditas e autorais: confira sempre a lei seca. Seus dados ficam apenas neste navegador.</p>
+  </footer>
+
+  <script src="assets/js/store.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
