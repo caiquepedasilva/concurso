@@ -131,3 +131,10 @@ code { background: var(--bg); padding: 1px 5px; border-radius: 4px; }
   dt { margin-top: 6px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+.recursos h4 { font-size: .92rem; color: var(--mut); }
+.recursos ul { padding-left: 18px; }
+.recursos li { margin: .2em 0; }
+details.mat { margin: 8px 0; }
+details.mat summary { padding: 2px 0; }
+tr.detalhe .recursos { margin-top: 8px; }

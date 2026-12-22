@@ -1,0 +1,1214 @@
+{
+ "aviso": "Links da legislação apontam para o texto oficial (Planalto). A maior parte foi conferida; o Planalto ficou inacessível a partir da máquina de desenvolvimento, então confirme o link se algum não abrir. Os vídeos são buscas no YouTube por tópico, pois um vídeo específico pode sair do ar.",
+ "fontes": {
+  "cf": {
+   "titulo": "Constituição Federal de 1988 (texto consolidado)",
+   "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+   "tipo": "lei"
+  },
+  "ec103": {
+   "titulo": "Emenda Constitucional nº 103/2019 (reforma da previdência)",
+   "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc103.htm",
+   "tipo": "lei"
+  },
+  "l8112": {
+   "titulo": "Lei nº 8.112/1990 — Regime Jurídico Único (consolidada)",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm",
+   "tipo": "lei"
+  },
+  "l14133": {
+   "titulo": "Lei nº 14.133/2021 — Licitações e Contratos",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
+   "tipo": "lei"
+  },
+  "l8429": {
+   "titulo": "Lei nº 8.429/1992 — Improbidade Administrativa",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l8429.htm",
+   "tipo": "lei"
+  },
+  "l14230": {
+   "titulo": "Lei nº 14.230/2021 — altera a Lei de Improbidade",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14230.htm",
+   "tipo": "lei"
+  },
+  "d1171": {
+   "titulo": "Decreto nº 1.171/1994 — Código de Ética do Servidor",
+   "url": "https://www.planalto.gov.br/ccivil_03/decreto/d1171.htm",
+   "tipo": "lei"
+  },
+  "d6029": {
+   "titulo": "Decreto nº 6.029/2007 — Sistema de Gestão da Ética",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2007/decreto/d6029.htm",
+   "tipo": "lei"
+  },
+  "d9203": {
+   "titulo": "Decreto nº 9.203/2017 — Política de Governança",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/decreto/d9203.htm",
+   "tipo": "lei"
+  },
+  "ctb": {
+   "titulo": "Código de Trânsito Brasileiro — Lei nº 9.503/1997 (compilado)",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+   "tipo": "lei"
+  },
+  "l14071": {
+   "titulo": "Lei nº 14.071/2020 — altera o CTB",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2020/lei/l14071.htm",
+   "tipo": "lei"
+  },
+  "l5970": {
+   "titulo": "Lei nº 5.970/1973 — acidentes de trânsito",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l5970.htm",
+   "tipo": "lei"
+  },
+  "cp": {
+   "titulo": "Código Penal (compilado)",
+   "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+   "tipo": "lei"
+  },
+  "cpp": {
+   "titulo": "Código de Processo Penal (compilado)",
+   "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+   "tipo": "lei"
+  },
+  "l9099": {
+   "titulo": "Lei nº 9.099/1995 — Juizados Especiais (TCO)",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l9099.htm",
+   "tipo": "lei"
+  },
+  "l8072": {
+   "titulo": "Lei nº 8.072/1990 — Crimes Hediondos",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l8072.htm",
+   "tipo": "lei"
+  },
+  "l9455": {
+   "titulo": "Lei nº 9.455/1997 — Tortura",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l9455.htm",
+   "tipo": "lei"
+  },
+  "l9605": {
+   "titulo": "Lei nº 9.605/1998 — Crimes Ambientais",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l9605.htm",
+   "tipo": "lei"
+  },
+  "l10826": {
+   "titulo": "Lei nº 10.826/2003 — Estatuto do Desarmamento",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.826.htm",
+   "tipo": "lei"
+  },
+  "l11343": {
+   "titulo": "Lei nº 11.343/2006 — Drogas",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11343.htm",
+   "tipo": "lei"
+  },
+  "eca": {
+   "titulo": "Lei nº 8.069/1990 — ECA",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l8069.htm",
+   "tipo": "lei"
+  },
+  "l12037": {
+   "titulo": "Lei nº 12.037/2009 — Identificação Criminal",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/lei/l12037.htm",
+   "tipo": "lei"
+  },
+  "l12830": {
+   "titulo": "Lei nº 12.830/2013 — Investigação pelo delegado",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12830.htm",
+   "tipo": "lei"
+  },
+  "l13344": {
+   "titulo": "Lei nº 13.344/2016 — Tráfico de Pessoas",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13344.htm",
+   "tipo": "lei"
+  },
+  "l13869": {
+   "titulo": "Lei nº 13.869/2019 — Abuso de Autoridade",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13869.htm",
+   "tipo": "lei"
+  },
+  "l13022": {
+   "titulo": "Lei nº 13.022/2014 — Guardas Municipais",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l13022.htm",
+   "tipo": "lei"
+  },
+  "l8212": {
+   "titulo": "Lei nº 8.212/1991 — Custeio da Seguridade Social",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l8212cons.htm",
+   "tipo": "lei"
+  },
+  "l8213": {
+   "titulo": "Lei nº 8.213/1991 — Plano de Benefícios",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l8213cons.htm",
+   "tipo": "lei"
+  },
+  "l8742": {
+   "titulo": "Lei nº 8.742/1993 — LOAS",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l8742.htm",
+   "tipo": "lei"
+  },
+  "d3048": {
+   "titulo": "Decreto nº 3.048/1999 — Regulamento da Previdência",
+   "url": "https://www.planalto.gov.br/ccivil_03/decreto/d3048.htm",
+   "tipo": "lei"
+  },
+  "l10855": {
+   "titulo": "Lei nº 10.855/2004 — Carreira do Seguro Social",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l10.855.htm",
+   "tipo": "lei"
+  },
+  "d678": {
+   "titulo": "Decreto nº 678/1992 — Pacto de San José da Costa Rica",
+   "url": "https://www.planalto.gov.br/ccivil_03/decreto/d0678.htm",
+   "tipo": "lei"
+  },
+  "dudh": {
+   "titulo": "Declaração Universal dos Direitos Humanos (UNICEF Brasil)",
+   "url": "https://www.unicef.org/brazil/declaracao-universal-dos-direitos-humanos",
+   "tipo": "oficial"
+  },
+  "l8159": {
+   "titulo": "Lei nº 8.159/1991 — Política Nacional de Arquivos",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l8159.htm",
+   "tipo": "lei"
+  },
+  "l14735": {
+   "titulo": "Lei nº 14.735/2023 — Lei Orgânica Nacional das Polícias Civis",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14735.htm",
+   "tipo": "lei"
+  },
+  "d1655": {
+   "titulo": "Decreto nº 1.655/1995 — competências da PRF",
+   "url": "https://www.planalto.gov.br/ccivil_03/decreto/d1655.htm",
+   "tipo": "lei"
+  },
+  "l9654": {
+   "titulo": "Lei nº 9.654/1998 — carreira da PRF",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l9654.htm",
+   "tipo": "lei"
+  },
+  "prf": {
+   "titulo": "Portal da PRF (gov.br)",
+   "url": "https://www.gov.br/prf/pt-br",
+   "tipo": "oficial"
+  },
+  "inss": {
+   "titulo": "Portal do INSS (gov.br)",
+   "url": "https://www.gov.br/inss/pt-br",
+   "tipo": "oficial"
+  },
+  "w-logica": {
+   "titulo": "Lógica proposicional (Wikipédia)",
+   "url": "https://pt.wikipedia.org/wiki/L%C3%B3gica_proposicional",
+   "tipo": "apoio"
+  },
+  "w-verdade": {
+   "titulo": "Tabela-verdade (Wikipédia)",
+   "url": "https://pt.wikipedia.org/wiki/Tabela_verdade",
+   "tipo": "apoio"
+  },
+  "w-conjuntos": {
+   "titulo": "Teoria dos conjuntos (Wikipédia)",
+   "url": "https://pt.wikipedia.org/wiki/Teoria_dos_conjuntos",
+   "tipo": "apoio"
+  },
+  "w-prob": {
+   "titulo": "Probabilidade (Wikipédia)",
+   "url": "https://pt.wikipedia.org/wiki/Probabilidade",
+   "tipo": "apoio"
+  },
+  "w-comb": {
+   "titulo": "Análise combinatória (Wikipédia)",
+   "url": "https://pt.wikipedia.org/wiki/An%C3%A1lise_combinat%C3%B3ria",
+   "tipo": "apoio"
+  },
+  "w-regra3": {
+   "titulo": "Regra de três (Wikipédia)",
+   "url": "https://pt.wikipedia.org/wiki/Regra_de_tr%C3%AAs",
+   "tipo": "apoio"
+  },
+  "w-porc": {
+   "titulo": "Porcentagem (Wikipédia)",
+   "url": "https://pt.wikipedia.org/wiki/Porcentagem",
+   "tipo": "apoio"
+  },
+  "w-pa": {
+   "titulo": "Progressão aritmética (Wikipédia)",
+   "url": "https://pt.wikipedia.org/wiki/Progress%C3%A3o_aritm%C3%A9tica",
+   "tipo": "apoio"
+  },
+  "w-pg": {
+   "titulo": "Progressão geométrica (Wikipédia)",
+   "url": "https://pt.wikipedia.org/wiki/Progress%C3%A3o_geom%C3%A9trica",
+   "tipo": "apoio"
+  },
+  "w-estat": {
+   "titulo": "Estatística (Wikipédia)",
+   "url": "https://pt.wikipedia.org/wiki/Estat%C3%ADstica",
+   "tipo": "apoio"
+  },
+  "w-media": {
+   "titulo": "Média (Wikipédia)",
+   "url": "https://pt.wikipedia.org/wiki/M%C3%A9dia",
+   "tipo": "apoio"
+  },
+  "w-dp": {
+   "titulo": "Desvio padrão (Wikipédia)",
+   "url": "https://pt.wikipedia.org/wiki/Desvio_padr%C3%A3o",
+   "tipo": "apoio"
+  },
+  "w-segur": {
+   "titulo": "Segurança da informação (Wikipédia)",
+   "url": "https://pt.wikipedia.org/wiki/Seguran%C3%A7a_da_informa%C3%A7%C3%A3o",
+   "tipo": "apoio"
+  },
+  "w-malware": {
+   "titulo": "Malware (Wikipédia)",
+   "url": "https://pt.wikipedia.org/wiki/Malware",
+   "tipo": "apoio"
+  },
+  "w-firewall": {
+   "titulo": "Firewall (Wikipédia)",
+   "url": "https://pt.wikipedia.org/wiki/Firewall",
+   "tipo": "apoio"
+  },
+  "w-backup": {
+   "titulo": "Cópia de segurança (backup) (Wikipédia)",
+   "url": "https://pt.wikipedia.org/wiki/C%C3%B3pia_de_seguran%C3%A7a",
+   "tipo": "apoio"
+  },
+  "w-nuvem": {
+   "titulo": "Computação em nuvem (Wikipédia)",
+   "url": "https://pt.wikipedia.org/wiki/Computa%C3%A7%C3%A3o_em_nuvem",
+   "tipo": "apoio"
+  },
+  "w-excel": {
+   "titulo": "Microsoft Excel (Wikipédia)",
+   "url": "https://pt.wikipedia.org/wiki/Microsoft_Excel",
+   "tipo": "apoio"
+  },
+  "w-linux": {
+   "titulo": "Linux (Wikipédia)",
+   "url": "https://pt.wikipedia.org/wiki/Linux",
+   "tipo": "apoio"
+  },
+  "w-windows": {
+   "titulo": "Microsoft Windows (Wikipédia)",
+   "url": "https://pt.wikipedia.org/wiki/Microsoft_Windows",
+   "tipo": "apoio"
+  },
+  "w-osi": {
+   "titulo": "Modelo OSI (redes) (Wikipédia)",
+   "url": "https://pt.wikipedia.org/wiki/Modelo_OSI",
+   "tipo": "apoio"
+  },
+  "w-contab": {
+   "titulo": "Contabilidade (Wikipédia)",
+   "url": "https://pt.wikipedia.org/wiki/Contabilidade",
+   "tipo": "apoio"
+  },
+  "w-balanco": {
+   "titulo": "Balanço patrimonial (Wikipédia)",
+   "url": "https://pt.wikipedia.org/wiki/Balan%C3%A7o_patrimonial",
+   "tipo": "apoio"
+  },
+  "w-arquivo": {
+   "titulo": "Arquivologia (Wikipédia)",
+   "url": "https://pt.wikipedia.org/wiki/Arquivologia",
+   "tipo": "apoio"
+  },
+  "w-adm": {
+   "titulo": "Administração (Wikipédia)",
+   "url": "https://pt.wikipedia.org/wiki/Administra%C3%A7%C3%A3o",
+   "tipo": "apoio"
+  },
+  "w-cinem": {
+   "titulo": "Cinemática (Wikipédia)",
+   "url": "https://pt.wikipedia.org/wiki/Cinem%C3%A1tica",
+   "tipo": "apoio"
+  },
+  "w-newton": {
+   "titulo": "Leis de Newton (Wikipédia)",
+   "url": "https://pt.wikipedia.org/wiki/Leis_de_Newton",
+   "tipo": "apoio"
+  },
+  "w-crase": {
+   "titulo": "Crase (Wikipédia)",
+   "url": "https://pt.wikipedia.org/wiki/Crase",
+   "tipo": "apoio"
+  },
+  "w-virgula": {
+   "titulo": "Vírgula (Wikipédia)",
+   "url": "https://pt.wikipedia.org/wiki/V%C3%ADrgula",
+   "tipo": "apoio"
+  },
+  "w-conc": {
+   "titulo": "Concordância verbal (Wikipédia)",
+   "url": "https://pt.wikipedia.org/wiki/Concord%C3%A2ncia_verbal",
+   "tipo": "apoio"
+  },
+  "w-coesao": {
+   "titulo": "Coesão textual (Wikipédia)",
+   "url": "https://pt.wikipedia.org/wiki/Coes%C3%A3o_textual",
+   "tipo": "apoio"
+  },
+  "w-mercosul": {
+   "titulo": "Mercosul (Wikipédia)",
+   "url": "https://pt.wikipedia.org/wiki/Mercosul",
+   "tipo": "apoio"
+  },
+  "w-to": {
+   "titulo": "Tocantins (Wikipédia)",
+   "url": "https://pt.wikipedia.org/wiki/Tocantins",
+   "tipo": "apoio"
+  },
+  "w-histto": {
+   "titulo": "História do Tocantins (Wikipédia)",
+   "url": "https://pt.wikipedia.org/wiki/Hist%C3%B3ria_do_Tocantins",
+   "tipo": "apoio"
+  },
+  "w-crimin": {
+   "titulo": "Criminologia (Wikipédia)",
+   "url": "https://pt.wikipedia.org/wiki/Criminologia",
+   "tipo": "apoio"
+  },
+  "w-medleg": {
+   "titulo": "Medicina legal (Wikipédia)",
+   "url": "https://pt.wikipedia.org/wiki/Medicina_legal",
+   "tipo": "apoio"
+  },
+  "manual-red": {
+   "titulo": "Manual de Redação da Presidência da República (buscar a edição vigente)",
+   "url": "https://www.google.com/search?q=Manual+de+Reda%C3%A7%C3%A3o+da+Presid%C3%AAncia+da+Rep%C3%BAblica+3%C2%AA+edi%C3%A7%C3%A3o+pdf",
+   "tipo": "busca"
+  },
+  "contran": {
+   "titulo": "CONTRAN — buscar resoluções vigentes no portal do governo",
+   "url": "https://www.google.com/search?q=resolu%C3%A7%C3%B5es+CONTRAN+vigentes+gov.br",
+   "tipo": "busca"
+  },
+  "al-to": {
+   "titulo": "Legislação estadual do Tocantins — buscar a Lei nº 3.461/2019",
+   "url": "https://www.google.com/search?q=Lei+3.461+2019+Estatuto+Pol%C3%ADcia+Civil+Tocantins",
+   "tipo": "busca"
+  }
+ },
+ "disciplinas": {
+  "portugues": {
+   "teoria": [
+    "manual-red",
+    "w-coesao",
+    "w-crase",
+    "w-virgula",
+    "w-conc"
+   ],
+   "topicos": [
+    {
+     "t": "Interpretação de texto e inferência",
+     "q": "interpretação de texto Cebraspe aula"
+    },
+    {
+     "t": "Coesão e coerência textual",
+     "q": "coesão textual conectivos aula concurso"
+    },
+    {
+     "t": "Reescrita de frases (padrão Cebraspe)",
+     "q": "reescrita de frases Cebraspe aula"
+    },
+    {
+     "t": "Crase",
+     "q": "crase aula completa concurso"
+    },
+    {
+     "t": "Pontuação: vírgula e demais sinais",
+     "q": "pontuação vírgula aula concurso"
+    },
+    {
+     "t": "Concordância verbal e nominal",
+     "q": "concordância verbal nominal aula concurso"
+    },
+    {
+     "t": "Regência verbal e nominal",
+     "q": "regência verbal nominal aula concurso"
+    },
+    {
+     "t": "Colocação pronominal",
+     "q": "colocação pronominal aula concurso"
+    },
+    {
+     "t": "Redação oficial (Manual de Redação)",
+     "q": "redação oficial manual de redação da presidência aula"
+    }
+   ]
+  },
+  "constitucional": {
+   "teoria": [
+    "cf"
+   ],
+   "topicos": [
+    {
+     "t": "Direitos e garantias fundamentais (art. 5º)",
+     "q": "art. 5º constituição federal direitos fundamentais aula concurso"
+    },
+    {
+     "t": "Remédios constitucionais",
+     "q": "remédios constitucionais habeas corpus mandado de segurança aula"
+    },
+    {
+     "t": "Direitos sociais, nacionalidade e direitos políticos",
+     "q": "nacionalidade direitos políticos aula concurso"
+    },
+    {
+     "t": "Organização do Estado e da União",
+     "q": "organização político-administrativa União arts 18 a 24 aula"
+    },
+    {
+     "t": "Administração Pública (arts. 37 a 41)",
+     "q": "art. 37 constituição administração pública aula concurso"
+    },
+    {
+     "t": "Poder Executivo",
+     "q": "poder executivo presidente da república constituição aula"
+    },
+    {
+     "t": "Segurança Pública (art. 144)",
+     "q": "art. 144 segurança pública constituição aula polícia"
+    },
+    {
+     "t": "Seguridade Social na CF",
+     "q": "seguridade social arts 194 a 204 constituição aula"
+    }
+   ]
+  },
+  "administrativo": {
+   "teoria": [
+    "l8112",
+    "l14133",
+    "l8429",
+    "l14230",
+    "cf"
+   ],
+   "topicos": [
+    {
+     "t": "Princípios da Administração Pública",
+     "q": "princípios administração pública LIMPE aula concurso"
+    },
+    {
+     "t": "Organização administrativa: direta e indireta",
+     "q": "administração direta e indireta autarquias aula"
+    },
+    {
+     "t": "Atos administrativos",
+     "q": "atos administrativos requisitos atributos aula concurso"
+    },
+    {
+     "t": "Poderes administrativos",
+     "q": "poderes da administração aula concurso"
+    },
+    {
+     "t": "Lei 8.112/90: provimento, posse e vacância",
+     "q": "lei 8.112 provimento posse vacância aula"
+    },
+    {
+     "t": "Lei 8.112/90: regime disciplinar e PAD",
+     "q": "lei 8.112 regime disciplinar processo administrativo aula"
+    },
+    {
+     "t": "Lei 14.133/2021: licitações",
+     "q": "lei 14.133 licitações aula concurso"
+    },
+    {
+     "t": "Responsabilidade civil do Estado",
+     "q": "responsabilidade civil do estado aula concurso"
+    },
+    {
+     "t": "Improbidade (Lei 8.429 com a 14.230)",
+     "q": "improbidade administrativa lei 14.230 aula"
+    },
+    {
+     "t": "Controle da Administração",
+     "q": "controle da administração pública aula concurso"
+    }
+   ]
+  },
+  "etica": {
+   "teoria": [
+    "d1171",
+    "d6029",
+    "d9203",
+    "l8112"
+   ],
+   "topicos": [
+    {
+     "t": "Decreto 1.171/94: Código de Ética",
+     "q": "decreto 1.171 código de ética servidor aula"
+    },
+    {
+     "t": "Decreto 6.029/2007: Sistema de Gestão da Ética",
+     "q": "decreto 6.029 comissão de ética aula"
+    },
+    {
+     "t": "Decreto 9.203/2017: Governança",
+     "q": "decreto 9.203 governança pública aula"
+    },
+    {
+     "t": "Ética e moral: conceitos",
+     "q": "ética e moral serviço público aula concurso"
+    }
+   ]
+  },
+  "rlm": {
+   "teoria": [
+    "w-logica",
+    "w-verdade",
+    "w-conjuntos",
+    "w-comb",
+    "w-prob",
+    "w-regra3",
+    "w-porc",
+    "w-pa",
+    "w-pg"
+   ],
+   "topicos": [
+    {
+     "t": "Lógica proposicional e tabela-verdade",
+     "q": "lógica proposicional tabela verdade aula concurso"
+    },
+    {
+     "t": "Equivalências e negação",
+     "q": "equivalências lógicas negação aula concurso"
+    },
+    {
+     "t": "Conjuntos",
+     "q": "teoria dos conjuntos aula concurso"
+    },
+    {
+     "t": "Análise combinatória",
+     "q": "análise combinatória aula concurso"
+    },
+    {
+     "t": "Probabilidade",
+     "q": "probabilidade aula concurso"
+    },
+    {
+     "t": "Razão, proporção e regra de três",
+     "q": "razão proporção regra de três aula concurso"
+    },
+    {
+     "t": "Porcentagem",
+     "q": "porcentagem aula concurso"
+    },
+    {
+     "t": "Sequências, PA e PG",
+     "q": "progressão aritmética geométrica aula concurso"
+    }
+   ]
+  },
+  "estatistica": {
+   "teoria": [
+    "w-estat",
+    "w-media",
+    "w-dp"
+   ],
+   "topicos": [
+    {
+     "t": "Medidas de posição: média, mediana e moda",
+     "q": "média mediana moda aula concurso"
+    },
+    {
+     "t": "Medidas de dispersão",
+     "q": "desvio padrão variância aula concurso"
+    },
+    {
+     "t": "Leitura de tabelas e gráficos",
+     "q": "interpretação de gráficos e tabelas estatística aula concurso"
+    }
+   ]
+  },
+  "informatica": {
+   "teoria": [
+    "w-windows",
+    "w-linux",
+    "w-excel",
+    "w-segur",
+    "w-malware",
+    "w-firewall",
+    "w-backup",
+    "w-nuvem",
+    "w-osi"
+   ],
+   "topicos": [
+    {
+     "t": "Windows e atalhos",
+     "q": "windows atalhos informática concurso aula"
+    },
+    {
+     "t": "Linux: comandos e conceitos",
+     "q": "linux informática concurso aula"
+    },
+    {
+     "t": "Excel e LibreOffice Calc: fórmulas",
+     "q": "excel fórmulas funções informática concurso aula"
+    },
+    {
+     "t": "Word e LibreOffice Writer",
+     "q": "word writer informática concurso aula"
+    },
+    {
+     "t": "Redes, internet e protocolos",
+     "q": "redes de computadores internet protocolos concurso aula"
+    },
+    {
+     "t": "Navegadores e e-mail",
+     "q": "navegadores correio eletrônico informática concurso aula"
+    },
+    {
+     "t": "Segurança da informação e malwares",
+     "q": "segurança da informação malware concurso aula"
+    },
+    {
+     "t": "Backup e computação em nuvem",
+     "q": "backup computação em nuvem concurso aula"
+    }
+   ]
+  },
+  "penal": {
+   "teoria": [
+    "cp"
+   ],
+   "topicos": [
+    {
+     "t": "Teoria do crime: fato típico",
+     "q": "teoria do crime fato típico aula concurso"
+    },
+    {
+     "t": "Dolo, culpa e erro de tipo",
+     "q": "dolo culpa erro de tipo aula concurso"
+    },
+    {
+     "t": "Iter criminis e tentativa",
+     "q": "tentativa desistência voluntária arrependimento aula"
+    },
+    {
+     "t": "Ilicitude e excludentes",
+     "q": "excludentes de ilicitude legítima defesa aula concurso"
+    },
+    {
+     "t": "Culpabilidade",
+     "q": "culpabilidade imputabilidade aula concurso"
+    },
+    {
+     "t": "Concurso de crimes",
+     "q": "concurso de crimes aula concurso"
+    },
+    {
+     "t": "Crimes contra a Administração Pública",
+     "q": "crimes contra a administração pública peculato corrupção aula"
+    },
+    {
+     "t": "Extinção da punibilidade e prescrição",
+     "q": "prescrição extinção da punibilidade aula concurso"
+    }
+   ]
+  },
+  "processual-penal": {
+   "teoria": [
+    "cpp",
+    "l9099"
+   ],
+   "topicos": [
+    {
+     "t": "Inquérito policial",
+     "q": "inquérito policial aula concurso"
+    },
+    {
+     "t": "Ação penal",
+     "q": "ação penal pública privada aula concurso"
+    },
+    {
+     "t": "Provas e provas ilícitas",
+     "q": "provas processo penal provas ilícitas aula"
+    },
+    {
+     "t": "Prisão em flagrante",
+     "q": "prisão em flagrante aula concurso"
+    },
+    {
+     "t": "Prisão preventiva e temporária",
+     "q": "prisão preventiva temporária aula concurso"
+    },
+    {
+     "t": "Medidas cautelares, fiança e liberdade provisória",
+     "q": "medidas cautelares fiança liberdade provisória aula"
+    },
+    {
+     "t": "Competência",
+     "q": "competência processo penal aula concurso"
+    },
+    {
+     "t": "TCO e Juizados Especiais",
+     "q": "lei 9.099 juizados especiais criminais TCO aula"
+    }
+   ]
+  },
+  "leg-especial": {
+   "teoria": [
+    "l11343",
+    "l10826",
+    "l13869",
+    "l9455",
+    "l8072",
+    "eca",
+    "l9605",
+    "l12037",
+    "l12830",
+    "l13344",
+    "l13022"
+   ],
+   "topicos": [
+    {
+     "t": "Lei de Drogas (11.343/2006)",
+     "q": "lei de drogas 11.343 aula concurso"
+    },
+    {
+     "t": "Estatuto do Desarmamento (10.826/2003)",
+     "q": "estatuto do desarmamento aula concurso"
+    },
+    {
+     "t": "Abuso de autoridade (13.869/2019)",
+     "q": "lei de abuso de autoridade 13.869 aula concurso"
+    },
+    {
+     "t": "Tortura (9.455/1997)",
+     "q": "lei de tortura 9.455 aula concurso"
+    },
+    {
+     "t": "Crimes hediondos (8.072/1990)",
+     "q": "lei de crimes hediondos aula concurso"
+    },
+    {
+     "t": "ECA: atos infracionais e crimes",
+     "q": "eca estatuto da criança e do adolescente aula concurso policial"
+    },
+    {
+     "t": "Crimes ambientais (9.605/1998)",
+     "q": "lei de crimes ambientais aula concurso"
+    }
+   ]
+  },
+  "direitos-humanos": {
+   "teoria": [
+    "dudh",
+    "d678",
+    "cf"
+   ],
+   "topicos": [
+    {
+     "t": "Declaração Universal dos Direitos Humanos",
+     "q": "declaração universal dos direitos humanos aula concurso"
+    },
+    {
+     "t": "Pacto de San José da Costa Rica",
+     "q": "pacto de são josé da costa rica convenção americana aula concurso"
+    },
+    {
+     "t": "Tratados de direitos humanos e art. 5º, § 3º",
+     "q": "tratados internacionais direitos humanos emenda constitucional aula"
+    }
+   ]
+  },
+  "transito": {
+   "teoria": [
+    "ctb",
+    "l14071",
+    "l5970",
+    "contran",
+    "prf"
+   ],
+   "topicos": [
+    {
+     "t": "CTB: normas gerais de circulação e conduta",
+     "q": "CTB normas gerais de circulação e conduta aula PRF"
+    },
+    {
+     "t": "CTB: sinalização de trânsito",
+     "q": "CTB sinalização aula PRF"
+    },
+    {
+     "t": "CTB: habilitação",
+     "q": "CTB habilitação CNH aula PRF"
+    },
+    {
+     "t": "CTB: infrações e penalidades",
+     "q": "CTB infrações penalidades aula PRF"
+    },
+    {
+     "t": "CTB: medidas administrativas e processo",
+     "q": "CTB medidas administrativas processo administrativo aula PRF"
+    },
+    {
+     "t": "CTB: crimes de trânsito",
+     "q": "CTB crimes de trânsito aula PRF"
+    },
+    {
+     "t": "Resoluções do CONTRAN",
+     "q": "resoluções CONTRAN aula PRF"
+    },
+    {
+     "t": "Lei 14.071/2020: o que mudou",
+     "q": "lei 14.071 mudanças CTB aula"
+    }
+   ]
+  },
+  "fisica": {
+   "teoria": [
+    "w-cinem",
+    "w-newton"
+   ],
+   "topicos": [
+    {
+     "t": "Cinemática: MU e MUV",
+     "q": "cinemática MU MUV aula PRF física"
+    },
+    {
+     "t": "Leis de Newton e atrito",
+     "q": "leis de newton atrito aula PRF física"
+    },
+    {
+     "t": "Energia, trabalho e colisões",
+     "q": "trabalho energia quantidade de movimento aula PRF"
+    }
+   ]
+  },
+  "geopolitica": {
+   "teoria": [
+    "w-mercosul"
+   ],
+   "topicos": [
+    {
+     "t": "Geopolítica brasileira e fronteiras",
+     "q": "geopolítica brasileira PRF aula"
+    },
+    {
+     "t": "Infraestrutura e transportes no Brasil",
+     "q": "infraestrutura de transportes brasil aula concurso"
+    }
+   ]
+  },
+  "lingua-estrangeira": {
+   "teoria": [],
+   "topicos": [
+    {
+     "t": "Inglês para concursos: interpretação de texto",
+     "q": "inglês interpretação de texto Cebraspe aula"
+    },
+    {
+     "t": "Espanhol para concursos: interpretação de texto",
+     "q": "espanhol interpretação de texto Cebraspe aula"
+    }
+   ]
+  },
+  "previdenciario": {
+   "teoria": [
+    "cf",
+    "ec103",
+    "l8212",
+    "l8213",
+    "l8742",
+    "d3048",
+    "l10855",
+    "inss"
+   ],
+   "topicos": [
+    {
+     "t": "Seguridade Social: princípios e organização",
+     "q": "seguridade social princípios INSS aula"
+    },
+    {
+     "t": "Segurados e dependentes",
+     "q": "segurados e dependentes RGPS aula INSS"
+    },
+    {
+     "t": "Qualidade de segurado e período de graça",
+     "q": "qualidade de segurado período de graça aula INSS"
+    },
+    {
+     "t": "Carência",
+     "q": "carência previdenciária aula INSS"
+    },
+    {
+     "t": "Aposentadorias do RGPS após a EC 103/2019",
+     "q": "aposentadorias EC 103 regras aula INSS"
+    },
+    {
+     "t": "Auxílios, salário-maternidade e salário-família",
+     "q": "auxílio por incapacidade salário maternidade família aula INSS"
+    },
+    {
+     "t": "Pensão por morte e auxílio-reclusão",
+     "q": "pensão por morte auxílio reclusão aula INSS"
+    },
+    {
+     "t": "Custeio (Lei 8.212/91)",
+     "q": "custeio seguridade social lei 8.212 aula INSS"
+    },
+    {
+     "t": "LOAS e BPC",
+     "q": "LOAS BPC aula INSS"
+    },
+    {
+     "t": "Decadência e prescrição",
+     "q": "decadência prescrição previdenciário aula INSS"
+    },
+    {
+     "t": "Crimes contra a Seguridade Social",
+     "q": "crimes contra a seguridade social apropriação indébita previdenciária aula"
+    }
+   ]
+  },
+  "administracao": {
+   "teoria": [
+    "w-adm"
+   ],
+   "topicos": [
+    {
+     "t": "Funções da administração: planejar, organizar, dirigir e controlar",
+     "q": "funções da administração PDCA planejamento organização direção controle aula"
+    },
+    {
+     "t": "Teorias da administração",
+     "q": "teorias da administração aula concurso"
+    },
+    {
+     "t": "Gestão de pessoas, liderança e motivação",
+     "q": "gestão de pessoas liderança motivação aula concurso"
+    },
+    {
+     "t": "Gestão de materiais e estoques",
+     "q": "gestão de materiais estoques aula concurso"
+    }
+   ]
+  },
+  "arquivologia": {
+   "teoria": [
+    "l8159",
+    "w-arquivo"
+   ],
+   "topicos": [
+    {
+     "t": "Princípios e conceitos de Arquivologia",
+     "q": "arquivologia conceitos princípios aula concurso"
+    },
+    {
+     "t": "Ciclo de vida: três idades",
+     "q": "teoria das três idades arquivo aula"
+    },
+    {
+     "t": "Classificação e tabela de temporalidade",
+     "q": "classificação tabela de temporalidade arquivo aula"
+    },
+    {
+     "t": "Protocolo e gestão documental",
+     "q": "protocolo gestão documental aula concurso"
+    }
+   ]
+  },
+  "leg-prf": {
+   "teoria": [
+    "cf",
+    "ctb",
+    "d1655",
+    "l9654",
+    "prf"
+   ],
+   "topicos": [
+    {
+     "t": "PRF: competências e carreira",
+     "q": "PRF competências art. 144 decreto 1.655 aula"
+    }
+   ]
+  },
+  "contabilidade": {
+   "teoria": [
+    "w-contab",
+    "w-balanco"
+   ],
+   "topicos": [
+    {
+     "t": "Patrimônio e equação fundamental",
+     "q": "contabilidade geral patrimônio ativo passivo aula concurso"
+    },
+    {
+     "t": "Débito, crédito e lançamentos",
+     "q": "contabilidade geral débito crédito método das partidas dobradas aula"
+    },
+    {
+     "t": "Balanço patrimonial e DRE",
+     "q": "balanço patrimonial DRE contabilidade aula concurso"
+    },
+    {
+     "t": "Regime de competência",
+     "q": "regime de competência contabilidade aula"
+    }
+   ]
+  },
+  "conhecimentos-to": {
+   "teoria": [
+    "w-to",
+    "w-histto",
+    "al-to",
+    "l14735"
+   ],
+   "topicos": [
+    {
+     "t": "História do Tocantins",
+     "q": "história do tocantins concurso PC-TO aula"
+    },
+    {
+     "t": "Geografia do Tocantins",
+     "q": "geografia do tocantins concurso aula"
+    },
+    {
+     "t": "Estatuto da PC-TO (Lei 3.461/2019)",
+     "q": "estatuto polícia civil tocantins lei 3.461 aula"
+    }
+   ]
+  },
+  "leg-estadual-to": {
+   "teoria": [
+    "al-to",
+    "l14735"
+   ],
+   "topicos": [
+    {
+     "t": "Legislação estadual da PC-TO",
+     "q": "estatuto polícia civil tocantins lei 3.461 aula"
+    }
+   ]
+  },
+  "criminologia": {
+   "teoria": [
+    "w-crimin"
+   ],
+   "topicos": [
+    {
+     "t": "Criminologia",
+     "q": "criminologia aula concurso delegado"
+    }
+   ]
+  },
+  "medicina-legal": {
+   "teoria": [
+    "w-medleg"
+   ],
+   "topicos": [
+    {
+     "t": "Medicina Legal",
+     "q": "medicina legal aula concurso delegado"
+    }
+   ]
+  },
+  "civil": {
+   "teoria": [],
+   "topicos": [
+    {
+     "t": "Direito Civil",
+     "q": "direito civil aula concurso delegado"
+    }
+   ]
+  },
+  "empresarial": {
+   "teoria": [],
+   "topicos": [
+    {
+     "t": "Direito Empresarial",
+     "q": "direito empresarial aula concurso delegado"
+    }
+   ]
+  },
+  "tributario": {
+   "teoria": [],
+   "topicos": [
+    {
+     "t": "Direito Tributário",
+     "q": "direito tributário aula concurso delegado"
+    }
+   ]
+  },
+  "ambiental": {
+   "teoria": [
+    "l9605"
+   ],
+   "topicos": [
+    {
+     "t": "Direito Ambiental",
+     "q": "direito ambiental aula concurso delegado"
+    }
+   ]
+  },
+  "perito-especifico": {
+   "teoria": [],
+   "topicos": [
+    {
+     "t": "Conhecimentos específicos de Perito Oficial (conforme a área)",
+     "q": "perito criminal oficial conhecimentos específicos aula concurso"
+    }
+   ]
+  }
+ },
+ "provasAnteriores": [
+  {
+   "titulo": "PRF Policial 2021 — edital, provas, gabaritos e padrão de resposta (Cebraspe)",
+   "url": "https://www.cebraspe.org.br/concursos/prf_21",
+   "cargos": [
+    "prf-policial"
+   ],
+   "banca": "Cebraspe"
+  },
+  {
+   "titulo": "INSS 2022 — edital, provas nacional e GEX Guarulhos, gabaritos (Cebraspe)",
+   "url": "https://www.cebraspe.org.br/concursos/inss_22",
+   "cargos": [
+    "inss-tecnico"
+   ],
+   "banca": "Cebraspe"
+  },
+  {
+   "titulo": "PC-TO 2026 — Oficial Investigador (Cebraspe)",
+   "url": "https://www.cebraspe.org.br/concursos/pc_to_26_oficial",
+   "cargos": [
+    "pcto-oficial"
+   ],
+   "banca": "Cebraspe"
+  },
+  {
+   "titulo": "PC-TO 2026 — Delegado (Cebraspe)",
+   "url": "https://www.cebraspe.org.br/concursos/pc_to_26_delegado",
+   "cargos": [
+    "pcto-delegado"
+   ],
+   "banca": "Cebraspe"
+  },
+  {
+   "titulo": "PC-TO 2026 — Perito Oficial (Cebraspe)",
+   "url": "https://www.cebraspe.org.br/concursos/pc_to_26_perito",
+   "cargos": [
+    "pcto-perito"
+   ],
+   "banca": "Cebraspe"
+  },
+  {
+   "titulo": "PCI Concursos — provas e gabaritos de concursos anteriores (inclui PRF Administrativo/FUNCAB 2014)",
+   "url": "https://www.pciconcursos.com.br/",
+   "cargos": [
+    "prf-adm",
+    "prf-policial",
+    "inss-tecnico",
+    "pcto-oficial",
+    "pcto-perito",
+    "pcto-delegado"
+   ],
+   "banca": "Vários"
+  }
+ ],
+ "provasObservacao": "As provas oficiais anteriores são públicas nos sites da banca. Este painel não reproduz o texto delas: use os links para resolver as provas e seus gabaritos definitivos. As questões do banco local são inéditas e seguem o estilo de cada banca."
+}
