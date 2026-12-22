@@ -1348,6 +1348,3859 @@
    "gabarito": "C",
    "comentario": "Art. 147, § 2º, do CTB: 10 anos (menos de 50), 5 anos (de 50 a menos de 70) e 3 anos (70 ou mais).",
    "base": "CTB, art. 147, § 2º"
+  },
+  {
+   "id": "INE-CEB-PORT-007",
+   "cargos": [
+    "prf-policial",
+    "inss-tecnico"
+   ],
+   "disciplina": "portugues",
+   "assunto": "Concordância verbal",
+   "subassunto": "Verbo haver no sentido de existir",
+   "formato": "CE",
+   "dificuldade": "Fácil",
+   "raciocinio": "Conceitual",
+   "enunciado": "Em \"Houve muitos candidatos na prova\", o verbo haver é impessoal, pois equivale a existir; por isso permanece no singular, e a forma \"Houveram muitos candidatos na prova\" contraria a norma-padrão.",
+   "gabarito": "C",
+   "comentario": "O verbo haver com sentido de existir ou ocorrer é impessoal e fica sempre na terceira pessoa do singular, ainda que o complemento esteja no plural. \"Houveram\" é erro comum.",
+   "base": "Gramática normativa - verbos impessoais"
+  },
+  {
+   "id": "INE-CEB-PORT-008",
+   "cargos": [
+    "prf-policial",
+    "inss-tecnico"
+   ],
+   "disciplina": "portugues",
+   "assunto": "Regência verbal",
+   "subassunto": "Verbo preferir",
+   "formato": "CE",
+   "dificuldade": "Média",
+   "raciocinio": "Conceitual",
+   "enunciado": "De acordo com a norma-padrão, a regência do verbo preferir autoriza a construção \"Prefiro estudar à noite a estudar de manhã\" e rejeita construções com \"mais ... do que\", como em \"Prefiro mais estudar à noite do que de manhã\".",
+   "gabarito": "C",
+   "comentario": "Preferir é transitivo direto e indireto (prefere-se algo A outra coisa). Reforços como \"mais\" e \"do que\" são considerados inadequados na norma-padrão.",
+   "base": "Gramática normativa - regência verbal",
+   "atencao": "Regência de 'preferir': posição das gramáticas normativas; há divergência entre autores."
+  },
+  {
+   "id": "INE-CEB-PORT-009",
+   "cargos": [
+    "prf-policial",
+    "inss-tecnico"
+   ],
+   "disciplina": "portugues",
+   "assunto": "Crase",
+   "subassunto": "Crase antes de nomes de lugares",
+   "formato": "CE",
+   "dificuldade": "Fácil",
+   "raciocinio": "Conceitual",
+   "enunciado": "Em \"Os peritos viajaram à Bahia\", o acento grave é correto porque o nome Bahia admite artigo; já em \"Os peritos viajaram a Brasília\", não ocorre crase, porque Brasília rejeita artigo.",
+   "gabarito": "C",
+   "comentario": "Verifica-se a crase pela troca por \"voltar\": \"voltaram da Bahia\" (admite artigo, portanto há crase) e \"voltaram de Brasília\" (sem artigo, portanto sem crase).",
+   "base": "Gramática normativa - crase"
+  },
+  {
+   "id": "INE-CEB-PORT-010",
+   "cargos": [
+    "prf-policial",
+    "inss-tecnico"
+   ],
+   "disciplina": "portugues",
+   "assunto": "Colocação pronominal",
+   "subassunto": "Ênclise e próclise",
+   "formato": "CE",
+   "dificuldade": "Média",
+   "raciocinio": "Conceitual",
+   "enunciado": "Em \"Esqueceram-se de assinar o termo\", a ênclise é inadequada, porque o verbo está no pretérito perfeito e, nesse caso, a norma-padrão exige sempre a próclise.",
+   "gabarito": "E",
+   "comentario": "Não há palavra atrativa antes do verbo, e a próclise não é admitida em início absoluto de oração na norma-padrão; logo, a ênclise é a colocação correta. O erro está na generalização \"sempre\" atribuída ao pretérito perfeito.",
+   "base": "Gramática normativa - colocação pronominal"
+  },
+  {
+   "id": "INE-CEB-PORT-011",
+   "cargos": [
+    "prf-policial",
+    "inss-tecnico"
+   ],
+   "disciplina": "portugues",
+   "assunto": "Redação oficial",
+   "subassunto": "Fechos de comunicações",
+   "formato": "CE",
+   "dificuldade": "Média",
+   "raciocinio": "Literalidade",
+   "enunciado": "Segundo o Manual de Redação da Presidência da República, o fecho \"Respeitosamente\" é empregado em comunicações dirigidas a autoridades de hierarquia superior, enquanto \"Atenciosamente\" é utilizado para autoridades de mesma hierarquia ou de hierarquia inferior.",
+   "gabarito": "C",
+   "comentario": "O Manual atual adota apenas dois fechos: Respeitosamente (para autoridades superiores, inclusive o Presidente da República) e Atenciosamente (para autoridades de mesma hierarquia ou inferiores).",
+   "base": "Manual de Redação da Presidência da República (3ª ed., 2018) - fechos",
+   "atencao": "Fechos da redação oficial conforme a 3ª edição do Manual (2018); confirme na edição que você adota."
+  },
+  {
+   "id": "INE-CEB-PORT-012",
+   "cargos": [
+    "prf-policial",
+    "inss-tecnico"
+   ],
+   "disciplina": "portugues",
+   "assunto": "Interpretação de texto",
+   "subassunto": "Inferência",
+   "formato": "CE",
+   "dificuldade": "Média",
+   "raciocinio": "Interpretação",
+   "enunciado": "Texto: A cidade só adotou o rodízio de veículos depois que o trânsito superou a capacidade das vias. Antes disso, as autoridades sustentavam que bastaria ampliar o transporte coletivo. Hoje, reconhecem que as duas medidas são complementares.\n\nAcerca desse texto, julgue o item: O texto indica que o rodízio substituiu a política de ampliação do transporte coletivo, a qual foi abandonada pelas autoridades.",
+   "gabarito": "E",
+   "comentario": "O texto afirma que as medidas são complementares, e não que uma substituiu a outra. A ampliação do transporte coletivo não foi abandonada; deixou de ser considerada suficiente.",
+   "base": "Interpretação textual - inferência e relação entre ideias"
+  },
+  {
+   "id": "INE-CEB-PORT-013",
+   "cargos": [
+    "prf-policial",
+    "inss-tecnico"
+   ],
+   "disciplina": "portugues",
+   "assunto": "Pontuação",
+   "subassunto": "Vírgula entre sujeito e verbo",
+   "formato": "CE",
+   "dificuldade": "Fácil",
+   "raciocinio": "Conceitual",
+   "enunciado": "Está de acordo com a norma-padrão a pontuação em \"Os alunos aprovados no concurso, receberam o certificado\", pois a vírgula marca a pausa entre o sujeito e o verbo.",
+   "gabarito": "E",
+   "comentario": "Em regra, não se separa o sujeito do verbo por vírgula. A vírgula só seria admitida se houvesse termo intercalado fechado por outra vírgula.",
+   "base": "Gramática normativa - pontuação"
+  },
+  {
+   "id": "INE-CEB-PORT-014",
+   "cargos": [
+    "prf-policial",
+    "inss-tecnico"
+   ],
+   "disciplina": "portugues",
+   "assunto": "Regência verbal",
+   "subassunto": "Pronome relativo com preposição",
+   "formato": "CE",
+   "dificuldade": "Difícil",
+   "raciocinio": "Integração",
+   "enunciado": "O período \"Os documentos que o delegado se referiu estavam arquivados\" está de acordo com a norma-padrão, pois o pronome relativo \"que\" dispensa preposição quando o verbo é pronominal.",
+   "gabarito": "E",
+   "comentario": "Referir-se exige a preposição a; o correto é \"Os documentos a que o delegado se referiu estavam arquivados\". A preposição exigida pelo verbo deve anteceder o pronome relativo.",
+   "base": "Gramática normativa - regência e pronome relativo"
+  },
+  {
+   "id": "INE-CEB-PORT-015",
+   "cargos": [
+    "pcto-oficial",
+    "pcto-perito",
+    "prf-adm"
+   ],
+   "disciplina": "portugues",
+   "assunto": "Interpretação de texto",
+   "subassunto": "Inferência",
+   "formato": "ME",
+   "dificuldade": "Média",
+   "raciocinio": "Interpretação",
+   "enunciado": "Leia o texto: \"A leitura em voz alta, hoje relegada a segundo plano em muitas escolas, ajudava o aluno a perceber o ritmo das frases e a pontuação como marcas de sentido, e não como simples enfeites. Quem lê apenas com os olhos tende a atravessar o texto depressa demais, sem notar o que a pausa quer dizer.\"\n\nDepreende-se do texto que",
+   "alternativas": {
+    "A": "a pontuação é dispensável em textos destinados à leitura silenciosa.",
+    "B": "a leitura em voz alta contribui para que o leitor perceba que a pontuação produz sentido.",
+    "C": "a leitura silenciosa é naturalmente mais atenta às pausas do que a leitura oralizada.",
+    "D": "as escolas aboliram por completo a leitura em voz alta.",
+    "E": "o ritmo das frases independe da pontuação empregada."
+   },
+   "gabarito": "B",
+   "comentario": "O texto liga a leitura em voz alta à percepção do ritmo e da pontuação como marcas de sentido. A alternativa A contraria a ideia de pontuação como marca de sentido; C inverte a comparação feita no texto; D extrapola \"relegada a segundo plano\" para \"aboliram por completo\"; E contradiz o texto.",
+   "base": "Interpretação textual - inferência"
+  },
+  {
+   "id": "INE-CEB-PORT-016",
+   "cargos": [
+    "pcto-oficial",
+    "pcto-perito",
+    "prf-adm"
+   ],
+   "disciplina": "portugues",
+   "assunto": "Concordância verbal",
+   "subassunto": "Verbos haver, fazer e nomes próprios plurais",
+   "formato": "ME",
+   "dificuldade": "Fácil",
+   "raciocinio": "Conceitual",
+   "enunciado": "Assinale a alternativa em que a concordância verbal está de acordo com a norma-padrão.",
+   "alternativas": {
+    "A": "Fazem dois anos que o perito se aposentou.",
+    "B": "Houveram falhas no sistema durante a noite.",
+    "C": "Haviam muitos candidatos na fila de entrada.",
+    "D": "Faz dois anos que o perito se aposentou.",
+    "E": "Os Estados Unidos é um país de grande extensão territorial."
+   },
+   "gabarito": "D",
+   "comentario": "Fazer indicando tempo decorrido e haver com sentido de existir são impessoais e ficam no singular. Os Estados Unidos, com artigo no plural, pede verbo no plural (\"são\"). A forma correta é \"Faz dois anos\".",
+   "base": "Gramática normativa - concordância verbal"
+  },
+  {
+   "id": "INE-CEB-PORT-017",
+   "cargos": [
+    "pcto-oficial",
+    "pcto-perito",
+    "prf-adm"
+   ],
+   "disciplina": "portugues",
+   "assunto": "Regência verbal",
+   "subassunto": "Preferir, assistir, chegar e esquecer",
+   "formato": "ME",
+   "dificuldade": "Média",
+   "raciocinio": "Conceitual",
+   "enunciado": "Assinale a alternativa em que a regência verbal está de acordo com a norma-padrão.",
+   "alternativas": {
+    "A": "O chefe preferiu o plano antigo ao novo.",
+    "B": "Prefiro mais caminhar do que correr.",
+    "C": "O filme que assistimos ontem foi excelente.",
+    "D": "Chegamos na cidade ao amanhecer.",
+    "E": "Esqueci do prazo de entrega do relatório."
+   },
+   "gabarito": "A",
+   "comentario": "Preferir pede complemento direto e indireto com a (\"o plano antigo ao novo\"). Em B, preferir não admite \"mais ... do que\"; em C, o correto seria \"a que assistimos\"; em D, \"chegamos à cidade\"; em E, \"esqueci o prazo\" ou \"esqueci-me do prazo\".",
+   "base": "Gramática normativa - regência verbal",
+   "atencao": "Regência de 'preferir': posição das gramáticas normativas; há divergência entre autores."
+  },
+  {
+   "id": "INE-CEB-PORT-018",
+   "cargos": [
+    "pcto-oficial",
+    "pcto-perito",
+    "prf-adm"
+   ],
+   "disciplina": "portugues",
+   "assunto": "Crase",
+   "subassunto": "Casos de uso e de proibição",
+   "formato": "ME",
+   "dificuldade": "Fácil",
+   "raciocinio": "Conceitual",
+   "enunciado": "Assinale a alternativa em que o sinal indicativo de crase está empregado de acordo com a norma-padrão.",
+   "alternativas": {
+    "A": "A prova começa às 8h, mas o portão abre à partir das 7h.",
+    "B": "Os dois ficaram frente à frente na audiência.",
+    "C": "Não faça críticas à ninguém sem provas.",
+    "D": "O réu compareceu à uma audiência de custódia.",
+    "E": "O servidor dirigiu-se à agência bancária antes do meio-dia."
+   },
+   "gabarito": "E",
+   "comentario": "Em E, há preposição de \"dirigir-se\" e artigo de \"agência\". Em A, \"a partir de\" não tem crase; em B, não há crase entre palavras repetidas; em C, \"ninguém\" rejeita artigo; em D, \"uma\" é artigo indefinido.",
+   "base": "Gramática normativa - crase"
+  },
+  {
+   "id": "INE-CEB-PORT-019",
+   "cargos": [
+    "pcto-oficial",
+    "pcto-perito",
+    "prf-adm"
+   ],
+   "disciplina": "portugues",
+   "assunto": "Pontuação",
+   "subassunto": "Emprego da vírgula",
+   "formato": "ME",
+   "dificuldade": "Média",
+   "raciocinio": "Conceitual",
+   "enunciado": "Assinale a alternativa em que a pontuação está de acordo com a norma-padrão.",
+   "alternativas": {
+    "A": "O diretor, anunciou os resultados.",
+    "B": "A comissão informou, que o prazo terminou.",
+    "C": "Compraram canetas, papéis, grampos e pastas para o setor.",
+    "D": "Maria, e João chegaram atrasados à reunião.",
+    "E": "Senhor Diretor solicito que o processo seja analisado."
+   },
+   "gabarito": "C",
+   "comentario": "A vírgula separa elementos de uma enumeração. Em A e B, a vírgula separa sujeito de verbo e verbo de objeto direto; em D, há vírgula antes de \"e\" ligando sujeito composto; em E, o vocativo \"Senhor Diretor\" deve ser seguido de vírgula.",
+   "base": "Gramática normativa - pontuação"
+  },
+  {
+   "id": "INE-CEB-PORT-020",
+   "cargos": [
+    "pcto-oficial",
+    "pcto-perito",
+    "prf-adm"
+   ],
+   "disciplina": "portugues",
+   "assunto": "Coesão",
+   "subassunto": "Relações lógicas e reescrita",
+   "formato": "ME",
+   "dificuldade": "Média",
+   "raciocinio": "Lógico",
+   "enunciado": "Considere o período: \"O sistema foi atualizado; contudo, as falhas persistiram.\" Assinale a reescrita que mantém o sentido original e a correção gramatical.",
+   "alternativas": {
+    "A": "Porque o sistema foi atualizado, as falhas persistiram.",
+    "B": "O sistema foi atualizado, portanto as falhas persistiram.",
+    "C": "Conquanto o sistema foi atualizado, as falhas persistiram.",
+    "D": "Embora o sistema tenha sido atualizado, as falhas persistiram.",
+    "E": "Caso o sistema fosse atualizado, as falhas persistiriam."
+   },
+   "gabarito": "D",
+   "comentario": "\"Contudo\" é adversativo; \"embora\" expressa concessão com sentido próximo e exige subjuntivo. A traz causa; B, conclusão; C, concessão com verbo no indicativo (erro); E, condição.",
+   "base": "Gramática normativa - conectores e orações subordinadas"
+  },
+  {
+   "id": "INE-CEB-PORT-021",
+   "cargos": [
+    "pcto-oficial",
+    "pcto-perito",
+    "prf-adm"
+   ],
+   "disciplina": "portugues",
+   "assunto": "Redação oficial",
+   "subassunto": "Características da redação oficial",
+   "formato": "ME",
+   "dificuldade": "Fácil",
+   "raciocinio": "Literalidade",
+   "enunciado": "Segundo o Manual de Redação da Presidência da República, é característica da redação oficial",
+   "alternativas": {
+    "A": "a impessoalidade, que afasta marcas de subjetividade do redator e favorece a uniformidade da comunicação.",
+    "B": "o uso de linguagem coloquial, a fim de aproximar o servidor do cidadão.",
+    "C": "o emprego de termos rebuscados, para demonstrar erudição do redator.",
+    "D": "a utilização de gírias e expressões regionais, para dar identidade ao órgão.",
+    "E": "a ausência de padronização, em respeito à criatividade do redator."
+   },
+   "gabarito": "A",
+   "comentario": "O Manual indica como atributos a impessoalidade, o uso do padrão culto, a clareza, a concisão, a formalidade e a padronização. As demais alternativas contradizem esses atributos.",
+   "base": "Manual de Redação da Presidência da República (3ª ed., 2018)"
+  },
+  {
+   "id": "INE-CEB-PORT-022",
+   "cargos": [
+    "pcto-oficial",
+    "pcto-perito",
+    "prf-adm"
+   ],
+   "disciplina": "portugues",
+   "assunto": "Interpretação de texto",
+   "subassunto": "Inferência e leitura crítica",
+   "formato": "ME",
+   "dificuldade": "Difícil",
+   "raciocinio": "Integração",
+   "enunciado": "Leia o texto: \"O edital previa inscrições até sexta-feira, mas o sistema ficou fora do ar na quinta à noite. Diante disso, a organização divulgou que, 'por razões técnicas', o prazo se estenderia por mais quarenta e oito horas, sem esclarecer se havia candidatos prejudicados.\"\n\nÉ possível inferir do texto que",
+   "alternativas": {
+    "A": "a organização reconheceu que candidatos foram prejudicados pela falha.",
+    "B": "o prazo de inscrição terminou na sexta-feira, como previsto no edital.",
+    "C": "o sistema permaneceu fora do ar até o fim da prorrogação.",
+    "D": "as razões técnicas foram detalhadas em comunicado oficial.",
+    "E": "a prorrogação do prazo foi uma resposta à indisponibilidade do sistema, embora a organização não tenha detalhado seus efeitos sobre os candidatos."
+   },
+   "gabarito": "E",
+   "comentario": "Há relação causal implícita entre queda do sistema e prorrogação, mas o texto diz que a organização não esclareceu se houve candidatos prejudicados. As demais alternativas afirmam o que o texto nega ou não informa.",
+   "base": "Interpretação textual - inferência"
+  },
+  {
+   "id": "INE-CEB-INFO-008",
+   "cargos": [
+    "prf-policial",
+    "inss-tecnico"
+   ],
+   "disciplina": "informatica",
+   "assunto": "Sistemas operacionais",
+   "subassunto": "Gerenciador de Tarefas",
+   "formato": "CE",
+   "dificuldade": "Fácil",
+   "raciocinio": "Conceitual",
+   "enunciado": "No Windows, o Gerenciador de Tarefas pode ser aberto pela combinação de teclas Ctrl + Shift + Esc e permite, entre outras funções, encerrar processos que deixaram de responder.",
+   "gabarito": "C",
+   "comentario": "Ctrl+Shift+Esc abre diretamente o Gerenciador de Tarefas, que lista aplicativos e processos e permite finalizá-los.",
+   "base": "Windows - Gerenciador de Tarefas"
+  },
+  {
+   "id": "INE-CEB-INFO-009",
+   "cargos": [
+    "prf-policial",
+    "inss-tecnico"
+   ],
+   "disciplina": "informatica",
+   "assunto": "Correio eletrônico",
+   "subassunto": "Protocolos de e-mail",
+   "formato": "CE",
+   "dificuldade": "Fácil",
+   "raciocinio": "Conceitual",
+   "enunciado": "O protocolo SMTP é utilizado pelo cliente de correio eletrônico para o recebimento de mensagens armazenadas no servidor, ao passo que o envio de mensagens é realizado pelo protocolo IMAP.",
+   "gabarito": "E",
+   "comentario": "Os papéis estão invertidos: o SMTP é usado no envio (e na transferência entre servidores); IMAP e POP3 são usados no acesso e recebimento das mensagens.",
+   "base": "Redes - protocolos de e-mail"
+  },
+  {
+   "id": "INE-CEB-INFO-010",
+   "cargos": [
+    "prf-policial",
+    "inss-tecnico"
+   ],
+   "disciplina": "informatica",
+   "assunto": "Segurança da informação",
+   "subassunto": "Engenharia social e phishing",
+   "formato": "CE",
+   "dificuldade": "Média",
+   "raciocinio": "Conceitual",
+   "enunciado": "Phishing é uma técnica de engenharia social em que o atacante tenta induzir a vítima a fornecer dados sensíveis por meio de mensagens ou páginas falsas que imitam instituições legítimas.",
+   "gabarito": "C",
+   "comentario": "É a definição clássica de phishing: explora a confiança do usuário, e não necessariamente uma falha técnica do sistema.",
+   "base": "Segurança da informação - ataques"
+  },
+  {
+   "id": "INE-CEB-INFO-011",
+   "cargos": [
+    "prf-policial",
+    "inss-tecnico"
+   ],
+   "disciplina": "informatica",
+   "assunto": "Sistemas operacionais",
+   "subassunto": "Comandos básicos do Linux",
+   "formato": "CE",
+   "dificuldade": "Média",
+   "raciocinio": "Conceitual",
+   "enunciado": "No Linux, o comando mv serve exclusivamente para copiar arquivos, preservando o original no local de origem.",
+   "gabarito": "E",
+   "comentario": "O comando para copiar é cp. O mv move ou renomeia arquivos e diretórios, sem manter o original no local de origem. O termo \"exclusivamente\" também torna o item errado.",
+   "base": "Linux - comandos de arquivos"
+  },
+  {
+   "id": "INE-CEB-INFO-012",
+   "cargos": [
+    "prf-policial",
+    "inss-tecnico"
+   ],
+   "disciplina": "informatica",
+   "assunto": "Computação em nuvem",
+   "subassunto": "Modelos de serviço",
+   "formato": "CE",
+   "dificuldade": "Fácil",
+   "raciocinio": "Conceitual",
+   "enunciado": "No modelo de serviço SaaS (Software as a Service), o usuário acessa aplicações pela internet, em geral por navegador, sem precisar instalá-las localmente, cabendo ao provedor gerenciar a infraestrutura e a aplicação.",
+   "gabarito": "C",
+   "comentario": "SaaS entrega o software pronto como serviço. IaaS fornece infraestrutura virtualizada, e PaaS fornece plataforma para desenvolvimento.",
+   "base": "Computação em nuvem - modelos de serviço"
+  },
+  {
+   "id": "INE-CEB-INFO-013",
+   "cargos": [
+    "prf-policial",
+    "inss-tecnico"
+   ],
+   "disciplina": "informatica",
+   "assunto": "Planilhas",
+   "subassunto": "Funções estatísticas do Excel",
+   "formato": "CE",
+   "dificuldade": "Média",
+   "raciocinio": "Aplicação prática",
+   "enunciado": "Em uma planilha do Excel, as células A1, A2 e A3 contêm, respectivamente, os valores 2, 4 e 6, e a célula A4 está em branco. Nessa situação, a fórmula =MÉDIA(A1:A4) retorna o valor 3.",
+   "gabarito": "E",
+   "comentario": "A função MÉDIA ignora células vazias. A média é (2+4+6)/3 = 4, e não 12/4 = 3.",
+   "base": "Excel - função MÉDIA"
+  },
+  {
+   "id": "INE-CEB-INFO-014",
+   "cargos": [
+    "prf-policial",
+    "inss-tecnico"
+   ],
+   "disciplina": "informatica",
+   "assunto": "Segurança da informação",
+   "subassunto": "Backup diferencial e incremental",
+   "formato": "CE",
+   "dificuldade": "Difícil",
+   "raciocinio": "Aplicação prática",
+   "enunciado": "Em uma rotina com backup completo no domingo e backups diferenciais de segunda a sexta, para restaurar os dados até a quarta-feira são necessários o backup completo de domingo e todos os backups diferenciais de segunda, terça e quarta.",
+   "gabarito": "E",
+   "comentario": "O diferencial copia tudo o que mudou desde o último completo, sendo cumulativo. Basta o completo de domingo e o diferencial de quarta. Quem exigiria toda a cadeia seria o backup incremental.",
+   "base": "Segurança da informação - tipos de backup"
+  },
+  {
+   "id": "INE-CEB-INFO-015",
+   "cargos": [
+    "prf-policial",
+    "inss-tecnico"
+   ],
+   "disciplina": "informatica",
+   "assunto": "Segurança da informação",
+   "subassunto": "Assinatura digital e criptografia assimétrica",
+   "formato": "CE",
+   "dificuldade": "Difícil",
+   "raciocinio": "Conceitual",
+   "enunciado": "Na assinatura digital baseada em criptografia assimétrica, o signatário utiliza sua chave pública para assinar o documento, e o destinatário utiliza a chave privada correspondente para verificar a assinatura.",
+   "gabarito": "E",
+   "comentario": "O signatário assina com a chave privada, que é sigilosa, e a verificação é feita com a chave pública. Há inversão dos papéis das chaves.",
+   "base": "Segurança da informação - criptografia assimétrica"
+  },
+  {
+   "id": "INE-CEB-INFO-016",
+   "cargos": [
+    "pcto-oficial",
+    "prf-adm"
+   ],
+   "disciplina": "informatica",
+   "assunto": "Sistemas operacionais",
+   "subassunto": "Exclusão de arquivos no Windows",
+   "formato": "ME",
+   "dificuldade": "Fácil",
+   "raciocinio": "Conceitual",
+   "enunciado": "No Explorador de Arquivos do Windows, ao selecionar um arquivo armazenado no disco local e pressionar Shift + Delete, o sistema",
+   "alternativas": {
+    "A": "envia o arquivo à Lixeira, de onde poderá ser restaurado.",
+    "B": "oculta o arquivo, mantendo-o na mesma pasta.",
+    "C": "exclui o arquivo definitivamente, sem enviá-lo à Lixeira.",
+    "D": "move o arquivo para a pasta Documentos.",
+    "E": "cria uma cópia de segurança do arquivo na nuvem."
+   },
+   "gabarito": "C",
+   "comentario": "Shift+Delete ignora a Lixeira e exclui permanentemente (em regra com solicitação de confirmação). Apenas Delete envia à Lixeira.",
+   "base": "Windows - Explorador de Arquivos",
+   "atencao": "Comportamento do Windows depende da configuração (janela de confirmação, Lixeira)."
+  },
+  {
+   "id": "INE-CEB-INFO-017",
+   "cargos": [
+    "pcto-oficial",
+    "prf-adm"
+   ],
+   "disciplina": "informatica",
+   "assunto": "Redes",
+   "subassunto": "Serviço DNS",
+   "formato": "ME",
+   "dificuldade": "Fácil",
+   "raciocinio": "Conceitual",
+   "enunciado": "O serviço responsável por traduzir nomes de domínio, como www.exemplo.com.br, em endereços IP é o",
+   "alternativas": {
+    "A": "DNS.",
+    "B": "DHCP.",
+    "C": "FTP.",
+    "D": "SMTP.",
+    "E": "ARP."
+   },
+   "gabarito": "A",
+   "comentario": "O DNS faz a resolução de nomes. O DHCP atribui IPs automaticamente; o FTP transfere arquivos; o SMTP envia e-mails; o ARP associa endereços IP a endereços MAC na rede local.",
+   "base": "Redes - DNS"
+  },
+  {
+   "id": "INE-CEB-INFO-018",
+   "cargos": [
+    "pcto-oficial",
+    "prf-adm"
+   ],
+   "disciplina": "informatica",
+   "assunto": "Segurança da informação",
+   "subassunto": "Ataques de negação de serviço",
+   "formato": "ME",
+   "dificuldade": "Média",
+   "raciocinio": "Conceitual",
+   "enunciado": "Um conjunto de computadores infectados e controlados remotamente é usado para enviar um volume muito grande de requisições a um servidor, tornando-o indisponível aos usuários legítimos. Esse tipo de ataque é denominado",
+   "alternativas": {
+    "A": "phishing.",
+    "B": "DDoS.",
+    "C": "keylogger.",
+    "D": "ransomware.",
+    "E": "SQL injection."
+   },
+   "gabarito": "B",
+   "comentario": "É a negação de serviço distribuída, que atinge a disponibilidade. Phishing é engenharia social; keylogger captura teclas; ransomware sequestra dados mediante criptografia; SQL injection explora falhas de validação em consultas a bancos de dados.",
+   "base": "Segurança da informação - ataques e disponibilidade"
+  },
+  {
+   "id": "INE-CEB-INFO-019",
+   "cargos": [
+    "pcto-oficial",
+    "prf-adm"
+   ],
+   "disciplina": "informatica",
+   "assunto": "Editores de texto",
+   "subassunto": "Sumário automático no Word",
+   "formato": "ME",
+   "dificuldade": "Média",
+   "raciocinio": "Aplicação prática",
+   "enunciado": "No Microsoft Word, para que o recurso de sumário automático identifique as seções de um documento, é necessário que os títulos",
+   "alternativas": {
+    "A": "estejam formatados com os estilos de título, como Título 1 e Título 2.",
+    "B": "estejam escritos em letras maiúsculas.",
+    "C": "estejam formatados em negrito e com fonte maior que o corpo do texto.",
+    "D": "sejam numerados manualmente pelo usuário.",
+    "E": "estejam localizados em uma página separada do restante do texto."
+   },
+   "gabarito": "A",
+   "comentario": "O sumário automático se baseia nos estilos de parágrafo (ou níveis de tópico). Formatação manual, como negrito ou caixa alta, não é reconhecida.",
+   "base": "Word - sumário e estilos"
+  },
+  {
+   "id": "INE-CEB-INFO-020",
+   "cargos": [
+    "pcto-oficial",
+    "prf-adm"
+   ],
+   "disciplina": "informatica",
+   "assunto": "Planilhas",
+   "subassunto": "Função CONT.SE",
+   "formato": "ME",
+   "dificuldade": "Fácil",
+   "raciocinio": "Aplicação prática",
+   "enunciado": "Em uma planilha do Excel, as células A1 a A5 contêm, respectivamente, os valores 3, 8, 5, 10 e 7. O resultado da fórmula =CONT.SE(A1:A5;\">=7\") é",
+   "alternativas": {
+    "A": "2.",
+    "B": "4.",
+    "C": "5.",
+    "D": "3.",
+    "E": "25."
+   },
+   "gabarito": "D",
+   "comentario": "CONT.SE conta quantas células atendem ao critério. Atendem a >=7 os valores 8, 10 e 7, ou seja, 3 células. O valor 25 é a soma dos dados.",
+   "base": "Excel - CONT.SE"
+  },
+  {
+   "id": "INE-CEB-INFO-021",
+   "cargos": [
+    "pcto-oficial",
+    "prf-adm"
+   ],
+   "disciplina": "informatica",
+   "assunto": "Redes",
+   "subassunto": "Endereçamento IPv4 e máscara de sub-rede",
+   "formato": "ME",
+   "dificuldade": "Difícil",
+   "raciocinio": "Aplicação prática",
+   "enunciado": "Em uma rede IPv4 configurada como 192.168.10.0/26, a quantidade de endereços que podem ser atribuídos a dispositivos (hosts) é",
+   "alternativas": {
+    "A": "64.",
+    "B": "62.",
+    "C": "30.",
+    "D": "126.",
+    "E": "60."
+   },
+   "gabarito": "B",
+   "comentario": "O prefixo /26 deixa 6 bits para hosts: 2^6 = 64 endereços, dos quais 2 são reservados (rede e broadcast), restando 62 utilizáveis.",
+   "base": "Redes - sub-redes IPv4"
+  },
+  {
+   "id": "INE-CEB-INFO-022",
+   "cargos": [
+    "pcto-oficial",
+    "prf-adm"
+   ],
+   "disciplina": "informatica",
+   "assunto": "Hardware",
+   "subassunto": "Memórias",
+   "formato": "ME",
+   "dificuldade": "Fácil",
+   "raciocinio": "Conceitual",
+   "enunciado": "A respeito das memórias de um computador, assinale a alternativa correta.",
+   "alternativas": {
+    "A": "A memória ROM é volátil, perdendo seu conteúdo quando o computador é desligado.",
+    "B": "O SSD é uma memória volátil usada como memória principal.",
+    "C": "A memória cache é maior e mais lenta que a memória RAM.",
+    "D": "A memória RAM é volátil e armazena temporariamente dados e instruções em uso pelo processador.",
+    "E": "O disco rígido (HD) é a memória primária do computador."
+   },
+   "gabarito": "D",
+   "comentario": "A RAM é volátil e de acesso rápido. A ROM é não volátil; o SSD é armazenamento secundário não volátil; a cache é menor e mais rápida que a RAM; o HD é memória secundária.",
+   "base": "Hardware - hierarquia de memória"
+  },
+  {
+   "id": "INE-CEB-INFO-023",
+   "cargos": [
+    "pcto-oficial",
+    "prf-adm"
+   ],
+   "disciplina": "informatica",
+   "assunto": "Navegadores",
+   "subassunto": "Navegação anônima",
+   "formato": "ME",
+   "dificuldade": "Difícil",
+   "raciocinio": "Conceitual",
+   "enunciado": "Sobre o modo de navegação anônima (ou privada) dos navegadores, assinale a alternativa correta.",
+   "alternativas": {
+    "A": "Ao fechar a janela, o navegador deixa de manter localmente histórico, cookies e dados de formulários da sessão, mas sites e provedores de acesso ainda podem registrar a navegação.",
+    "B": "Oculta o endereço IP do usuário dos sites visitados.",
+    "C": "Protege o computador contra vírus e arquivos maliciosos baixados.",
+    "D": "Criptografa todo o tráfego, impedindo que o provedor de internet o visualize.",
+    "E": "Impede que o administrador da rede da empresa monitore os acessos."
+   },
+   "gabarito": "A",
+   "comentario": "O modo anônimo apenas evita o armazenamento local da sessão. Não oculta IP, não criptografa o tráfego, não protege contra malware nem impede monitoramento externo.",
+   "base": "Navegadores - privacidade"
+  },
+  {
+   "id": "INE-CEB-RLM-007",
+   "cargos": [
+    "prf-policial",
+    "inss-tecnico"
+   ],
+   "disciplina": "rlm",
+   "assunto": "Lógica de argumentação",
+   "subassunto": "Negação de proposições",
+   "formato": "CE",
+   "dificuldade": "Fácil",
+   "raciocinio": "Lógico",
+   "enunciado": "A negação da proposição \"Todos os candidatos foram aprovados\" é \"Nenhum candidato foi aprovado\".",
+   "gabarito": "E",
+   "comentario": "A negação de \"todo\" é \"existe pelo menos um que não\". \"Nenhum\" não é a negação, mas a contrária.",
+   "base": "Lógica - negação de quantificadores"
+  },
+  {
+   "id": "INE-CEB-RLM-008",
+   "cargos": [
+    "prf-policial",
+    "inss-tecnico"
+   ],
+   "disciplina": "rlm",
+   "assunto": "Lógica proposicional",
+   "subassunto": "Equivalências da condicional",
+   "formato": "CE",
+   "dificuldade": "Média",
+   "raciocinio": "Lógico",
+   "enunciado": "A proposição \"Se chove, então a rua fica molhada\" é logicamente equivalente a \"Não chove ou a rua fica molhada\".",
+   "gabarito": "C",
+   "comentario": "P → Q equivale a ~P ∨ Q (e também à contrapositiva ~Q → ~P).",
+   "base": "Lógica proposicional - equivalências"
+  },
+  {
+   "id": "INE-CEB-RLM-009",
+   "cargos": [
+    "prf-policial",
+    "inss-tecnico"
+   ],
+   "disciplina": "rlm",
+   "assunto": "Porcentagem",
+   "subassunto": "Aumentos e descontos sucessivos",
+   "formato": "CE",
+   "dificuldade": "Fácil",
+   "raciocinio": "Aplicação prática",
+   "enunciado": "Um produto que custava R$ 200,00 teve aumento de 20% e, em seguida, desconto de 20% sobre o novo preço. Nessa situação, o preço final voltou a ser R$ 200,00.",
+   "gabarito": "E",
+   "comentario": "200 x 1,2 = 240; 240 x 0,8 = 192. Os percentuais incidem sobre bases diferentes; o preço final é R$ 192,00.",
+   "base": "Porcentagem - variações sucessivas"
+  },
+  {
+   "id": "INE-CEB-RLM-010",
+   "cargos": [
+    "prf-policial",
+    "inss-tecnico"
+   ],
+   "disciplina": "rlm",
+   "assunto": "Análise combinatória",
+   "subassunto": "Arranjo e combinação",
+   "formato": "CE",
+   "dificuldade": "Média",
+   "raciocinio": "Aplicação prática",
+   "enunciado": "Em um grupo de 5 candidatos, o número de maneiras de escolher um presidente e um secretário distintos é 20, e o número de maneiras de escolher 2 membros sem funções distintas é 10.",
+   "gabarito": "C",
+   "comentario": "Com funções distintas, a ordem importa: 5 x 4 = 20 (arranjo). Sem funções, a ordem não importa: C(5,2) = 10.",
+   "base": "Análise combinatória - arranjos e combinações"
+  },
+  {
+   "id": "INE-CEB-RLM-011",
+   "cargos": [
+    "prf-policial",
+    "inss-tecnico"
+   ],
+   "disciplina": "rlm",
+   "assunto": "Probabilidade",
+   "subassunto": "Lançamento de dois dados",
+   "formato": "CE",
+   "dificuldade": "Difícil",
+   "raciocinio": "Aplicação prática",
+   "enunciado": "Ao lançar dois dados honestos, a probabilidade de que a soma dos resultados seja 7 é igual à probabilidade de que a soma seja maior ou igual a 10.",
+   "gabarito": "C",
+   "comentario": "Soma 7: 6 casos em 36. Soma >= 10: (4,6), (6,4), (5,5), (5,6), (6,5) e (6,6), ou seja, 6 casos em 36. Ambas valem 1/6.",
+   "base": "Probabilidade - espaço amostral equiprovável"
+  },
+  {
+   "id": "INE-CEB-RLM-012",
+   "cargos": [
+    "pcto-oficial",
+    "prf-adm"
+   ],
+   "disciplina": "rlm",
+   "assunto": "Proporcionalidade",
+   "subassunto": "Regra de três simples direta",
+   "formato": "ME",
+   "dificuldade": "Fácil",
+   "raciocinio": "Aplicação prática",
+   "enunciado": "Uma máquina produz 150 peças em 5 horas de funcionamento. Mantido o mesmo ritmo, o número de peças produzidas em 8 horas é",
+   "alternativas": {
+    "A": "200.",
+    "B": "210.",
+    "C": "240.",
+    "D": "225.",
+    "E": "300."
+   },
+   "gabarito": "C",
+   "comentario": "Grandezas diretamente proporcionais: 150/5 = 30 peças por hora; em 8 horas, 30 x 8 = 240.",
+   "base": "Regra de três simples"
+  },
+  {
+   "id": "INE-CEB-RLM-013",
+   "cargos": [
+    "pcto-oficial",
+    "prf-adm"
+   ],
+   "disciplina": "rlm",
+   "assunto": "Sequências",
+   "subassunto": "Progressão aritmética",
+   "formato": "ME",
+   "dificuldade": "Média",
+   "raciocinio": "Aplicação prática",
+   "enunciado": "Em uma progressão aritmética de primeiro termo 5 e razão 3, a soma dos 10 primeiros termos é",
+   "alternativas": {
+    "A": "155.",
+    "B": "165.",
+    "C": "175.",
+    "D": "195.",
+    "E": "185."
+   },
+   "gabarito": "E",
+   "comentario": "a10 = 5 + 9 x 3 = 32. S10 = (5 + 32) x 10 / 2 = 185.",
+   "base": "PA - termo geral e soma"
+  },
+  {
+   "id": "INE-CEB-RLM-014",
+   "cargos": [
+    "pcto-oficial",
+    "prf-adm"
+   ],
+   "disciplina": "rlm",
+   "assunto": "Conjuntos",
+   "subassunto": "Princípio da inclusão e exclusão",
+   "formato": "ME",
+   "dificuldade": "Média",
+   "raciocinio": "Aplicação prática",
+   "enunciado": "Em um grupo de 100 pessoas, 60 falam inglês, 45 falam espanhol e 20 falam os dois idiomas. O número de pessoas desse grupo que não falam nenhum dos dois idiomas é",
+   "alternativas": {
+    "A": "5.",
+    "B": "15.",
+    "C": "10.",
+    "D": "20.",
+    "E": "25."
+   },
+   "gabarito": "B",
+   "comentario": "Falam ao menos um idioma 60 + 45 - 20 = 85. Logo, 100 - 85 = 15 não falam nenhum.",
+   "base": "Teoria dos conjuntos - união e interseção"
+  },
+  {
+   "id": "INE-CEB-RLM-015",
+   "cargos": [
+    "pcto-oficial",
+    "prf-adm"
+   ],
+   "disciplina": "rlm",
+   "assunto": "Lógica proposicional",
+   "subassunto": "Negação de condicional",
+   "formato": "ME",
+   "dificuldade": "Média",
+   "raciocinio": "Lógico",
+   "enunciado": "A negação da proposição \"Se o servidor chega cedo, então a repartição abre no horário\" é",
+   "alternativas": {
+    "A": "O servidor chega cedo e a repartição não abre no horário.",
+    "B": "O servidor não chega cedo e a repartição não abre no horário.",
+    "C": "Se o servidor não chega cedo, então a repartição não abre no horário.",
+    "D": "Se a repartição não abre no horário, então o servidor não chega cedo.",
+    "E": "O servidor não chega cedo ou a repartição abre no horário."
+   },
+   "gabarito": "A",
+   "comentario": "~(P → Q) equivale a P ∧ ~Q. B e E são conjunção e disjunção que não negam a condicional; C é a inversa; D é a contrapositiva, equivalente à original.",
+   "base": "Lógica proposicional - negação da condicional"
+  },
+  {
+   "id": "INE-CEB-RLM-016",
+   "cargos": [
+    "pcto-oficial",
+    "prf-adm"
+   ],
+   "disciplina": "rlm",
+   "assunto": "Razão e proporção",
+   "subassunto": "Problemas de torneiras",
+   "formato": "ME",
+   "dificuldade": "Difícil",
+   "raciocinio": "Aplicação prática",
+   "enunciado": "Uma torneira A enche um tanque em 6 horas, e uma torneira B enche o mesmo tanque em 3 horas. Um ralo, com ambas as torneiras fechadas, esvazia o tanque cheio em 12 horas. Com as duas torneiras e o ralo abertos simultaneamente, o tempo necessário para encher o tanque vazio é de",
+   "alternativas": {
+    "A": "2 horas.",
+    "B": "2 horas e 30 minutos.",
+    "C": "2 horas e 24 minutos.",
+    "D": "3 horas.",
+    "E": "2 horas e 40 minutos."
+   },
+   "gabarito": "C",
+   "comentario": "Taxas por hora: 1/6 + 1/3 - 1/12 = 5/12 do tanque. Tempo = 12/5 h = 2,4 h = 2 h 24 min. A resposta de 2 h ignora o ralo.",
+   "base": "Regra de três composta - taxas de trabalho"
+  },
+  {
+   "id": "INE-CEB-EST-002",
+   "cargos": [
+    "pcto-oficial"
+   ],
+   "disciplina": "estatistica",
+   "assunto": "Medidas de tendência central",
+   "subassunto": "Média, mediana e moda",
+   "formato": "ME",
+   "dificuldade": "Fácil",
+   "raciocinio": "Aplicação prática",
+   "enunciado": "Considere o conjunto de dados: 7, 9, 5, 10, 9. A média aritmética, a mediana e a moda desse conjunto são, respectivamente,",
+   "alternativas": {
+    "A": "8, 9 e 10.",
+    "B": "9, 8 e 9.",
+    "C": "8, 7 e 9.",
+    "D": "8, 9 e 9.",
+    "E": "9, 9 e 9."
+   },
+   "gabarito": "D",
+   "comentario": "Soma = 40, média = 8. Ordenados: 5, 7, 9, 9, 10; mediana = 9. O valor mais frequente é 9.",
+   "base": "Estatística descritiva"
+  },
+  {
+   "id": "INE-CEB-EST-003",
+   "cargos": [
+    "pcto-oficial"
+   ],
+   "disciplina": "estatistica",
+   "assunto": "Medidas de tendência central",
+   "subassunto": "Mediana com número par de dados",
+   "formato": "ME",
+   "dificuldade": "Média",
+   "raciocinio": "Aplicação prática",
+   "enunciado": "A mediana do conjunto de dados 25, 3, 9, 20, 5, 8 é",
+   "alternativas": {
+    "A": "8.",
+    "B": "8,5.",
+    "C": "9.",
+    "D": "11,67.",
+    "E": "14,5."
+   },
+   "gabarito": "B",
+   "comentario": "Ordenados: 3, 5, 8, 9, 20, 25. Com 6 valores, a mediana é a média dos dois centrais: (8 + 9)/2 = 8,5. O valor 11,67 é a média, afetada pelos valores extremos.",
+   "base": "Estatística descritiva - mediana"
+  },
+  {
+   "id": "INE-CEB-EST-004",
+   "cargos": [
+    "pcto-oficial"
+   ],
+   "disciplina": "estatistica",
+   "assunto": "Medidas de dispersão",
+   "subassunto": "Desvio-padrão populacional",
+   "formato": "ME",
+   "dificuldade": "Difícil",
+   "raciocinio": "Aplicação prática",
+   "enunciado": "Considere a população de valores 2, 4, 4, 4, 5, 5, 7 e 9. O desvio-padrão populacional desses valores é",
+   "alternativas": {
+    "A": "1.",
+    "B": "2,14.",
+    "C": "4.",
+    "D": "5.",
+    "E": "2."
+   },
+   "gabarito": "E",
+   "comentario": "A média é 5. Os quadrados dos desvios somam 9+1+1+1+0+0+4+16 = 32. Variância populacional = 32/8 = 4, e desvio-padrão = 2. O valor 2,14 resultaria de dividir por n-1 (amostral); o valor 4 é a variância.",
+   "base": "Estatística descritiva - variância e desvio-padrão",
+   "atencao": "Desvio-padrão populacional vs. amostral: confira a fórmula do enunciado."
+  },
+  {
+   "id": "INE-CEB-EST-005",
+   "cargos": [
+    "pcto-oficial"
+   ],
+   "disciplina": "estatistica",
+   "assunto": "Leitura de tabelas",
+   "subassunto": "Distribuição de frequências",
+   "formato": "ME",
+   "dificuldade": "Média",
+   "raciocinio": "Aplicação prática",
+   "enunciado": "A tabela a seguir mostra o número de ocorrências atendidas por dia (x) e a quantidade de dias (f) em que cada valor foi observado: x = 1 (f = 2); x = 2 (f = 3); x = 3 (f = 5). A mediana do número de ocorrências por dia é",
+   "alternativas": {
+    "A": "2.",
+    "B": "2,3.",
+    "C": "2,5.",
+    "D": "3.",
+    "E": "1,5."
+   },
+   "gabarito": "C",
+   "comentario": "São 10 observações: 1, 1, 2, 2, 2, 3, 3, 3, 3, 3. A 5ª e a 6ª valem 2 e 3; a mediana é 2,5. A média, 2,3, é distratora; a moda é 3.",
+   "base": "Estatística descritiva - mediana em distribuição de frequências"
+  },
+  {
+   "id": "INE-CEB-CONST-008",
+   "cargos": [
+    "prf-policial",
+    "inss-tecnico"
+   ],
+   "disciplina": "constitucional",
+   "assunto": "Direitos fundamentais",
+   "subassunto": "Presunção de inocência",
+   "formato": "CE",
+   "dificuldade": "Fácil",
+   "raciocinio": "Literalidade",
+   "enunciado": "Segundo a Constituição Federal, ninguém será considerado culpado até o trânsito em julgado de sentença penal condenatória.",
+   "gabarito": "C",
+   "comentario": "Reproduz a literalidade do princípio da presunção de inocência (não culpabilidade).",
+   "base": "CF/1988, art. 5º, LVII"
+  },
+  {
+   "id": "INE-CEB-CONST-009",
+   "cargos": [
+    "prf-policial",
+    "inss-tecnico"
+   ],
+   "disciplina": "constitucional",
+   "assunto": "Remédios constitucionais",
+   "subassunto": "Gratuidade das ações",
+   "formato": "CE",
+   "dificuldade": "Fácil",
+   "raciocinio": "Literalidade",
+   "enunciado": "São gratuitas, nos termos da Constituição Federal, as ações de habeas corpus, de habeas data e de mandado de segurança.",
+   "gabarito": "E",
+   "comentario": "A gratuidade constitucional alcança apenas o habeas corpus e o habeas data (e, na forma da lei, os atos necessários ao exercício da cidadania). O mandado de segurança não está incluído; a pegadinha é a inclusão de um terceiro remédio.",
+   "base": "CF/1988, art. 5º, LXXVII"
+  },
+  {
+   "id": "INE-CEB-CONST-010",
+   "cargos": [
+    "prf-policial",
+    "inss-tecnico"
+   ],
+   "disciplina": "constitucional",
+   "assunto": "Nacionalidade",
+   "subassunto": "Cargos privativos de brasileiro nato",
+   "formato": "CE",
+   "dificuldade": "Média",
+   "raciocinio": "Literalidade",
+   "enunciado": "O cargo de Ministro de Estado é, em qualquer pasta, privativo de brasileiro nato.",
+   "gabarito": "E",
+   "comentario": "Entre os Ministros de Estado, apenas o cargo de Ministro de Estado da Defesa é privativo de brasileiro nato. Os demais podem ser ocupados por brasileiros natos ou naturalizados. O termo 'em qualquer pasta' torna o item incorreto.",
+   "base": "CF/1988, art. 12, § 3º, VII"
+  },
+  {
+   "id": "INE-CEB-CONST-011",
+   "cargos": [
+    "prf-policial",
+    "inss-tecnico"
+   ],
+   "disciplina": "constitucional",
+   "assunto": "Forças Armadas",
+   "subassunto": "Direitos do militar",
+   "formato": "CE",
+   "dificuldade": "Fácil",
+   "raciocinio": "Literalidade",
+   "enunciado": "Ao militar das Forças Armadas são proibidas a sindicalização e a greve.",
+   "gabarito": "C",
+   "comentario": "A vedação consta expressamente do art. 142, § 3º, IV, da Constituição.",
+   "base": "CF/1988, art. 142, § 3º, IV"
+  },
+  {
+   "id": "INE-CEB-CONST-012",
+   "cargos": [
+    "prf-policial",
+    "inss-tecnico"
+   ],
+   "disciplina": "constitucional",
+   "assunto": "Administração Pública",
+   "subassunto": "Direito de greve do servidor",
+   "formato": "CE",
+   "dificuldade": "Média",
+   "raciocinio": "Literalidade",
+   "enunciado": "O direito de greve dos servidores públicos civis será exercido nos termos e nos limites definidos em lei complementar.",
+   "gabarito": "E",
+   "comentario": "Após a EC 19/1998, o art. 37, VII, exige 'lei específica', e não mais lei complementar. A troca da espécie normativa é a pegadinha.",
+   "base": "CF/1988, art. 37, VII"
+  },
+  {
+   "id": "INE-CEB-CONST-013",
+   "cargos": [
+    "prf-policial",
+    "inss-tecnico"
+   ],
+   "disciplina": "constitucional",
+   "assunto": "Seguridade Social",
+   "subassunto": "Previdência social e contribuição",
+   "formato": "CE",
+   "dificuldade": "Média",
+   "raciocinio": "Conceitual",
+   "enunciado": "Na seguridade social, a previdência social, assim como a assistência social, será prestada a quem dela necessitar, independentemente de contribuição.",
+   "gabarito": "E",
+   "comentario": "A assistência social é prestada a quem dela necessitar, independentemente de contribuição (art. 203). Já a previdência social tem caráter contributivo e filiação obrigatória (art. 201). A segunda parte do item iguala indevidamente os dois subsistemas.",
+   "base": "CF/1988, arts. 201, caput, e 203, caput"
+  },
+  {
+   "id": "INE-CEB-CONST-014",
+   "cargos": [
+    "prf-policial",
+    "inss-tecnico"
+   ],
+   "disciplina": "constitucional",
+   "assunto": "Segurança Pública",
+   "subassunto": "Polícias penais",
+   "formato": "CE",
+   "dificuldade": "Média",
+   "raciocinio": "Literalidade",
+   "enunciado": "Às polícias penais, vinculadas ao órgão administrativo responsável pela direção do sistema penitenciário, cabe a segurança dos estabelecimentos penais.",
+   "gabarito": "C",
+   "comentario": "Redação do art. 144, § 5º-A, incluído pela EC 104/2019.",
+   "base": "CF/1988, art. 144, § 5º-A"
+  },
+  {
+   "id": "INE-CEB-CONST-015",
+   "cargos": [
+    "prf-policial",
+    "inss-tecnico"
+   ],
+   "disciplina": "constitucional",
+   "assunto": "Administração Pública",
+   "subassunto": "Improbidade e direitos políticos",
+   "formato": "CE",
+   "dificuldade": "Difícil",
+   "raciocinio": "Integração",
+   "enunciado": "A Constituição veda a cassação de direitos políticos, mas admite que a improbidade administrativa acarrete a suspensão desses direitos, a perda da função pública, a indisponibilidade dos bens e o ressarcimento ao erário, na forma e gradação previstas em lei, sem prejuízo da ação penal cabível.",
+   "gabarito": "C",
+   "comentario": "Integra o art. 15, V (a perda ou suspensão de direitos políticos por improbidade é hipótese constitucional, não cassação) com o art. 37, § 4º, que lista as consequências e ressalva a ação penal.",
+   "base": "CF/1988, art. 15, V, e art. 37, § 4º",
+   "atencao": "Lei 8.112/1990, art. 15: prazos de posse e exercício; confirme na lei consolidada."
+  },
+  {
+   "id": "INE-CEB-CONST-016",
+   "cargos": [
+    "pcto-oficial",
+    "pcto-perito",
+    "prf-adm"
+   ],
+   "disciplina": "constitucional",
+   "assunto": "Remédios constitucionais",
+   "subassunto": "Habeas data",
+   "formato": "ME",
+   "dificuldade": "Fácil",
+   "raciocinio": "Conceitual",
+   "enunciado": "Segundo a Constituição Federal, conceder-se-á habeas data para",
+   "alternativas": {
+    "A": "obter certidões em repartições públicas para defesa de direitos e esclarecimento de situações de interesse pessoal.",
+    "B": "proteger direito líquido e certo não amparado por habeas corpus, quando o responsável pela ilegalidade for autoridade pública.",
+    "C": "suprir a falta de norma regulamentadora que torne inviável o exercício de direitos e liberdades constitucionais.",
+    "D": "assegurar o conhecimento de informações relativas à pessoa do impetrante, constantes de registros ou bancos de dados de entidades governamentais ou de caráter público.",
+    "E": "anular ato lesivo ao patrimônio público ou à moralidade administrativa."
+   },
+   "gabarito": "D",
+   "comentario": "O habeas data garante o acesso e a retificação de informações pessoais. A: direito de certidão (art. 5º, XXXIV, b). B: mandado de segurança. C: mandado de injunção. E: ação popular.",
+   "base": "CF/1988, art. 5º, LXXII"
+  },
+  {
+   "id": "INE-CEB-CONST-017",
+   "cargos": [
+    "pcto-oficial",
+    "pcto-perito",
+    "prf-adm"
+   ],
+   "disciplina": "constitucional",
+   "assunto": "Nacionalidade",
+   "subassunto": "Brasileiro nato nascido no estrangeiro",
+   "formato": "ME",
+   "dificuldade": "Média",
+   "raciocinio": "Aplicação prática",
+   "enunciado": "Joana nasceu em Lisboa, filha de mãe brasileira que ali estudava, sem estar a serviço da República Federativa do Brasil. Não houve registro em repartição brasileira competente. Aos vinte anos, Joana veio residir no Brasil. Nessa situação, segundo a Constituição Federal, Joana",
+   "alternativas": {
+    "A": "é brasileira nata automaticamente, sem necessidade de qualquer providência.",
+    "B": "poderá optar, a qualquer tempo, pela nacionalidade brasileira, passando a ser brasileira nata.",
+    "C": "só poderá adquirir a nacionalidade brasileira por naturalização ordinária, após quinze anos de residência.",
+    "D": "poderá optar pela nacionalidade brasileira, mas será considerada brasileira naturalizada.",
+    "E": "é estrangeira e somente poderá naturalizar-se após um ano de residência ininterrupta, por ser filha de brasileira."
+   },
+   "gabarito": "B",
+   "comentario": "Nascidos no estrangeiro de pai ou mãe brasileiros são natos se registrados em repartição brasileira competente ou se vierem a residir no Brasil e optarem, a qualquer tempo, após a maioridade, pela nacionalidade brasileira. Como não houve serviço público nem registro, resta a opção confirmativa, que a torna nata.",
+   "base": "CF/1988, art. 12, I, c"
+  },
+  {
+   "id": "INE-CEB-CONST-018",
+   "cargos": [
+    "pcto-oficial",
+    "pcto-perito",
+    "prf-adm"
+   ],
+   "disciplina": "constitucional",
+   "assunto": "Administração Pública",
+   "subassunto": "Acumulação de cargos",
+   "formato": "ME",
+   "dificuldade": "Média",
+   "raciocinio": "Literalidade",
+   "enunciado": "Havendo compatibilidade de horários, a Constituição Federal admite a acumulação remunerada de cargos públicos na hipótese de",
+   "alternativas": {
+    "A": "dois cargos de natureza administrativa.",
+    "B": "um cargo de professor e outro de técnico, ainda que haja incompatibilidade de horários.",
+    "C": "dois cargos de natureza técnica ou científica.",
+    "D": "um cargo de professor com qualquer outro cargo, independentemente de sua natureza.",
+    "E": "dois cargos ou empregos privativos de profissionais de saúde, com profissões regulamentadas."
+   },
+   "gabarito": "E",
+   "comentario": "O art. 37, XVI, admite apenas: dois cargos de professor; um de professor com outro técnico ou científico; dois cargos ou empregos privativos de profissionais de saúde com profissões regulamentadas. Em todos, exige-se compatibilidade de horários. Dois técnicos, dois administrativos ou professor com 'qualquer' cargo não se enquadram.",
+   "base": "CF/1988, art. 37, XVI"
+  },
+  {
+   "id": "INE-CEB-CONST-019",
+   "cargos": [
+    "pcto-oficial",
+    "pcto-perito",
+    "prf-adm"
+   ],
+   "disciplina": "constitucional",
+   "assunto": "Organização do Estado",
+   "subassunto": "Intervenção federal",
+   "formato": "ME",
+   "dificuldade": "Difícil",
+   "raciocinio": "Integração",
+   "enunciado": "A União pretende intervir em um Estado por violação a princípio constitucional sensível, como a forma republicana ou o regime democrático. Nessa hipótese, a decretação da intervenção pelo Presidente da República depende de",
+   "alternativas": {
+    "A": "iniciativa própria do Presidente da República, sem necessidade de qualquer outra condição.",
+    "B": "solicitação do Poder Legislativo ou do Poder Executivo estadual coacto ou impedido.",
+    "C": "provimento, pelo Supremo Tribunal Federal, de representação do Procurador-Geral da República.",
+    "D": "requisição do Superior Tribunal de Justiça.",
+    "E": "autorização prévia do Senado Federal, por maioria absoluta."
+   },
+   "gabarito": "C",
+   "comentario": "Para assegurar a observância dos princípios sensíveis do art. 34, VII, a decretação depende do provimento, pelo STF, de representação do PGR (art. 36, III). A solicitação aplica-se à coação ou impedimento dos Poderes locais (art. 36, I); a requisição, à desobediência de ordem judicial (art. 36, II). O Congresso aprecia o decreto posteriormente, e não o autoriza previamente.",
+   "base": "CF/1988, art. 34, VII, e art. 36, I a III"
+  },
+  {
+   "id": "INE-CEB-CONST-020",
+   "cargos": [
+    "pcto-oficial",
+    "pcto-perito",
+    "prf-adm"
+   ],
+   "disciplina": "constitucional",
+   "assunto": "Direitos sociais",
+   "subassunto": "Rol do art. 6º",
+   "formato": "ME",
+   "dificuldade": "Fácil",
+   "raciocinio": "Literalidade",
+   "enunciado": "Não consta expressamente do rol dos direitos sociais do art. 6º da Constituição Federal o direito à",
+   "alternativas": {
+    "A": "propriedade.",
+    "B": "alimentação.",
+    "C": "moradia.",
+    "D": "proteção à maternidade e à infância.",
+    "E": "assistência aos desamparados."
+   },
+   "gabarito": "A",
+   "comentario": "Direito de propriedade é direito individual (art. 5º, caput e XXII). Alimentação, moradia, proteção à maternidade e à infância e assistência aos desamparados constam do art. 6º. Observação: a questão pede o que NÃO consta.",
+   "base": "CF/1988, art. 6º"
+  },
+  {
+   "id": "INE-CEB-CONST-021",
+   "cargos": [
+    "pcto-oficial",
+    "pcto-perito",
+    "prf-adm"
+   ],
+   "disciplina": "constitucional",
+   "assunto": "Poder Executivo",
+   "subassunto": "Responsabilização do Presidente da República",
+   "formato": "ME",
+   "dificuldade": "Média",
+   "raciocinio": "Integração",
+   "enunciado": "Segundo a Constituição Federal, admitida a acusação contra o Presidente da República, o ato e o respectivo julgamento seguem as seguintes regras:",
+   "alternativas": {
+    "A": "a acusação deve ser admitida por maioria absoluta da Câmara dos Deputados, e o julgamento ocorre perante o STF, nas infrações penais comuns, ou perante o Senado Federal, nos crimes de responsabilidade.",
+    "B": "a acusação deve ser admitida por dois terços da Câmara dos Deputados, e o julgamento, em ambos os casos, ocorre perante o Senado Federal.",
+    "C": "a acusação deve ser admitida por dois terços do Senado Federal, e o julgamento, em ambos os casos, ocorre perante o STF.",
+    "D": "a acusação deve ser admitida por três quintos da Câmara dos Deputados, e o julgamento ocorre perante o STJ, nas infrações penais comuns, ou perante o Senado Federal, nos crimes de responsabilidade.",
+    "E": "a acusação deve ser admitida por dois terços da Câmara dos Deputados, e o julgamento ocorre perante o STF, nas infrações penais comuns, ou perante o Senado Federal, nos crimes de responsabilidade."
+   },
+   "gabarito": "E",
+   "comentario": "O art. 86 exige dois terços da Câmara; o STF julga as infrações penais comuns e o Senado, os crimes de responsabilidade. As demais alternativas trocam o quórum, a Casa admissora ou o órgão julgador.",
+   "base": "CF/1988, art. 86, caput"
+  },
+  {
+   "id": "INE-CEB-CONST-022",
+   "cargos": [
+    "pcto-oficial",
+    "pcto-perito",
+    "prf-adm"
+   ],
+   "disciplina": "constitucional",
+   "assunto": "Segurança Pública",
+   "subassunto": "Polícia Federal",
+   "formato": "ME",
+   "dificuldade": "Média",
+   "raciocinio": "Literalidade",
+   "enunciado": "Entre as funções que a Constituição Federal atribui à Polícia Federal, a única que ela exerce expressamente com exclusividade é a de",
+   "alternativas": {
+    "A": "prevenir e reprimir o tráfico ilícito de entorpecentes e drogas afins.",
+    "B": "apurar infrações penais em detrimento de bens, serviços e interesses da União.",
+    "C": "realizar o patrulhamento ostensivo das rodovias federais.",
+    "D": "exercer as funções de polícia judiciária da União.",
+    "E": "exercer as funções de polícia marítima, aeroportuária e de fronteiras."
+   },
+   "gabarito": "D",
+   "comentario": "Somente a função de polícia judiciária da União é exercida 'com exclusividade' (art. 144, § 1º, IV). As demais não trazem a cláusula de exclusividade (o tráfico é 'sem prejuízo da ação de outros órgãos'), e o patrulhamento ostensivo das rodovias é da PRF.",
+   "base": "CF/1988, art. 144, § 1º, I a IV"
+  },
+  {
+   "id": "INE-CEB-CONST-023",
+   "cargos": [
+    "pcto-oficial",
+    "pcto-perito",
+    "prf-adm"
+   ],
+   "disciplina": "constitucional",
+   "assunto": "Organização do Estado",
+   "subassunto": "Criação de Municípios",
+   "formato": "ME",
+   "dificuldade": "Difícil",
+   "raciocinio": "Literalidade",
+   "enunciado": "Segundo a Constituição Federal, a criação de Municípios far-se-á",
+   "alternativas": {
+    "A": "por lei estadual, dentro do período determinado por lei complementar federal, dependendo de consulta prévia, mediante plebiscito, às populações dos Municípios envolvidos, após divulgação dos Estudos de Viabilidade Municipal.",
+    "B": "por lei complementar estadual, com consulta mediante plebiscito apenas à população do novo Município.",
+    "C": "por lei estadual, sem necessidade de consulta popular, bastando a aprovação de estudos de viabilidade.",
+    "D": "por lei ordinária federal, mediante referendo realizado após a criação.",
+    "E": "por decreto legislativo da Assembleia Legislativa, com consulta apenas à população do Município que se emancipa."
+   },
+   "gabarito": "A",
+   "comentario": "O art. 18, § 4º, exige lei estadual, período fixado por lei complementar federal, plebiscito nos Municípios envolvidos (não só no novo) e prévia divulgação dos estudos de viabilidade.",
+   "base": "CF/1988, art. 18, § 4º"
+  },
+  {
+   "id": "INE-CEB-ADM-008",
+   "cargos": [
+    "prf-policial",
+    "inss-tecnico"
+   ],
+   "disciplina": "administrativo",
+   "assunto": "Princípios",
+   "subassunto": "Legalidade",
+   "formato": "CE",
+   "dificuldade": "Fácil",
+   "raciocinio": "Conceitual",
+   "enunciado": "Pelo princípio da legalidade, ao particular é permitido fazer tudo o que a lei não proíbe, ao passo que o administrador público somente pode fazer o que a lei autoriza ou determina.",
+   "gabarito": "C",
+   "comentario": "Enunciado clássico da legalidade administrativa (vinculação positiva do administrador) em contraste com a autonomia da vontade do particular.",
+   "base": "CF/1988, art. 5º, II, e art. 37, caput"
+  },
+  {
+   "id": "INE-CEB-ADM-009",
+   "cargos": [
+    "prf-policial",
+    "inss-tecnico"
+   ],
+   "disciplina": "administrativo",
+   "assunto": "Atos administrativos",
+   "subassunto": "Anulação e revogação",
+   "formato": "CE",
+   "dificuldade": "Fácil",
+   "raciocinio": "Conceitual",
+   "enunciado": "A revogação é a extinção do ato administrativo ilegal pela própria Administração, com efeitos retroativos (ex tunc).",
+   "gabarito": "E",
+   "comentario": "O ato ilegal é anulado, com efeitos em regra retroativos. A revogação extingue ato válido por razões de conveniência e oportunidade, com efeitos prospectivos (ex nunc), respeitados os direitos adquiridos. O item troca os conceitos.",
+   "base": "Súmula 473 do STF; Lei 9.784/1999, art. 53"
+  },
+  {
+   "id": "INE-CEB-ADM-010",
+   "cargos": [
+    "prf-policial",
+    "inss-tecnico"
+   ],
+   "disciplina": "administrativo",
+   "assunto": "Poderes administrativos",
+   "subassunto": "Atributos do poder de polícia",
+   "formato": "CE",
+   "dificuldade": "Média",
+   "raciocinio": "Conceitual",
+   "enunciado": "A coercibilidade, atributo do poder de polícia, é a prerrogativa de a Administração executar diretamente suas decisões, sem necessidade de recorrer previamente ao Poder Judiciário.",
+   "gabarito": "E",
+   "comentario": "A prerrogativa descrita é a autoexecutoriedade. A coercibilidade é a imposição das medidas administrativas ao particular, inclusive com uso de meios de força, independentemente de sua concordância. O item mistura os atributos.",
+   "base": "CTN, art. 78; doutrina dos atributos do poder de polícia"
+  },
+  {
+   "id": "INE-CEB-ADM-011",
+   "cargos": [
+    "prf-policial",
+    "inss-tecnico"
+   ],
+   "disciplina": "administrativo",
+   "assunto": "Agentes públicos",
+   "subassunto": "Provimento na Lei 8.112/1990",
+   "formato": "CE",
+   "dificuldade": "Fácil",
+   "raciocinio": "Literalidade",
+   "enunciado": "Nos termos da Lei nº 8.112/1990, são formas de provimento de cargo público a nomeação, a promoção, a readaptação, a reversão, o aproveitamento, a reintegração e a recondução.",
+   "gabarito": "C",
+   "comentario": "É a relação do art. 8º. A remoção e a redistribuição são formas de deslocamento, não de provimento.",
+   "base": "Lei 8.112/1990, art. 8º"
+  },
+  {
+   "id": "INE-CEB-ADM-012",
+   "cargos": [
+    "prf-policial",
+    "inss-tecnico"
+   ],
+   "disciplina": "administrativo",
+   "assunto": "Licitações e contratos",
+   "subassunto": "Modalidades da Lei 14.133/2021",
+   "formato": "CE",
+   "dificuldade": "Média",
+   "raciocinio": "Literalidade",
+   "enunciado": "A Lei nº 14.133/2021 prevê as modalidades de licitação pregão, concorrência, concurso, leilão e diálogo competitivo, sendo vedada a criação de outras modalidades ou a combinação das previstas.",
+   "gabarito": "C",
+   "comentario": "Reproduz o art. 28, caput e § 2º. A tomada de preços e o convite, da Lei 8.666/1993 (revogada), não existem mais.",
+   "base": "Lei 14.133/2021, art. 28, caput e § 2º"
+  },
+  {
+   "id": "INE-CEB-ADM-013",
+   "cargos": [
+    "prf-policial",
+    "inss-tecnico"
+   ],
+   "disciplina": "administrativo",
+   "assunto": "Responsabilidade civil",
+   "subassunto": "Direito de regresso",
+   "formato": "CE",
+   "dificuldade": "Média",
+   "raciocinio": "Literalidade",
+   "enunciado": "Pelo texto constitucional, o direito de regresso do Estado contra o agente causador do dano é assegurado independentemente de dolo ou culpa, em razão da responsabilidade objetiva.",
+   "gabarito": "E",
+   "comentario": "A responsabilidade objetiva é do Estado perante a vítima. O regresso contra o agente só cabe nos casos de dolo ou culpa (responsabilidade subjetiva do agente).",
+   "base": "CF/1988, art. 37, § 6º"
+  },
+  {
+   "id": "INE-CEB-ADM-014",
+   "cargos": [
+    "prf-policial",
+    "inss-tecnico"
+   ],
+   "disciplina": "administrativo",
+   "assunto": "Princípios",
+   "subassunto": "Nepotismo e Súmula Vinculante 13",
+   "formato": "CE",
+   "dificuldade": "Difícil",
+   "raciocinio": "Integração",
+   "enunciado": "Segundo a Súmula Vinculante nº 13 do STF, a nomeação de cônjuge, companheiro ou parente, em linha reta, colateral ou por afinidade, até o terceiro grau, da autoridade nomeante ou de servidor da mesma pessoa jurídica investido em cargo de direção, chefia ou assessoramento, para cargo em comissão ou de confiança, viola a Constituição Federal, o que inclui os ajustes mediante designações recíprocas, nos três Poderes e em todas as esferas federativas.",
+   "gabarito": "C",
+   "comentario": "A súmula extrai a vedação diretamente dos princípios do art. 37 (impessoalidade, moralidade, eficiência), alcançando o nepotismo cruzado, a administração direta e indireta, todos os Poderes e todos os entes.",
+   "base": "Súmula Vinculante nº 13 do STF; CF/1988, art. 37, caput",
+   "atencao": "Confira o texto da Súmula Vinculante 13 do STF."
+  },
+  {
+   "id": "INE-CEB-ADM-015",
+   "cargos": [
+    "prf-policial",
+    "inss-tecnico"
+   ],
+   "disciplina": "administrativo",
+   "assunto": "Poderes administrativos",
+   "subassunto": "Poder regulamentar",
+   "formato": "CE",
+   "dificuldade": "Média",
+   "raciocinio": "Conceitual",
+   "enunciado": "O poder regulamentar autoriza o chefe do Poder Executivo a editar decretos que inovem na ordem jurídica, criando direitos e obrigações independentemente de previsão legal.",
+   "gabarito": "E",
+   "comentario": "O decreto regulamentar é ato secundário, expedido para fiel execução das leis, e não pode criar direitos ou obrigações nem extrapolar a lei (ressalvadas as hipóteses constitucionais de decreto autônomo, restritas à organização e funcionamento da administração federal, sem aumento de despesa, e à extinção de cargos vagos).",
+   "base": "CF/1988, art. 84, IV e VI"
+  },
+  {
+   "id": "INE-CEB-ADM-016",
+   "cargos": [
+    "pcto-oficial",
+    "pcto-perito",
+    "prf-adm"
+   ],
+   "disciplina": "administrativo",
+   "assunto": "Organização administrativa",
+   "subassunto": "Administração direta e indireta",
+   "formato": "ME",
+   "dificuldade": "Fácil",
+   "raciocinio": "Conceitual",
+   "enunciado": "Segundo o Decreto-Lei nº 200/1967, não integra a Administração Pública indireta o(a)",
+   "alternativas": {
+    "A": "autarquia.",
+    "B": "fundação pública.",
+    "C": "Ministério.",
+    "D": "empresa pública.",
+    "E": "sociedade de economia mista."
+   },
+   "gabarito": "C",
+   "comentario": "Ministério é órgão da administração direta. Autarquias, fundações públicas, empresas públicas e sociedades de economia mista compõem a administração indireta (art. 4º, II).",
+   "base": "Decreto-Lei 200/1967, art. 4º"
+  },
+  {
+   "id": "INE-CEB-ADM-017",
+   "cargos": [
+    "pcto-oficial",
+    "pcto-perito",
+    "prf-adm"
+   ],
+   "disciplina": "administrativo",
+   "assunto": "Agentes públicos",
+   "subassunto": "Exercício na Lei 8.112/1990",
+   "formato": "ME",
+   "dificuldade": "Média",
+   "raciocinio": "Aplicação prática",
+   "enunciado": "Pedro foi nomeado para cargo efetivo federal e tomou posse. Quanto à entrada em exercício, a Lei nº 8.112/1990 estabelece que",
+   "alternativas": {
+    "A": "o prazo é de quinze dias, contados da data da posse, e o servidor será exonerado se não entrar em exercício nesse período.",
+    "B": "o prazo é de trinta dias, contados da posse, e a nomeação será tornada sem efeito se ele não entrar em exercício.",
+    "C": "o prazo é de quinze dias, contados da publicação da nomeação, e o servidor será demitido se não entrar em exercício.",
+    "D": "o prazo é de trinta dias, contados da publicação do ato de nomeação, e o servidor será removido de ofício.",
+    "E": "o prazo é de quinze dias, contados da posse, e a omissão não gera consequência, por ser mera irregularidade."
+   },
+   "gabarito": "A",
+   "comentario": "Art. 15, § 1º: quinze dias contados da posse. Art. 15, § 2º: o servidor será exonerado se não entrar em exercício no prazo. A nomeação 'tornada sem efeito' é a consequência de não tomar posse (prazo de trinta dias, art. 13).",
+   "base": "Lei 8.112/1990, art. 15, §§ 1º e 2º",
+   "atencao": "Lei 8.112/1990, art. 15: prazos de posse e exercício; confirme na lei consolidada."
+  },
+  {
+   "id": "INE-CEB-ADM-018",
+   "cargos": [
+    "pcto-oficial",
+    "pcto-perito",
+    "prf-adm"
+   ],
+   "disciplina": "administrativo",
+   "assunto": "Atos administrativos",
+   "subassunto": "Convalidação",
+   "formato": "ME",
+   "dificuldade": "Média",
+   "raciocinio": "Aplicação prática",
+   "enunciado": "O Superintendente de um órgão federal praticou ato sobre matéria cuja competência é delegável a ele, mas que cabia ao Diretor. O vício é sanável e não gera lesão ao interesse público nem prejuízo a terceiros. Nessa situação, conforme a Lei nº 9.784/1999, o ato",
+   "alternativas": {
+    "A": "é inexistente e não admite qualquer aproveitamento.",
+    "B": "deve ser necessariamente revogado por motivo de conveniência e oportunidade.",
+    "C": "é nulo e só pode ser corrigido por decisão judicial.",
+    "D": "poderá ser convalidado pela própria Administração.",
+    "E": "deve ser anulado de ofício, sendo vedada a convalidação de ato com vício de competência."
+   },
+   "gabarito": "D",
+   "comentario": "O art. 55 permite a convalidação de atos com defeitos sanáveis, quando não houver lesão ao interesse público nem prejuízo a terceiros. A revogação atinge ato válido; vício de legalidade se corrige por anulação ou convalidação, nunca por revogação.",
+   "base": "Lei 9.784/1999, art. 55"
+  },
+  {
+   "id": "INE-CEB-ADM-019",
+   "cargos": [
+    "pcto-oficial",
+    "pcto-perito",
+    "prf-adm"
+   ],
+   "disciplina": "administrativo",
+   "assunto": "Atos administrativos",
+   "subassunto": "Decadência do poder de anular",
+   "formato": "ME",
+   "dificuldade": "Média",
+   "raciocinio": "Aplicação prática",
+   "enunciado": "Em 2019, uma autoridade federal concedeu a uma servidora, de boa-fé, uma gratificação indevida. Em 2026, a Administração constatou a ilegalidade. De acordo com a Lei nº 9.784/1999, a Administração",
+   "alternativas": {
+    "A": "pode anular o ato a qualquer tempo, pois a ilegalidade não se convalida pelo decurso do tempo.",
+    "B": "não pode mais anular o ato, pois decaiu em cinco anos, contados da data em que foi praticado, o direito de anular atos de que decorram efeitos favoráveis, salvo comprovada má-fé.",
+    "C": "pode anular o ato, pois o prazo decadencial é de dez anos, contados da data da sua prática.",
+    "D": "pode anular o ato, pois o prazo de cinco anos só começa a correr da data em que a Administração tomou conhecimento da ilegalidade.",
+    "E": "deve revogar o ato, pois a decadência impede a anulação, mas não a revogação por motivo de conveniência."
+   },
+   "gabarito": "B",
+   "comentario": "O art. 54 fixa em cinco anos, contados da prática do ato, a decadência do direito de anular atos favoráveis aos destinatários, salvo má-fé. No caso, passaram-se sete anos, sem má-fé.",
+   "base": "Lei 9.784/1999, art. 54"
+  },
+  {
+   "id": "INE-CEB-ADM-020",
+   "cargos": [
+    "pcto-oficial",
+    "pcto-perito",
+    "prf-adm"
+   ],
+   "disciplina": "administrativo",
+   "assunto": "Licitações e contratos",
+   "subassunto": "Fases do processo licitatório",
+   "formato": "ME",
+   "dificuldade": "Difícil",
+   "raciocinio": "Literalidade",
+   "enunciado": "Pela regra geral da Lei nº 14.133/2021, as fases do processo de licitação ocorrem na seguinte ordem:",
+   "alternativas": {
+    "A": "preparatória; divulgação do edital; habilitação; apresentação de propostas e lances; julgamento; recursal; homologação.",
+    "B": "preparatória; divulgação do edital; apresentação de propostas e lances; habilitação; julgamento; homologação; recursal.",
+    "C": "preparatória; apresentação de propostas e lances; divulgação do edital; julgamento; habilitação; recursal; homologação.",
+    "D": "divulgação do edital; preparatória; apresentação de propostas e lances; julgamento; habilitação; recursal; homologação.",
+    "E": "preparatória; divulgação do edital; apresentação de propostas e lances; julgamento; habilitação; recursal; homologação."
+   },
+   "gabarito": "E",
+   "comentario": "O art. 17 traz a sequência indicada. A habilitação pode anteceder as propostas e o julgamento apenas excepcionalmente, mediante ato motivado (art. 17, § 1º), o que torna A incorreta como regra. Em B, a recursal vem antes da homologação; em C e D, trocam-se a preparatória e o edital.",
+   "base": "Lei 14.133/2021, art. 17, caput e § 1º",
+   "atencao": "Lei 14.133/2021, art. 17: item pode ser considerado ambíguo (habilitação antecipada é exceção)."
+  },
+  {
+   "id": "INE-CEB-ADM-021",
+   "cargos": [
+    "pcto-oficial",
+    "pcto-perito",
+    "prf-adm"
+   ],
+   "disciplina": "administrativo",
+   "assunto": "Licitações e contratos",
+   "subassunto": "Pregão",
+   "formato": "ME",
+   "dificuldade": "Fácil",
+   "raciocinio": "Conceitual",
+   "enunciado": "Segundo a Lei nº 14.133/2021, a modalidade de licitação obrigatória para a aquisição de bens e serviços comuns, cujo critério de julgamento poderá ser o de menor preço ou o de maior desconto, é o(a)",
+   "alternativas": {
+    "A": "concorrência.",
+    "B": "pregão.",
+    "C": "concurso.",
+    "D": "leilão.",
+    "E": "diálogo competitivo."
+   },
+   "gabarito": "B",
+   "comentario": "Definição do art. 6º, XLI. O concurso escolhe trabalho técnico, científico ou artístico; o leilão destina-se à alienação de bens; o diálogo competitivo, a objetos complexos; e a concorrência, a objetos especiais, como obras e serviços técnicos especializados.",
+   "base": "Lei 14.133/2021, art. 6º, XLI, e art. 28"
+  },
+  {
+   "id": "INE-CEB-ADM-022",
+   "cargos": [
+    "pcto-oficial",
+    "pcto-perito",
+    "prf-adm"
+   ],
+   "disciplina": "administrativo",
+   "assunto": "Controle da Administração",
+   "subassunto": "Controle judicial dos atos discricionários",
+   "formato": "ME",
+   "dificuldade": "Média",
+   "raciocinio": "Conceitual",
+   "enunciado": "No que se refere ao controle judicial de ato administrativo discricionário, é correto afirmar que o Poder Judiciário",
+   "alternativas": {
+    "A": "pode revogá-lo por considerar mais conveniente outra solução.",
+    "B": "não pode examiná-lo em nenhuma hipótese, por se tratar de questão de mérito.",
+    "C": "pode anulá-lo por ilegalidade ou por violação a princípios, como a razoabilidade, mas não pode substituir o juízo de conveniência e oportunidade da Administração.",
+    "D": "só pode examinar atos vinculados, jamais os discricionários.",
+    "E": "pode substituir o administrador e praticar outro ato no lugar do anulado, a seu critério."
+   },
+   "gabarito": "C",
+   "comentario": "O controle judicial abrange legalidade e legitimidade (inclusive razoabilidade e proporcionalidade), mas o mérito administrativo é reservado ao administrador. A revogação é prerrogativa da própria Administração.",
+   "base": "CF/1988, art. 5º, XXXV; Súmula 473 do STF"
+  },
+  {
+   "id": "INE-CEB-ADM-023",
+   "cargos": [
+    "pcto-oficial",
+    "pcto-perito",
+    "prf-adm"
+   ],
+   "disciplina": "administrativo",
+   "assunto": "Improbidade administrativa",
+   "subassunto": "Responsabilidade de sócios de pessoa jurídica",
+   "formato": "ME",
+   "dificuldade": "Difícil",
+   "raciocinio": "Interpretação",
+   "enunciado": "A construtora Alfa Ltda. foi acusada de concorrer dolosamente para ato de improbidade. Um de seus sócios não participou do ato nem dele se beneficiou. Segundo a Lei nº 8.429/1992, com as alterações da Lei nº 14.230/2021, quanto ao sócio, é correto afirmar que",
+   "alternativas": {
+    "A": "responde solidariamente e de modo objetivo, pela simples condição de sócio.",
+    "B": "responde apenas se for agente público, pois particulares nunca respondem por improbidade.",
+    "C": "responde sempre subsidiariamente, com seu patrimônio pessoal, pela desconsideração automática da personalidade jurídica.",
+    "D": "não responde pelo ato imputado à pessoa jurídica, salvo se comprovadamente houver participação e benefícios diretos, caso em que responde nos limites de sua participação.",
+    "E": "não responde em hipótese alguma, ainda que comprovada sua participação e benefício direto."
+   },
+   "gabarito": "D",
+   "comentario": "O art. 3º, § 1º, afasta a responsabilização automática de sócios, cotistas, diretores e colaboradores, ressalvando a comprovada participação e benefício direto, nos limites da participação. O particular responde se induzir ou concorrer dolosamente (art. 3º, caput), e não há responsabilidade objetiva.",
+   "base": "Lei 8.429/1992, art. 3º, caput e § 1º (redação da Lei 14.230/2021)"
+  },
+  {
+   "id": "INE-CEB-ETI-004",
+   "cargos": [
+    "prf-policial",
+    "inss-tecnico"
+   ],
+   "disciplina": "etica",
+   "assunto": "Decreto nº 1.171/1994",
+   "subassunto": "Atraso na prestação do serviço",
+   "formato": "CE",
+   "dificuldade": "Fácil",
+   "raciocinio": "Literalidade",
+   "enunciado": "Segundo o Código de Ética Profissional do Servidor Público Civil do Poder Executivo Federal, deixar qualquer pessoa à espera de solução que compete ao setor em que o servidor exerça suas funções, permitindo a formação de longas filas ou qualquer outro atraso na prestação do serviço, não caracteriza apenas atitude contra a ética ou ato de desumanidade, mas principalmente grave dano moral aos usuários do serviço público.",
+   "gabarito": "C",
+   "comentario": "Reproduz o item X da Seção I do Capítulo I do Anexo ao Decreto 1.171/1994 (regras deontológicas).",
+   "base": "Decreto 1.171/1994, Anexo, Cap. I, Seção I, item X",
+   "atencao": "Confira a numeração dos itens do Decreto 1.171/1994 citada em 'base'."
+  },
+  {
+   "id": "INE-CEB-ETI-005",
+   "cargos": [
+    "prf-policial",
+    "inss-tecnico"
+   ],
+   "disciplina": "etica",
+   "assunto": "Decreto nº 1.171/1994",
+   "subassunto": "Direito à verdade",
+   "formato": "CE",
+   "dificuldade": "Fácil",
+   "raciocinio": "Literalidade",
+   "enunciado": "De acordo com o Decreto nº 1.171/1994, o servidor público pode omitir a verdade quando esta for contrária aos interesses da Administração Pública.",
+   "gabarito": "E",
+   "comentario": "O código dispõe que toda pessoa tem direito à verdade e que o servidor não pode omiti-la ou falseá-la, ainda que contrária aos interesses da própria pessoa interessada ou da Administração Pública.",
+   "base": "Decreto 1.171/1994, Anexo, Cap. I, Seção I, item VIII",
+   "atencao": "Confira a numeração dos itens do Decreto 1.171/1994 citada em 'base'."
+  },
+  {
+   "id": "INE-CEB-ETI-006",
+   "cargos": [
+    "prf-policial",
+    "inss-tecnico"
+   ],
+   "disciplina": "etica",
+   "assunto": "Decreto nº 6.029/2007",
+   "subassunto": "Sistema de Gestão da Ética",
+   "formato": "CE",
+   "dificuldade": "Média",
+   "raciocinio": "Literalidade",
+   "enunciado": "O Sistema de Gestão da Ética do Poder Executivo Federal, instituído pelo Decreto nº 6.029/2007, é integrado pela Comissão de Ética Pública e pelas Comissões de Ética de cada órgão e entidade do Poder Executivo Federal.",
+   "gabarito": "C",
+   "comentario": "O art. 2º do decreto indica como integrantes do sistema a Comissão de Ética Pública (CEP) e as comissões de ética dos órgãos e entidades (e equivalentes).",
+   "base": "Decreto 6.029/2007, art. 2º",
+   "atencao": "Confira a redação atual do art. 2º do Decreto 6.029/2007."
+  },
+  {
+   "id": "INE-CEB-ETI-007",
+   "cargos": [
+    "prf-policial",
+    "inss-tecnico"
+   ],
+   "disciplina": "etica",
+   "assunto": "Decreto nº 9.203/2017",
+   "subassunto": "Âmbito de aplicação da governança",
+   "formato": "CE",
+   "dificuldade": "Média",
+   "raciocinio": "Literalidade",
+   "enunciado": "A política de governança instituída pelo Decreto nº 9.203/2017 aplica-se apenas à administração pública federal direta, não alcançando as autarquias e as fundações públicas federais.",
+   "gabarito": "E",
+   "comentario": "O decreto dispõe sobre a política de governança da administração pública federal direta, autárquica e fundacional. A exclusão de autarquias e fundações torna o item incorreto.",
+   "base": "Decreto 9.203/2017, art. 1º"
+  },
+  {
+   "id": "INE-CEB-ETI-008",
+   "cargos": [
+    "prf-policial",
+    "inss-tecnico"
+   ],
+   "disciplina": "etica",
+   "assunto": "Lei nº 8.112/1990",
+   "subassunto": "Proibições ao servidor",
+   "formato": "CE",
+   "dificuldade": "Média",
+   "raciocinio": "Literalidade",
+   "enunciado": "É proibido ao servidor público federal participar de gerência ou administração de sociedade privada e exercer o comércio, inclusive na qualidade de acionista, cotista ou comanditário.",
+   "gabarito": "E",
+   "comentario": "O art. 117, X, proíbe a gerência ou administração de sociedade privada e o exercício do comércio, 'exceto na qualidade de acionista, cotista ou comanditário'. A ressalva torna o item incorreto.",
+   "base": "Lei 8.112/1990, art. 117, X"
+  },
+  {
+   "id": "INE-CEB-ETI-009",
+   "cargos": [
+    "prf-policial",
+    "inss-tecnico"
+   ],
+   "disciplina": "etica",
+   "assunto": "Lei nº 8.112/1990",
+   "subassunto": "Abandono de cargo e inassiduidade habitual",
+   "formato": "CE",
+   "dificuldade": "Difícil",
+   "raciocinio": "Integração",
+   "enunciado": "Na Lei nº 8.112/1990, a ausência intencional do servidor ao serviço por mais de trinta dias consecutivos caracteriza abandono de cargo, e a falta ao serviço, sem causa justificada, por sessenta dias, interpoladamente, durante o período de doze meses, caracteriza inassiduidade habitual, ambas puníveis com demissão.",
+   "gabarito": "C",
+   "comentario": "Arts. 138 (abandono: mais de 30 dias consecutivos, com intenção) e 139 (inassiduidade habitual: 60 dias interpolados em 12 meses). Ambas são hipóteses de demissão (art. 132, II e III). A pegadinha típica troca 'consecutivos' por 'interpolados' ou os prazos.",
+   "base": "Lei 8.112/1990, arts. 132, II e III, 138 e 139"
+  },
+  {
+   "id": "INE-CEB-ETI-010",
+   "cargos": [
+    "prf-adm"
+   ],
+   "disciplina": "etica",
+   "assunto": "Decreto nº 9.203/2017",
+   "subassunto": "Princípios da governança pública",
+   "formato": "ME",
+   "dificuldade": "Média",
+   "raciocinio": "Literalidade",
+   "enunciado": "Assinale a alternativa em que todos os itens são princípios da governança pública estabelecidos no Decreto nº 9.203/2017.",
+   "alternativas": {
+    "A": "Integridade, sigilo e confiabilidade.",
+    "B": "Capacidade de resposta, integridade e transparência.",
+    "C": "Economicidade, confiabilidade e transparência.",
+    "D": "Transparência, informalidade e integridade.",
+    "E": "Melhoria regulatória, lucratividade e responsabilidade."
+   },
+   "gabarito": "B",
+   "comentario": "Os princípios do art. 3º são: capacidade de resposta, integridade, confiabilidade, melhoria regulatória, prestação de contas e responsabilidade, e transparência. Sigilo, economicidade, informalidade e lucratividade não constam.",
+   "base": "Decreto 9.203/2017, art. 3º"
+  },
+  {
+   "id": "INE-CEB-ETI-011",
+   "cargos": [
+    "prf-adm"
+   ],
+   "disciplina": "etica",
+   "assunto": "Lei nº 8.112/1990",
+   "subassunto": "Penalidades disciplinares",
+   "formato": "ME",
+   "dificuldade": "Fácil",
+   "raciocinio": "Literalidade",
+   "enunciado": "Não constitui penalidade disciplinar prevista na Lei nº 8.112/1990:",
+   "alternativas": {
+    "A": "destituição de função comissionada.",
+    "B": "cassação de disponibilidade.",
+    "C": "suspensão.",
+    "D": "advertência.",
+    "E": "censura."
+   },
+   "gabarito": "E",
+   "comentario": "O art. 127 prevê advertência, suspensão, demissão, cassação de aposentadoria ou disponibilidade, destituição de cargo em comissão e destituição de função comissionada. A censura é a penalidade aplicável pela Comissão de Ética, no Decreto 1.171/1994, e não está na Lei 8.112/1990.",
+   "base": "Lei 8.112/1990, art. 127"
+  },
+  {
+   "id": "INE-CEB-DH-004",
+   "cargos": [
+    "prf-policial"
+   ],
+   "disciplina": "direitos-humanos",
+   "assunto": "Tratados internacionais",
+   "subassunto": "DUDH: presunção de inocência",
+   "formato": "CE",
+   "dificuldade": "Fácil",
+   "raciocinio": "Literalidade",
+   "enunciado": "Segundo a Declaração Universal dos Direitos Humanos, todo ser humano acusado de um ato delituoso tem o direito de ser presumido inocente até que a sua culpabilidade tenha sido provada de acordo com a lei, em julgamento público no qual lhe tenham sido asseguradas todas as garantias necessárias à sua defesa.",
+   "gabarito": "C",
+   "comentario": "Reproduz o art. XI, 1, da DUDH (1948).",
+   "base": "DUDH, art. XI, 1"
+  },
+  {
+   "id": "INE-CEB-DH-005",
+   "cargos": [
+    "prf-policial"
+   ],
+   "disciplina": "direitos-humanos",
+   "assunto": "Tratados internacionais",
+   "subassunto": "Pacto de San José: prisão por dívidas",
+   "formato": "CE",
+   "dificuldade": "Média",
+   "raciocinio": "Interpretação",
+   "enunciado": "A Convenção Americana sobre Direitos Humanos (Pacto de San José da Costa Rica) veda a prisão por dívidas em qualquer hipótese, inclusive quando decorrente de inadimplemento de obrigação alimentar.",
+   "gabarito": "E",
+   "comentario": "O art. 7º, item 7, proíbe a detenção por dívidas, mas ressalva expressamente os mandados de autoridade judiciária competente expedidos em virtude de inadimplemento de obrigação alimentar. A expressão 'em qualquer hipótese' é o erro.",
+   "base": "Decreto 678/1992 (Convenção Americana), art. 7º, item 7"
+  },
+  {
+   "id": "INE-CEB-DH-006",
+   "cargos": [
+    "prf-policial"
+   ],
+   "disciplina": "direitos-humanos",
+   "assunto": "Incorporação de tratados",
+   "subassunto": "Equivalência às emendas constitucionais",
+   "formato": "CE",
+   "dificuldade": "Fácil",
+   "raciocinio": "Literalidade",
+   "enunciado": "Os tratados e convenções internacionais sobre direitos humanos aprovados, em cada Casa do Congresso Nacional, em dois turnos, por três quintos dos votos dos respectivos membros, serão equivalentes às emendas constitucionais.",
+   "gabarito": "C",
+   "comentario": "Redação do art. 5º, § 3º, incluído pela EC 45/2004.",
+   "base": "CF/1988, art. 5º, § 3º"
+  },
+  {
+   "id": "INE-CEB-DH-007",
+   "cargos": [
+    "prf-policial"
+   ],
+   "disciplina": "direitos-humanos",
+   "assunto": "Incorporação de tratados",
+   "subassunto": "Status dos tratados anteriores à EC 45/2004",
+   "formato": "CE",
+   "dificuldade": "Difícil",
+   "raciocinio": "Integração",
+   "enunciado": "Conforme o entendimento consolidado do STF, os tratados internacionais de direitos humanos incorporados sem o rito do art. 5º, § 3º, da Constituição, como o Pacto de San José da Costa Rica, têm hierarquia constitucional, por força do art. 5º, § 2º.",
+   "gabarito": "E",
+   "comentario": "O STF consolidou que esses tratados têm status supralegal: abaixo da Constituição e acima da legislação ordinária. A hierarquia constitucional (equivalência a emenda) depende da aprovação pelo rito do art. 5º, § 3º.",
+   "base": "CF/1988, art. 5º, §§ 2º e 3º; entendimento consolidado do STF sobre o status supralegal dos tratados de direitos humanos",
+   "atencao": "Entendimento do STF sobre o status supralegal dos tratados; confira a tese atual."
+  },
+  {
+   "id": "INE-CEB-DH-008",
+   "cargos": [
+    "pcto-oficial"
+   ],
+   "disciplina": "direitos-humanos",
+   "assunto": "Sistema interamericano",
+   "subassunto": "Legitimidade para submeter caso à Corte IDH",
+   "formato": "ME",
+   "dificuldade": "Média",
+   "raciocinio": "Literalidade",
+   "enunciado": "Segundo a Convenção Americana sobre Direitos Humanos, têm direito de submeter um caso à decisão da Corte Interamericana de Direitos Humanos",
+   "alternativas": {
+    "A": "qualquer pessoa vítima de violação, diretamente.",
+    "B": "as organizações não governamentais legalmente reconhecidas, diretamente.",
+    "C": "somente os Estados Partes e a Comissão Interamericana de Direitos Humanos.",
+    "D": "apenas os Estados Partes, não a Comissão.",
+    "E": "a Assembleia Geral da OEA e o Secretário-Geral da OEA."
+   },
+   "gabarito": "C",
+   "comentario": "Art. 61, 1: somente os Estados Partes e a Comissão. Indivíduos, grupos e ONGs peticionam à Comissão (art. 44), que processa o caso e pode levá-lo à Corte.",
+   "base": "Decreto 678/1992, arts. 44 e 61"
+  },
+  {
+   "id": "INE-CEB-DH-009",
+   "cargos": [
+    "pcto-oficial"
+   ],
+   "disciplina": "direitos-humanos",
+   "assunto": "Tratados internacionais",
+   "subassunto": "Adoção da DUDH",
+   "formato": "ME",
+   "dificuldade": "Fácil",
+   "raciocinio": "Conceitual",
+   "enunciado": "A Declaração Universal dos Direitos Humanos foi adotada",
+   "alternativas": {
+    "A": "em 1948, pela Assembleia Geral da Organização das Nações Unidas, em Paris.",
+    "B": "em 1945, pelo Conselho de Segurança da ONU, em São Francisco.",
+    "C": "em 1966, pela Assembleia Geral da ONU, juntamente com os dois Pactos Internacionais.",
+    "D": "em 1969, pela Organização dos Estados Americanos, em San José da Costa Rica.",
+    "E": "em 1948, pela Organização dos Estados Americanos, na Conferência de Bogotá."
+   },
+   "gabarito": "A",
+   "comentario": "A DUDH foi proclamada pela Assembleia Geral da ONU em 10/12/1948, em Paris. 1948 em Bogotá é a Declaração Americana dos Direitos e Deveres do Homem; 1969 é a Convenção Americana; 1966 são os Pactos.",
+   "base": "Resolução 217-A (III) da Assembleia Geral da ONU, 1948"
+  },
+  {
+   "id": "INE-CEB-DH-010",
+   "cargos": [
+    "pcto-oficial"
+   ],
+   "disciplina": "direitos-humanos",
+   "assunto": "Constituição Federal",
+   "subassunto": "Relações internacionais",
+   "formato": "ME",
+   "dificuldade": "Fácil",
+   "raciocinio": "Literalidade",
+   "enunciado": "Não se inclui entre os princípios que regem as relações internacionais da República Federativa do Brasil, nos termos do art. 4º da Constituição Federal,",
+   "alternativas": {
+    "A": "a prevalência dos direitos humanos.",
+    "B": "a autodeterminação dos povos.",
+    "C": "a não intervenção.",
+    "D": "o alinhamento automático a potências militares.",
+    "E": "a concessão de asilo político."
+   },
+   "gabarito": "D",
+   "comentario": "O art. 4º traz a independência nacional, a prevalência dos direitos humanos, a autodeterminação dos povos, a não intervenção, a igualdade entre os Estados, a defesa da paz, a solução pacífica dos conflitos, o repúdio ao terrorismo e ao racismo, a cooperação entre os povos e a concessão de asilo político. Alinhamento automático não consta.",
+   "base": "CF/1988, art. 4º"
+  },
+  {
+   "id": "INE-CEB-DH-011",
+   "cargos": [
+    "pcto-oficial"
+   ],
+   "disciplina": "direitos-humanos",
+   "assunto": "Incorporação de tratados",
+   "subassunto": "Art. 5º, §§ 2º a 4º",
+   "formato": "ME",
+   "dificuldade": "Difícil",
+   "raciocinio": "Integração",
+   "enunciado": "Assinale a alternativa correta quanto aos §§ 2º, 3º e 4º do art. 5º da Constituição Federal.",
+   "alternativas": {
+    "A": "Os direitos e garantias expressos na Constituição excluem outros decorrentes dos tratados internacionais de que o Brasil seja parte.",
+    "B": "Tratados de direitos humanos aprovados em dois turnos, por maioria simples em cada Casa, equivalem às emendas constitucionais.",
+    "C": "Todos os tratados de direitos humanos ratificados pelo Brasil têm, automaticamente, hierarquia de emenda constitucional.",
+    "D": "O Brasil, por soberania, não pode submeter-se à jurisdição de qualquer tribunal internacional.",
+    "E": "O Brasil se submete à jurisdição de Tribunal Penal Internacional a cuja criação tenha manifestado adesão."
+   },
+   "gabarito": "E",
+   "comentario": "O § 4º (EC 45/2004) prevê a submissão ao TPI. O § 2º diz que os direitos expressos não excluem outros decorrentes de tratados; o § 3º exige três quintos em dois turnos, e só então há equivalência a emenda.",
+   "base": "CF/1988, art. 5º, §§ 2º, 3º e 4º"
+  },
+  {
+   "id": "INE-CEB-PEN-009",
+   "cargos": [
+    "prf-policial"
+   ],
+   "disciplina": "penal",
+   "assunto": "Lei penal no tempo",
+   "subassunto": "Irretroatividade e retroatividade benéfica",
+   "formato": "CE",
+   "dificuldade": "Fácil",
+   "raciocinio": "Conceitual",
+   "enunciado": "A irretroatividade da lei penal admite exceção quando a lei posterior for mais benéfica ao agente, caso em que ela retroage e alcança até mesmo fatos já decididos por sentença condenatória transitada em julgado.",
+   "gabarito": "C",
+   "comentario": "A regra é a irretroatividade da lei penal; a exceção é a retroatividade da lei mais benéfica, que se aplica inclusive aos fatos já julgados definitivamente (CP, art. 2º, parágrafo único; CF, art. 5º, XL). Não há erro no item.",
+   "base": "CP, art. 2º, parágrafo único; CF/1988, art. 5º, XL"
+  },
+  {
+   "id": "INE-CEB-PEN-010",
+   "cargos": [
+    "pcto-oficial",
+    "pcto-perito"
+   ],
+   "disciplina": "penal",
+   "assunto": "Lei penal no tempo",
+   "subassunto": "Abolitio criminis",
+   "formato": "ME",
+   "dificuldade": "Fácil",
+   "raciocinio": "Literalidade",
+   "enunciado": "Quanto aos efeitos da abolitio criminis, assinale a alternativa correta.",
+   "alternativas": {
+    "A": "Alcança apenas os processos em curso, não interferindo na execução de condenação já transitada em julgado.",
+    "B": "Extingue também a obrigação de reparar o dano civil causado pelo fato anteriormente considerado crime.",
+    "C": "Faz cessar a execução e os efeitos penais da sentença condenatória, subsistindo os efeitos civis.",
+    "D": "Mantém a condenação anterior como fundamento para o reconhecimento da reincidência.",
+    "E": "Depende de requerimento do condenado e de concordância do Ministério Público para produzir efeitos."
+   },
+   "gabarito": "C",
+   "comentario": "O art. 2º, caput, do CP determina que ninguém pode ser punido por fato que lei posterior deixa de considerar crime, cessando em virtude dela a execução e os efeitos penais da sentença condenatória. Os efeitos civis (como o dever de indenizar) permanecem. A: a abolitio alcança também a execução; D: cessam os efeitos penais, inclusive a reincidência; E: é efeito automático da lei, aplicável de ofício.",
+   "base": "CP, art. 2º, caput"
+  },
+  {
+   "id": "INE-CEB-PEN-011",
+   "cargos": [
+    "prf-policial"
+   ],
+   "disciplina": "penal",
+   "assunto": "Lei penal no tempo",
+   "subassunto": "Tempo do crime",
+   "formato": "CE",
+   "dificuldade": "Média",
+   "raciocinio": "Aplicação prática",
+   "enunciado": "Pedro, aos 17 anos e 11 meses de idade, desferiu um golpe de faca em Lúcio, que, socorrido, morreu dois meses depois, quando Pedro já havia completado 18 anos. Nessa situação, adotada a teoria da atividade quanto ao tempo do crime, Pedro é considerado inimputável por menoridade penal.",
+   "gabarito": "C",
+   "comentario": "O art. 4º do CP considera praticado o crime no momento da ação ou omissão, ainda que outro seja o momento do resultado (teoria da atividade). Como a ação ocorreu antes dos 18 anos, aplica-se a inimputabilidade do art. 27 do CP, e Pedro responde pelo ato infracional, nos termos do ECA.",
+   "base": "CP, arts. 4º e 27"
+  },
+  {
+   "id": "INE-CEB-PEN-012",
+   "cargos": [
+    "pcto-oficial",
+    "pcto-perito"
+   ],
+   "disciplina": "penal",
+   "assunto": "Lei penal no espaço",
+   "subassunto": "Extraterritorialidade incondicionada",
+   "formato": "ME",
+   "dificuldade": "Média",
+   "raciocinio": "Conceitual",
+   "enunciado": "Segundo o Código Penal, ficam sujeitos à lei brasileira, ainda que cometidos no estrangeiro e sem necessidade de preencher as condições do art. 7º, § 2º, os crimes",
+   "alternativas": {
+    "A": "praticados por brasileiro, independentemente do bem jurídico atingido.",
+    "B": "contra a administração pública, quando praticados por quem está a seu serviço.",
+    "C": "praticados em aeronave privada brasileira em território estrangeiro, se ali não forem julgados.",
+    "D": "que, por tratado ou convenção, o Brasil se obrigou a reprimir.",
+    "E": "praticados por estrangeiro contra brasileiro, fora do Brasil."
+   },
+   "gabarito": "B",
+   "comentario": "O art. 7º, I, c, do CP prevê a extraterritorialidade incondicionada para crimes contra a administração pública cometidos por quem está a seu serviço. As demais opções são hipóteses de extraterritorialidade condicionada (art. 7º, II, a, b e c, e § 3º), que exigem entrada no território nacional, dupla incriminação, extradição admissível, ausência de julgamento ou perdão no exterior etc.",
+   "base": "CP, art. 7º, I, c, II e §§ 2º e 3º"
+  },
+  {
+   "id": "INE-CEB-PEN-013",
+   "cargos": [
+    "prf-policial"
+   ],
+   "disciplina": "penal",
+   "assunto": "Teoria do crime",
+   "subassunto": "Erro de proibição",
+   "formato": "CE",
+   "dificuldade": "Média",
+   "raciocinio": "Conceitual",
+   "enunciado": "O erro sobre a ilicitude do fato, se inevitável, isenta o agente de pena; se evitável, não o isenta, mas a pena poderá ser diminuída de um sexto a um terço.",
+   "gabarito": "C",
+   "comentario": "É a redação do art. 21 do CP. O erro de proibição inevitável exclui a culpabilidade (falta de potencial consciência da ilicitude); o evitável configura apenas causa de diminuição de pena. Não confundir com o erro de tipo (art. 20), que incide sobre elementos do tipo e exclui o dolo.",
+   "base": "CP, art. 21"
+  },
+  {
+   "id": "INE-CEB-PEN-014",
+   "cargos": [
+    "pcto-oficial",
+    "pcto-perito"
+   ],
+   "disciplina": "penal",
+   "assunto": "Teoria do crime",
+   "subassunto": "Desistência voluntária",
+   "formato": "ME",
+   "dificuldade": "Média",
+   "raciocinio": "Aplicação prática",
+   "enunciado": "Rita golpeou Marta com uma faca, causando-lhe lesão de natureza leve. Tendo ainda à disposição outras facas e podendo prosseguir na execução até a morte da vítima, Rita, por vontade própria, interrompeu a agressão e foi embora. Nesse caso, Rita responde por",
+   "alternativas": {
+    "A": "tentativa de homicídio, com a pena reduzida de um a dois terços.",
+    "B": "homicídio consumado, pois a lesão foi causada por ela.",
+    "C": "fato atípico, em razão da desistência.",
+    "D": "tentativa de lesão corporal.",
+    "E": "lesão corporal, pois na desistência voluntária o agente só responde pelos atos já praticados."
+   },
+   "gabarito": "E",
+   "comentario": "Na desistência voluntária (art. 15 do CP), o agente que, podendo prosseguir, interrompe voluntariamente a execução, responde apenas pelos atos já praticados, aqui lesão corporal. A tentativa (art. 14, II) exige que a execução seja interrompida por circunstâncias alheias à vontade do agente, o que não ocorreu.",
+   "base": "CP, art. 15"
+  },
+  {
+   "id": "INE-CEB-PEN-015",
+   "cargos": [
+    "prf-policial"
+   ],
+   "disciplina": "penal",
+   "assunto": "Teoria do crime",
+   "subassunto": "Crime impossível",
+   "formato": "CE",
+   "dificuldade": "Difícil",
+   "raciocinio": "Integração",
+   "enunciado": "De acordo com entendimento sumulado do STJ, a existência de sistema de vigilância por monitoramento eletrônico ou de segurança no interior do estabelecimento comercial torna impossível, por ineficácia absoluta do meio, a consumação do crime de furto, afastando a punição da tentativa.",
+   "gabarito": "E",
+   "comentario": "O crime impossível (art. 17 do CP) exige ineficácia absoluta do meio ou absoluta impropriedade do objeto. A Súmula 567 do STJ afirma que o sistema de vigilância ou a existência de segurança no estabelecimento, por si só, não torna impossível o crime de furto, pois o meio é apenas relativamente ineficaz.",
+   "base": "CP, art. 17; Súmula 567/STJ",
+   "atencao": "Súmula 567/STJ: confirme número e texto."
+  },
+  {
+   "id": "INE-CEB-PEN-016",
+   "cargos": [
+    "pcto-oficial",
+    "pcto-perito"
+   ],
+   "disciplina": "penal",
+   "assunto": "Teoria do crime",
+   "subassunto": "Estado de necessidade",
+   "formato": "ME",
+   "dificuldade": "Média",
+   "raciocinio": "Conceitual",
+   "enunciado": "Nos termos do Código Penal, acerca do estado de necessidade, assinale a alternativa correta.",
+   "alternativas": {
+    "A": "Embora seja razoável exigir o sacrifício do direito ameaçado, a pena poderá ser reduzida de um a dois terços.",
+    "B": "Pode ser invocado por quem tinha o dever legal de enfrentar o perigo, desde que este seja atual.",
+    "C": "Exige que o perigo seja atual ou iminente e que tenha sido provocado dolosamente por terceiro.",
+    "D": "Só se admite para a proteção de direito próprio do agente.",
+    "E": "O Código Penal adotou a teoria diferenciadora, de modo que ele sempre exclui somente a culpabilidade."
+   },
+   "gabarito": "A",
+   "comentario": "O art. 24, § 2º, do CP prevê a redução de um a dois terços quando era razoável exigir o sacrifício do direito ameaçado. B: o § 1º afasta a invocação por quem tinha o dever legal de enfrentar o perigo; C: o perigo deve ser atual e não pode ter sido provocado pela vontade do agente; D: protege direito próprio ou alheio; E: o CP adota a teoria unitária (excludente de ilicitude).",
+   "base": "CP, art. 24, caput e §§ 1º e 2º"
+  },
+  {
+   "id": "INE-CEB-PEN-017",
+   "cargos": [
+    "prf-policial"
+   ],
+   "disciplina": "penal",
+   "assunto": "Teoria do crime",
+   "subassunto": "Emoção e paixão",
+   "formato": "CE",
+   "dificuldade": "Fácil",
+   "raciocinio": "Literalidade",
+   "enunciado": "A emoção ou a paixão não excluem a imputabilidade penal.",
+   "gabarito": "C",
+   "comentario": "É a literalidade do art. 28, I, do CP. A emoção e a paixão, ainda que intensas, podem apenas funcionar como atenuante genérica (art. 65, III, c) ou causa de diminuição em certos crimes (como o homicídio privilegiado), mas não afastam a imputabilidade.",
+   "base": "CP, art. 28, I"
+  },
+  {
+   "id": "INE-CEB-PEN-018",
+   "cargos": [
+    "pcto-oficial",
+    "pcto-perito"
+   ],
+   "disciplina": "penal",
+   "assunto": "Teoria do crime",
+   "subassunto": "Embriaguez e imputabilidade",
+   "formato": "ME",
+   "dificuldade": "Difícil",
+   "raciocinio": "Aplicação prática",
+   "enunciado": "Em uma confraternização, Lúcia ingeriu, sem saber, bebida alcoólica que um colega misturara ao seu suco, o que lhe causou embriaguez completa e a tornou, ao tempo da ação, inteiramente incapaz de entender o caráter ilícito do fato. Nesse estado, destruiu bens de terceiro. Nessa situação, segundo o Código Penal, Lúcia",
+   "alternativas": {
+    "A": "responde pelo crime, pois a embriaguez não exclui a imputabilidade penal.",
+    "B": "responde pelo crime com a pena reduzida de um a dois terços.",
+    "C": "responde pelo crime, aplicando-se a teoria da actio libera in causa.",
+    "D": "é isenta de pena, pois a embriaguez completa decorreu de caso fortuito.",
+    "E": "tem excluída apenas a tipicidade da conduta, mas responde civilmente."
+   },
+   "gabarito": "D",
+   "comentario": "O art. 28, § 1º, do CP isenta de pena o agente que, por embriaguez completa proveniente de caso fortuito ou força maior, era ao tempo da ação inteiramente incapaz de entender o caráter ilícito do fato. A redução de um a dois terços (opção B) seria cabível se a embriaguez fortuita fosse incompleta (§ 2º). A opção A reflete a embriaguez voluntária ou culposa (art. 28, II), que não é o caso.",
+   "base": "CP, art. 28, II e §§ 1º e 2º"
+  },
+  {
+   "id": "INE-CEB-PEN-019",
+   "cargos": [
+    "prf-policial"
+   ],
+   "disciplina": "penal",
+   "assunto": "Concurso de crimes",
+   "subassunto": "Concurso formal impróprio",
+   "formato": "CE",
+   "dificuldade": "Difícil",
+   "raciocinio": "Integração",
+   "enunciado": "Mediante uma só ação, Carlos disparou contra dois desafetos, desejando matar ambos, e causou a morte das duas vítimas. Nessa situação, por se tratar de concurso formal, aplica-se a pena do crime mais grave aumentada de um sexto até a metade, ainda que os desígnios sejam autônomos.",
+   "gabarito": "E",
+   "comentario": "Quando a ação é dolosa e os crimes resultam de desígnios autônomos, configura-se o concurso formal impróprio (imperfeito), em que as penas são aplicadas cumulativamente (art. 70, caput, parte final, do CP). A exasperação de um sexto até a metade é característica do concurso formal próprio.",
+   "base": "CP, art. 70, caput"
+  },
+  {
+   "id": "INE-CEB-PEN-020",
+   "cargos": [
+    "pcto-oficial",
+    "pcto-perito"
+   ],
+   "disciplina": "penal",
+   "assunto": "Concurso de crimes",
+   "subassunto": "Crime continuado",
+   "formato": "ME",
+   "dificuldade": "Fácil",
+   "raciocinio": "Literalidade",
+   "enunciado": "Configurado o crime continuado, nos termos do art. 71, caput, do Código Penal, aplica-se a pena de um só dos crimes, se idênticas, ou a mais grave, se diversas, aumentada, em qualquer caso, de",
+   "alternativas": {
+    "A": "um terço até a metade.",
+    "B": "um sexto até a metade.",
+    "C": "metade até dois terços.",
+    "D": "um sexto a dois terços.",
+    "E": "um quarto até o triplo."
+   },
+   "gabarito": "D",
+   "comentario": "O art. 71, caput, prevê o aumento de um sexto a dois terços. O aumento de um sexto até a metade corresponde ao concurso formal (art. 70). O parágrafo único do art. 71 permite elevar a pena até o triplo apenas em crimes dolosos contra vítimas diferentes, cometidos com violência ou grave ameaça à pessoa.",
+   "base": "CP, art. 71, caput"
+  },
+  {
+   "id": "INE-CEB-PEN-021",
+   "cargos": [
+    "prf-policial"
+   ],
+   "disciplina": "penal",
+   "assunto": "Extinção da punibilidade",
+   "subassunto": "Perdão do ofendido",
+   "formato": "CE",
+   "dificuldade": "Média",
+   "raciocinio": "Conceitual",
+   "enunciado": "Em qualquer crime, o perdão do ofendido, uma vez aceito pelo querelado, extingue a punibilidade, inclusive nos crimes de ação penal pública incondicionada.",
+   "gabarito": "E",
+   "comentario": "O perdão do ofendido é causa de extinção da punibilidade (art. 107, V, do CP), mas somente nos crimes em que se procede mediante queixa, ou seja, na ação penal privada (arts. 105 e 106). Nos crimes de ação pública incondicionada, a vontade da vítima não afasta a pretensão punitiva.",
+   "base": "CP, arts. 105 a 107, V"
+  },
+  {
+   "id": "INE-CEB-PEN-022",
+   "cargos": [
+    "pcto-oficial",
+    "pcto-perito"
+   ],
+   "disciplina": "penal",
+   "assunto": "Extinção da punibilidade",
+   "subassunto": "Prescrição e redução do prazo",
+   "formato": "ME",
+   "dificuldade": "Difícil",
+   "raciocinio": "Integração",
+   "enunciado": "Rodrigo, com 20 anos de idade na data do fato, praticou crime doloso cuja pena máxima cominada em abstrato é de 6 anos de reclusão. Considerando exclusivamente a prescrição da pretensão punitiva regulada pela pena máxima em abstrato, o prazo prescricional aplicável a Rodrigo é de",
+   "alternativas": {
+    "A": "3 anos.",
+    "B": "6 anos.",
+    "C": "8 anos.",
+    "D": "12 anos.",
+    "E": "16 anos."
+   },
+   "gabarito": "B",
+   "comentario": "Pena máxima superior a 4 e não superior a 8 anos prescreve em 12 anos (art. 109, III). Como Rodrigo era menor de 21 anos na data do fato, o prazo é reduzido pela metade (art. 115), resultando em 6 anos.",
+   "base": "CP, arts. 109, III, e 115"
+  },
+  {
+   "id": "INE-CEB-PEN-023",
+   "cargos": [
+    "prf-policial"
+   ],
+   "disciplina": "penal",
+   "assunto": "Crimes contra a Administração Pública",
+   "subassunto": "Peculato culposo",
+   "formato": "CE",
+   "dificuldade": "Média",
+   "raciocinio": "Literalidade",
+   "enunciado": "No peculato culposo, a reparação do dano, se posterior à sentença irrecorrível, extingue a punibilidade do funcionário.",
+   "gabarito": "E",
+   "comentario": "Pelo art. 312, § 3º, do CP, no peculato culposo a reparação do dano, se precede à sentença irrecorrível, extingue a punibilidade; se lhe é posterior, reduz de metade a pena imposta. O erro do item está em atribuir efeito extintivo à reparação posterior ao trânsito em julgado.",
+   "base": "CP, art. 312, §§ 2º e 3º"
+  },
+  {
+   "id": "INE-CEB-PEN-024",
+   "cargos": [
+    "pcto-oficial",
+    "pcto-perito"
+   ],
+   "disciplina": "penal",
+   "assunto": "Crimes contra a Administração Pública",
+   "subassunto": "Conceito de funcionário público",
+   "formato": "ME",
+   "dificuldade": "Média",
+   "raciocinio": "Literalidade",
+   "enunciado": "Para os efeitos penais, nos termos do art. 327 do Código Penal, é correto afirmar que",
+   "alternativas": {
+    "A": "somente é funcionário público quem recebe remuneração dos cofres públicos.",
+    "B": "quem exerce função em entidade paraestatal não se equipara a funcionário público.",
+    "C": "equipara-se a funcionário público quem trabalha para empresa prestadora de serviço contratada para a execução de atividade típica da Administração Pública.",
+    "D": "o exercício transitório de função pública afasta a condição de funcionário público.",
+    "E": "a pena é aumentada de metade quando o autor ocupa cargo em comissão ou função de direção."
+   },
+   "gabarito": "C",
+   "comentario": "O art. 327, § 1º, equipara a funcionário público quem exerce cargo, emprego ou função em entidade paraestatal e quem trabalha para empresa prestadora de serviço contratada ou conveniada para a execução de atividade típica da Administração. O caput inclui quem exerce função transitoriamente ou sem remuneração (A e D erradas). O aumento do § 2º é da terça parte, não de metade (E).",
+   "base": "CP, art. 327, caput e §§ 1º e 2º"
+  },
+  {
+   "id": "INE-CEB-PEN-025",
+   "cargos": [
+    "prf-policial"
+   ],
+   "disciplina": "penal",
+   "assunto": "Crimes contra a Administração Pública",
+   "subassunto": "Advocacia administrativa",
+   "formato": "CE",
+   "dificuldade": "Difícil",
+   "raciocinio": "Interpretação",
+   "enunciado": "Servidor público que, valendo-se da qualidade de funcionário, patrocina perante a repartição em que trabalha, sem receber vantagem, interesse legítimo de seu irmão, não pratica advocacia administrativa, pois o crime só se configura quando o interesse patrocinado é ilegítimo.",
+   "gabarito": "E",
+   "comentario": "O art. 321, caput, do CP pune patrocinar, direta ou indiretamente, interesse privado perante a administração pública, valendo-se da qualidade de funcionário, sem exigir que o interesse seja ilegítimo nem que haja vantagem. A ilegitimidade do interesse configura a forma qualificada do parágrafo único, com pena maior.",
+   "base": "CP, art. 321, caput e parágrafo único"
+  },
+  {
+   "id": "INE-CEB-PEN-026",
+   "cargos": [
+    "pcto-oficial",
+    "pcto-perito"
+   ],
+   "disciplina": "penal",
+   "assunto": "Crimes contra a Administração Pública",
+   "subassunto": "Descaminho e contrabando",
+   "formato": "ME",
+   "dificuldade": "Fácil",
+   "raciocinio": "Aplicação prática",
+   "enunciado": "Tiago importou, sem declará-la na alfândega, mercadoria cuja entrada no país é permitida, com o objetivo de iludir o pagamento do imposto devido pela importação. A conduta de Tiago configura, em tese, o crime de",
+   "alternativas": {
+    "A": "descaminho.",
+    "B": "contrabando.",
+    "C": "estelionato.",
+    "D": "peculato.",
+    "E": "corrupção ativa."
+   },
+   "gabarito": "A",
+   "comentario": "Iludir, no todo ou em parte, o pagamento de direito ou imposto devido pela entrada de mercadoria é o descaminho (CP, art. 334). O contrabando (art. 334-A) exige importação ou exportação de mercadoria proibida, o que não é o caso, pois a mercadoria é de entrada permitida.",
+   "base": "CP, arts. 334 e 334-A"
+  },
+  {
+   "id": "INE-CEB-PP-008",
+   "cargos": [
+    "prf-policial"
+   ],
+   "disciplina": "processual-penal",
+   "assunto": "Inquérito policial",
+   "subassunto": "Prazo de conclusão",
+   "formato": "CE",
+   "dificuldade": "Fácil",
+   "raciocinio": "Literalidade",
+   "enunciado": "Estando o indiciado preso em flagrante ou preventivamente, o inquérito policial deverá terminar no prazo de dez dias, contado do dia em que se executar a ordem de prisão; estando solto, o prazo é de trinta dias.",
+   "gabarito": "C",
+   "comentario": "É a regra do art. 10, caput, do CPP. O prazo de dez dias, para o indiciado preso, conta-se do dia da execução da ordem de prisão; para o solto, é de trinta dias. Há leis especiais com prazos diferentes, mas o item trata da regra geral.",
+   "base": "CPP, art. 10, caput"
+  },
+  {
+   "id": "INE-CEB-PP-009",
+   "cargos": [
+    "pcto-oficial",
+    "pcto-perito"
+   ],
+   "disciplina": "processual-penal",
+   "assunto": "Inquérito policial",
+   "subassunto": "Instauração e características",
+   "formato": "ME",
+   "dificuldade": "Média",
+   "raciocinio": "Conceitual",
+   "enunciado": "Acerca do inquérito policial, assinale a alternativa correta.",
+   "alternativas": {
+    "A": "A autoridade policial pode mandar arquivar os autos quando entender que não há justa causa para a ação penal.",
+    "B": "Nos crimes de ação penal pública condicionada à representação, o inquérito não poderá ser iniciado sem ela.",
+    "C": "Nos crimes de ação penal privada, o inquérito é sempre instaurado de ofício pela autoridade policial.",
+    "D": "É peça indispensável ao oferecimento da denúncia, sob pena de nulidade da ação penal.",
+    "E": "Rege-se pelo contraditório e pela ampla defesa, como o processo judicial."
+   },
+   "gabarito": "B",
+   "comentario": "O art. 5º, § 4º, do CPP veda o início do inquérito nos crimes de ação pública condicionada sem a representação. A: a autoridade policial não pode arquivar o inquérito (art. 17); C: na ação privada exige-se requerimento de quem tenha qualidade para intentá-la (§ 5º); D: o inquérito é dispensável se houver elementos suficientes (art. 39, § 5º); E: o inquérito é procedimento inquisitivo, sem contraditório pleno.",
+   "base": "CPP, arts. 5º, §§ 4º e 5º, e 17"
+  },
+  {
+   "id": "INE-CEB-PP-010",
+   "cargos": [
+    "prf-policial"
+   ],
+   "disciplina": "processual-penal",
+   "assunto": "Ação penal",
+   "subassunto": "Decadência do direito de representação",
+   "formato": "CE",
+   "dificuldade": "Média",
+   "raciocinio": "Literalidade",
+   "enunciado": "O ofendido decairá do direito de representação ou de queixa se não o exercer no prazo de seis meses, contado da data em que o crime foi praticado, ainda que não saiba quem é o autor.",
+   "gabarito": "E",
+   "comentario": "O prazo decadencial de seis meses conta-se do dia em que o ofendido vem a saber quem é o autor do crime (CPP, art. 38; CP, art. 103), e não da data do fato. Na ação privada subsidiária da pública, conta-se do dia em que se esgota o prazo para o oferecimento da denúncia.",
+   "base": "CPP, art. 38; CP, art. 103"
+  },
+  {
+   "id": "INE-CEB-PP-011",
+   "cargos": [
+    "pcto-oficial",
+    "pcto-perito"
+   ],
+   "disciplina": "processual-penal",
+   "assunto": "Ação penal",
+   "subassunto": "Ação penal privada subsidiária da pública",
+   "formato": "ME",
+   "dificuldade": "Difícil",
+   "raciocinio": "Integração",
+   "enunciado": "Esgotado o prazo legal sem que o Ministério Público oferecesse denúncia ou requeresse diligências ou arquivamento, a vítima de crime de ação penal pública ajuizou queixa-crime subsidiária. Nessa situação, é correto afirmar que",
+   "alternativas": {
+    "A": "a ação privada subsidiária é cabível sempre que o Ministério Público requerer o arquivamento do inquérito.",
+    "B": "a inércia do Ministério Público o impede de intervir no processo, passando o querelante a ter exclusividade.",
+    "C": "a queixa subsidiária só é cabível nos crimes de ação penal privada.",
+    "D": "o querelante deve ajuizar a queixa em até trinta dias contados da ciência da inércia do Ministério Público.",
+    "E": "o Ministério Público poderá aditar a queixa, repudiá-la e oferecer denúncia substitutiva, interpor recurso e, em caso de negligência do querelante, retomar a ação como parte principal."
+   },
+   "gabarito": "E",
+   "comentario": "O art. 29 do CPP (e o art. 5º, LIX, da CF) autoriza a ação privada nos crimes de ação pública se esta não for intentada no prazo legal; o Ministério Público mantém a atuação descrita na alternativa E. A: o arquivamento requerido não gera ação subsidiária; B: o MP continua como parte; C: o cabimento é nos crimes de ação pública; D: o prazo é de seis meses (art. 38).",
+   "base": "CF/1988, art. 5º, LIX; CPP, arts. 29 e 38"
+  },
+  {
+   "id": "INE-CEB-PP-012",
+   "cargos": [
+    "prf-policial"
+   ],
+   "disciplina": "processual-penal",
+   "assunto": "Competência",
+   "subassunto": "Lugar da infração e tentativa",
+   "formato": "CE",
+   "dificuldade": "Fácil",
+   "raciocinio": "Literalidade",
+   "enunciado": "No caso de tentativa, a competência territorial é determinada pelo lugar em que for praticado o último ato de execução.",
+   "gabarito": "C",
+   "comentario": "A regra geral do art. 70 do CPP fixa a competência pelo lugar em que se consumar a infração; na tentativa, pelo lugar em que for praticado o último ato de execução.",
+   "base": "CPP, art. 70, caput"
+  },
+  {
+   "id": "INE-CEB-PP-013",
+   "cargos": [
+    "pcto-oficial",
+    "pcto-perito"
+   ],
+   "disciplina": "processual-penal",
+   "assunto": "TCO e Juizados",
+   "subassunto": "Termo circunstanciado e prisão em flagrante",
+   "formato": "ME",
+   "dificuldade": "Média",
+   "raciocinio": "Aplicação prática",
+   "enunciado": "Em uma discussão, Rafael praticou vias de fato contra o vizinho, contravenção penal de menor potencial ofensivo. Conduzido à delegacia, foi lavrado termo circunstanciado de ocorrência. Nesse caso, de acordo com a Lei nº 9.099/1995,",
+   "alternativas": {
+    "A": "a autoridade policial deve lavrar auto de prisão em flagrante, por ser a contravenção cometida de forma ostensiva.",
+    "B": "é obrigatória a instauração de inquérito policial antes do encaminhamento ao Juizado.",
+    "C": "se Rafael for imediatamente encaminhado ao Juizado ou assumir o compromisso de comparecer, não se imporá prisão em flagrante nem se exigirá fiança.",
+    "D": "a autoridade policial deve arbitrar fiança para que Rafael responda ao processo em liberdade.",
+    "E": "o termo circunstanciado só pode ser lavrado após autorização do Ministério Público."
+   },
+   "gabarito": "C",
+   "comentario": "O art. 69 da Lei 9.099/1995 determina que a autoridade policial lavre o termo circunstanciado e o encaminhe imediatamente ao Juizado; ao autor do fato que for imediatamente encaminhado ou assumir o compromisso de comparecer, não se impõe prisão em flagrante nem se exige fiança (parágrafo único). O TCO substitui o inquérito nas infrações de menor potencial ofensivo (art. 61).",
+   "base": "Lei nº 9.099/1995, arts. 61 e 69, caput e parágrafo único"
+  },
+  {
+   "id": "INE-CEB-PP-014",
+   "cargos": [
+    "prf-policial"
+   ],
+   "disciplina": "processual-penal",
+   "assunto": "Competência",
+   "subassunto": "Conexão e continência",
+   "formato": "CE",
+   "dificuldade": "Difícil",
+   "raciocinio": "Integração",
+   "enunciado": "No concurso de jurisdições da mesma categoria, preponderará, em primeiro lugar, a do lugar em que houver ocorrido o maior número de infrações e, somente se as penas forem de igual gravidade, a do lugar da infração à qual for cominada a pena mais grave.",
+   "gabarito": "E",
+   "comentario": "A ordem legal é inversa: preponderará, primeiro, a do lugar da infração à qual for cominada a pena mais grave; se as penas forem de igual gravidade, prevalecerá a do lugar com maior número de infrações; nos demais casos, firma-se pela prevenção (CPP, art. 78, II, a, b e c).",
+   "base": "CPP, art. 78, II",
+   "atencao": "CPP, art. 78 (conexão): confira a ordem dos critérios de prevalência."
+  },
+  {
+   "id": "INE-CEB-PP-015",
+   "cargos": [
+    "pcto-oficial",
+    "pcto-perito"
+   ],
+   "disciplina": "processual-penal",
+   "assunto": "Provas",
+   "subassunto": "Cadeia de custódia",
+   "formato": "ME",
+   "dificuldade": "Média",
+   "raciocinio": "Conceitual",
+   "enunciado": "A respeito da cadeia de custódia da prova, assinale a alternativa correta, nos termos do Código de Processo Penal.",
+   "alternativas": {
+    "A": "Consiste no conjunto de procedimentos para manter e documentar a história cronológica do vestígio, rastreando sua posse e manuseio do reconhecimento ao descarte.",
+    "B": "Tem início apenas com a requisição formal do exame pericial pela autoridade.",
+    "C": "A responsabilidade pela preservação do vestígio é exclusiva do perito oficial.",
+    "D": "Vestígio é apenas o objeto ou material visível constatado na cena do crime.",
+    "E": "Aplica-se exclusivamente aos vestígios de natureza biológica."
+   },
+   "gabarito": "A",
+   "comentario": "O art. 158-A define a cadeia de custódia como o conjunto de procedimentos para manter e documentar a história cronológica do vestígio, rastreando sua posse e manuseio do reconhecimento até o descarte. Ela se inicia com a preservação do local de crime ou com procedimentos policiais ou periciais em que seja detectado vestígio (§ 1º); o agente público que reconhecer elemento de interesse é responsável por sua preservação (§ 2º); vestígio abrange material visível ou latente (§ 3º).",
+   "base": "CPP, art. 158-A, caput e §§ 1º a 3º"
+  },
+  {
+   "id": "INE-CEB-PP-016",
+   "cargos": [
+    "prf-policial"
+   ],
+   "disciplina": "processual-penal",
+   "assunto": "Provas",
+   "subassunto": "Etapas da cadeia de custódia",
+   "formato": "CE",
+   "dificuldade": "Média",
+   "raciocinio": "Literalidade",
+   "enunciado": "O isolamento, etapa da cadeia de custódia, consiste no ato de evitar que se altere o estado das coisas, devendo isolar e preservar o ambiente imediato, mediato e relacionado aos vestígios e local de crime.",
+   "gabarito": "C",
+   "comentario": "É a definição do art. 158-B, II, do CPP. As etapas são: reconhecimento, isolamento, fixação, coleta, acondicionamento, transporte, recebimento, processamento, armazenamento e descarte.",
+   "base": "CPP, art. 158-B, II"
+  },
+  {
+   "id": "INE-CEB-PP-017",
+   "cargos": [
+    "pcto-oficial",
+    "pcto-perito"
+   ],
+   "disciplina": "processual-penal",
+   "assunto": "Inquérito policial",
+   "subassunto": "Preservação do local de crime",
+   "formato": "ME",
+   "dificuldade": "Fácil",
+   "raciocinio": "Literalidade",
+   "enunciado": "Ao tomar conhecimento da prática de uma infração penal, a autoridade policial deverá, em primeiro lugar, segundo o art. 6º do Código de Processo Penal,",
+   "alternativas": {
+    "A": "ouvir o ofendido e as testemunhas presenciais.",
+    "B": "interrogar o indiciado e proceder ao seu indiciamento.",
+    "C": "apreender imediatamente todos os objetos relacionados ao fato, antes da chegada dos peritos.",
+    "D": "dirigir-se ao local, providenciando para que não se alterem o estado e a conservação das coisas até a chegada dos peritos criminais.",
+    "E": "representar ao juiz pela decretação da prisão preventiva do suspeito."
+   },
+   "gabarito": "D",
+   "comentario": "O art. 6º, I, do CPP impõe como primeira providência dirigir-se ao local e preservá-lo até a chegada dos peritos; a apreensão de objetos só ocorre após sua liberação pelos peritos (inciso II). O art. 169 reforça a necessidade de que a autoridade providencie para que não se altere o estado das coisas.",
+   "base": "CPP, arts. 6º, I e II, e 169"
+  },
+  {
+   "id": "INE-CEB-PP-018",
+   "cargos": [
+    "prf-policial"
+   ],
+   "disciplina": "processual-penal",
+   "assunto": "Prisão",
+   "subassunto": "Comunicação do flagrante",
+   "formato": "CE",
+   "dificuldade": "Fácil",
+   "raciocinio": "Literalidade",
+   "enunciado": "Em até vinte e quatro horas após a realização da prisão em flagrante, será encaminhado ao juiz competente o auto de prisão e, caso o autuado não informe o nome de seu advogado, cópia integral para a Defensoria Pública.",
+   "gabarito": "C",
+   "comentario": "É a regra do art. 306, § 1º, do CPP. A prisão e o local onde se encontra o preso devem ser comunicados imediatamente ao juiz, ao Ministério Público e à família ou pessoa indicada pelo preso.",
+   "base": "CPP, art. 306, caput e § 1º"
+  },
+  {
+   "id": "INE-CEB-PP-019",
+   "cargos": [
+    "pcto-oficial",
+    "pcto-perito"
+   ],
+   "disciplina": "processual-penal",
+   "assunto": "Prisão",
+   "subassunto": "Prisão preventiva: hipóteses de admissibilidade",
+   "formato": "ME",
+   "dificuldade": "Difícil",
+   "raciocinio": "Integração",
+   "enunciado": "Nos termos do art. 313 do CPP, e presentes os requisitos do art. 312, é admissível, em tese, a decretação da prisão preventiva no caso de",
+   "alternativas": {
+    "A": "crime culposo punido com pena privativa de liberdade máxima de 6 anos.",
+    "B": "crime doloso punido com pena máxima de 3 anos, praticado por réu primário e civilmente identificado.",
+    "C": "crime doloso punido com pena máxima de 2 anos, quando houver dúvida sobre a identidade civil do investigado e ele não fornecer elementos suficientes para esclarecê-la.",
+    "D": "contravenção penal punida com prisão simples, praticada por reincidente.",
+    "E": "crime doloso punido com pena máxima de exatamente 4 anos, praticado por réu primário."
+   },
+   "gabarito": "C",
+   "comentario": "O art. 313, § 1º, admite a preventiva quando houver dúvida sobre a identidade civil da pessoa ou ela não fornecer elementos para esclarecê-la, independentemente da pena. A regra geral do inciso I exige crime doloso com pena máxima superior a 4 anos (excluindo B e E) e a preventiva não cabe em crimes culposos (A) nem em contravenções (D).",
+   "base": "CPP, art. 313, I, II e § 1º",
+   "atencao": "CPP, art. 313, § 1º: confira a redação atual."
+  },
+  {
+   "id": "INE-CEB-PP-020",
+   "cargos": [
+    "prf-policial"
+   ],
+   "disciplina": "processual-penal",
+   "assunto": "Prisão",
+   "subassunto": "Prisão temporária em crime equiparado a hediondo",
+   "formato": "CE",
+   "dificuldade": "Difícil",
+   "raciocinio": "Integração",
+   "enunciado": "A prisão temporária decretada contra suspeito de tráfico de drogas terá o prazo de cinco dias, prorrogável por igual período em caso de extrema e comprovada necessidade, por tratar-se do prazo geral previsto na Lei nº 7.960/1989.",
+   "gabarito": "E",
+   "comentario": "A Lei 7.960/1989 prevê 5 dias, prorrogáveis por igual período, como regra geral. Contudo, para os crimes hediondos e equiparados, entre eles o tráfico ilícito de entorpecentes, a Lei 8.072/1990 estabelece o prazo de 30 dias, prorrogável por igual período em caso de extrema e comprovada necessidade (art. 2º, § 4º).",
+   "base": "Lei nº 7.960/1989, art. 2º; Lei nº 8.072/1990, art. 2º, § 4º"
+  },
+  {
+   "id": "INE-CEB-PP-021",
+   "cargos": [
+    "pcto-oficial",
+    "pcto-perito"
+   ],
+   "disciplina": "processual-penal",
+   "assunto": "Medidas cautelares",
+   "subassunto": "Medidas cautelares diversas da prisão",
+   "formato": "ME",
+   "dificuldade": "Fácil",
+   "raciocinio": "Literalidade",
+   "enunciado": "Entre as medidas cautelares diversas da prisão previstas no art. 319 do Código de Processo Penal, NÃO se inclui",
+   "alternativas": {
+    "A": "a monitoração eletrônica.",
+    "B": "a fiança.",
+    "C": "a proibição de ausentar-se da comarca, quando a permanência seja conveniente ou necessária para a investigação ou instrução.",
+    "D": "a proibição de manter contato com pessoa determinada.",
+    "E": "a prestação de serviços à comunidade."
+   },
+   "gabarito": "E",
+   "comentario": "A prestação de serviços à comunidade é pena restritiva de direitos (CP, art. 43, IV), e não medida cautelar do art. 319. As demais constam, respectivamente, dos incisos IX, VIII, IV e III do art. 319.",
+   "base": "CPP, art. 319"
+  },
+  {
+   "id": "INE-CEB-PP-022",
+   "cargos": [
+    "prf-policial"
+   ],
+   "disciplina": "processual-penal",
+   "assunto": "Prisão",
+   "subassunto": "Prisão domiciliar da gestante",
+   "formato": "CE",
+   "dificuldade": "Média",
+   "raciocinio": "Interpretação",
+   "enunciado": "A prisão preventiva imposta a mulher gestante será obrigatoriamente substituída por prisão domiciliar, mesmo que o crime tenha sido cometido com violência ou grave ameaça à pessoa.",
+   "gabarito": "E",
+   "comentario": "O art. 318-A do CPP determina a substituição da preventiva por domiciliar para gestantes e mães ou responsáveis por crianças ou pessoas com deficiência, desde que não tenham cometido crime com violência ou grave ameaça a pessoa e não o tenham praticado contra o filho ou dependente. O item ignora o primeiro requisito.",
+   "base": "CPP, arts. 318 e 318-A"
+  },
+  {
+   "id": "INE-CEB-PP-023",
+   "cargos": [
+    "pcto-oficial",
+    "pcto-perito"
+   ],
+   "disciplina": "processual-penal",
+   "assunto": "Liberdade provisória e fiança",
+   "subassunto": "Fiança arbitrada pela autoridade policial",
+   "formato": "ME",
+   "dificuldade": "Média",
+   "raciocinio": "Aplicação prática",
+   "enunciado": "Em qual das situações a seguir o delegado de polícia poderá arbitrar fiança ao preso em flagrante?",
+   "alternativas": {
+    "A": "Furto simples (CP, art. 155, caput), cuja pena máxima é de 4 anos.",
+    "B": "Tráfico ilícito de drogas (Lei nº 11.343/2006, art. 33).",
+    "C": "Crime de racismo.",
+    "D": "Roubo simples (CP, art. 157, caput).",
+    "E": "Tortura."
+   },
+   "gabarito": "A",
+   "comentario": "A autoridade policial somente poderá conceder fiança nas infrações cuja pena privativa de liberdade máxima não seja superior a 4 anos (CPP, art. 322). O furto simples (1 a 4 anos) atende ao requisito. O roubo tem pena máxima de 10 anos, e o racismo, a tortura e o tráfico de drogas são inafiançáveis (art. 323 do CPP; CF, art. 5º, XLII e XLIII).",
+   "base": "CPP, arts. 322 e 323"
+  },
+  {
+   "id": "INE-CEB-LEG-006",
+   "cargos": [
+    "prf-policial"
+   ],
+   "disciplina": "leg-especial",
+   "assunto": "Lei nº 11.343/2006",
+   "subassunto": "Tráfico privilegiado",
+   "formato": "CE",
+   "dificuldade": "Difícil",
+   "raciocinio": "Integração",
+   "enunciado": "Segundo o entendimento do STF, o tráfico de drogas na modalidade privilegiada, em que há aplicação da causa de diminuição de pena do art. 33, § 4º, da Lei nº 11.343/2006, não é considerado crime de natureza hedionda.",
+   "gabarito": "C",
+   "comentario": "O Plenário do STF (HC 118.533) firmou que o tráfico privilegiado não possui natureza hedionda, pois o reconhecimento da minorante afasta a maior gravidade que justificaria o tratamento equiparado a hediondo. A causa de diminuição varia de um sexto a dois terços, exigindo agente primário, de bons antecedentes, que não se dedique a atividades criminosas nem integre organização criminosa.",
+   "base": "Lei nº 11.343/2006, art. 33, § 4º; STF, HC 118.533",
+   "atencao": "Tráfico privilegiado e hediondez: confirme o número do HC e se a tese do STF segue vigente."
+  },
+  {
+   "id": "INE-CEB-LEG-007",
+   "cargos": [
+    "prf-policial"
+   ],
+   "disciplina": "leg-especial",
+   "assunto": "Lei nº 11.343/2006",
+   "subassunto": "Causas de aumento de pena",
+   "formato": "CE",
+   "dificuldade": "Média",
+   "raciocinio": "Literalidade",
+   "enunciado": "Caracterizado o tráfico entre Estados da Federação, ou entre estes e o Distrito Federal, as penas dos arts. 33 a 37 da Lei de Drogas são aumentadas de um terço até a metade.",
+   "gabarito": "E",
+   "comentario": "O art. 40, V, da Lei 11.343/2006 prevê o aumento de um sexto a dois terços para o tráfico interestadual (ou entre Estado e DF). O erro está na fração indicada.",
+   "base": "Lei nº 11.343/2006, art. 40, V"
+  },
+  {
+   "id": "INE-CEB-LEG-008",
+   "cargos": [
+    "pcto-oficial",
+    "pcto-perito"
+   ],
+   "disciplina": "leg-especial",
+   "assunto": "Lei nº 11.343/2006",
+   "subassunto": "Oferta eventual de droga",
+   "formato": "ME",
+   "dificuldade": "Difícil",
+   "raciocinio": "Aplicação prática",
+   "enunciado": "Bruno, eventualmente e sem objetivo de lucro, ofereceu maconha a um amigo de seu relacionamento para que ambos a consumissem juntos. Nessa situação, a conduta de Bruno configura",
+   "alternativas": {
+    "A": "o crime do art. 28 da Lei de Drogas, apenas.",
+    "B": "o crime de tráfico de drogas do art. 33, caput, sem qualquer abrandamento.",
+    "C": "o crime do art. 33, § 3º, punido com detenção de seis meses a um ano e multa, sem prejuízo das penas do art. 28.",
+    "D": "o crime do art. 34, por ter ofertado instrumento destinado ao consumo.",
+    "E": "fato atípico, por ausência de finalidade de lucro."
+   },
+   "gabarito": "C",
+   "comentario": "O art. 33, § 3º, da Lei 11.343/2006 pune com detenção de 6 meses a 1 ano e pagamento de 700 a 1.500 dias-multa quem oferece droga, eventualmente e sem objetivo de lucro, a pessoa de seu relacionamento, para juntos a consumirem, sem prejuízo das penas do art. 28. Não é atípico, nem tráfico comum (caput).",
+   "base": "Lei nº 11.343/2006, art. 33, § 3º",
+   "atencao": "Lei 11.343, art. 33, § 3º: confira a pena."
+  },
+  {
+   "id": "INE-CEB-LEG-009",
+   "cargos": [
+    "prf-policial"
+   ],
+   "disciplina": "leg-especial",
+   "assunto": "Lei nº 11.343/2006",
+   "subassunto": "Associação para o tráfico",
+   "formato": "CE",
+   "dificuldade": "Fácil",
+   "raciocinio": "Literalidade",
+   "enunciado": "Para a configuração do crime de associação para o tráfico de drogas, basta a associação de duas ou mais pessoas para praticar, reiteradamente ou não, os crimes dos arts. 33, caput e § 1º, e 34 da Lei nº 11.343/2006.",
+   "gabarito": "C",
+   "comentario": "É a redação do art. 35, caput. Diferentemente da associação criminosa do CP (art. 288), que exige três ou mais pessoas, a associação para o tráfico exige duas ou mais e se configura mesmo que as condutas não sejam reiteradas, desde que haja estabilidade e permanência do vínculo (entendimento jurisprudencial).",
+   "base": "Lei nº 11.343/2006, art. 35, caput",
+   "atencao": "Associação para o tráfico: o gabarito segue a lei; o trecho sobre estabilidade e permanência é entendimento jurisprudencial. Confira."
+  },
+  {
+   "id": "INE-CEB-LEG-010",
+   "cargos": [
+    "pcto-oficial",
+    "pcto-perito"
+   ],
+   "disciplina": "leg-especial",
+   "assunto": "Lei nº 10.826/2003",
+   "subassunto": "Posse ou porte de arma de uso restrito",
+   "formato": "ME",
+   "dificuldade": "Fácil",
+   "raciocinio": "Aplicação prática",
+   "enunciado": "Hélio mantinha guardado, em sua residência, sem autorização e em desacordo com determinação legal, um fuzil de uso restrito. Nessa situação, Hélio praticou o crime de",
+   "alternativas": {
+    "A": "posse irregular de arma de fogo de uso permitido, do art. 12 da Lei nº 10.826/2003.",
+    "B": "porte ilegal de arma de fogo de uso permitido, do art. 14.",
+    "C": "disparo de arma de fogo, do art. 15.",
+    "D": "posse ou porte ilegal de arma de fogo de uso proibido ou restrito, do art. 16, punido com reclusão de três a seis anos e multa.",
+    "E": "comércio ilegal de arma de fogo, do art. 17."
+   },
+   "gabarito": "D",
+   "comentario": "O art. 16, caput, do Estatuto do Desarmamento pune quem possui, detém, porta, mantém sob guarda etc. arma de fogo, acessório ou munição de uso proibido ou restrito, sem autorização, com reclusão de 3 a 6 anos e multa. O art. 12 refere-se à arma de uso permitido, e a conduta descrita não envolve disparo nem comércio.",
+   "base": "Lei nº 10.826/2003, art. 16, caput",
+   "atencao": "Lei 10.826, art. 16: confira a pena."
+  },
+  {
+   "id": "INE-CEB-LEG-011",
+   "cargos": [
+    "prf-policial"
+   ],
+   "disciplina": "leg-especial",
+   "assunto": "Lei nº 10.826/2003",
+   "subassunto": "Disparo de arma de fogo",
+   "formato": "CE",
+   "dificuldade": "Média",
+   "raciocinio": "Interpretação",
+   "enunciado": "Quem dispara arma de fogo em via pública com a finalidade de praticar outro crime responde pelo crime de disparo de arma de fogo, do art. 15 da Lei nº 10.826/2003, em concurso com o delito-fim.",
+   "gabarito": "E",
+   "comentario": "O art. 15 pune o disparo em lugar habitado, suas adjacências ou via pública, desde que a conduta não tenha como finalidade a prática de outro crime. Trata-se de subsidiariedade expressa: se o disparo visa a outro crime, o agente responde por este (o crime-fim absorve o disparo).",
+   "base": "Lei nº 10.826/2003, art. 15, caput"
+  },
+  {
+   "id": "INE-CEB-LEG-012",
+   "cargos": [
+    "prf-policial"
+   ],
+   "disciplina": "leg-especial",
+   "assunto": "Lei nº 13.869/2019",
+   "subassunto": "Elemento subjetivo e divergência interpretativa",
+   "formato": "CE",
+   "dificuldade": "Fácil",
+   "raciocinio": "Literalidade",
+   "enunciado": "A divergência na interpretação de lei ou na avaliação de fatos e provas não configura, por si só, crime de abuso de autoridade.",
+   "gabarito": "C",
+   "comentario": "Conforme o art. 1º, § 2º, da Lei 13.869/2019, a divergência na interpretação da lei ou na avaliação de fatos e provas não configura abuso de autoridade. Além disso, o § 1º exige finalidade específica (prejudicar outrem, beneficiar a si ou a terceiro, ou mero capricho ou satisfação pessoal).",
+   "base": "Lei nº 13.869/2019, art. 1º, §§ 1º e 2º",
+   "atencao": "Lei 9.455/1997, art. 1º, § 2º: confira a pena e a ressalva do § 7º."
+  },
+  {
+   "id": "INE-CEB-LEG-013",
+   "cargos": [
+    "prf-policial"
+   ],
+   "disciplina": "leg-especial",
+   "assunto": "Lei nº 13.869/2019",
+   "subassunto": "Efeitos da condenação",
+   "formato": "CE",
+   "dificuldade": "Média",
+   "raciocinio": "Literalidade",
+   "enunciado": "A condenação, ainda que de réu primário, por crime de abuso de autoridade acarreta automaticamente a perda do cargo, do mandato ou da função pública.",
+   "gabarito": "E",
+   "comentario": "A perda do cargo e a inabilitação para o exercício de cargo, mandato ou função pública (de 1 a 5 anos) são condicionadas à reincidência em crime de abuso de autoridade e não são automáticas, devendo ser declaradas motivadamente na sentença (art. 4º, parágrafo único).",
+   "base": "Lei nº 13.869/2019, art. 4º, II, III e parágrafo único"
+  },
+  {
+   "id": "INE-CEB-LEG-014",
+   "cargos": [
+    "prf-policial"
+   ],
+   "disciplina": "leg-especial",
+   "assunto": "Lei nº 9.455/1997",
+   "subassunto": "Tortura por omissão e regime inicial",
+   "formato": "CE",
+   "dificuldade": "Difícil",
+   "raciocinio": "Integração",
+   "enunciado": "O delegado Álvaro, ciente de que presos eram torturados por subordinados e tendo o dever de apurar os fatos, omitiu-se. Condenado por tortura na modalidade omissiva, ele deverá, obrigatoriamente, iniciar o cumprimento da pena em regime fechado, como os demais condenados por crimes da Lei de Tortura.",
+   "gabarito": "E",
+   "comentario": "Quem se omite diante da tortura, quando tinha o dever de evitá-la ou apurá-la, incorre em detenção de 1 a 4 anos (art. 1º, § 2º). O § 7º impõe o regime inicial fechado aos condenados pela Lei 9.455/1997, mas ressalva expressamente a hipótese do § 2º (omissão).",
+   "base": "Lei nº 9.455/1997, art. 1º, §§ 2º e 7º",
+   "atencao": "Lei 9.455/1997, art. 1º, § 2º: confira a pena e a ressalva do § 7º."
+  },
+  {
+   "id": "INE-CEB-LEG-015",
+   "cargos": [
+    "pcto-oficial",
+    "pcto-perito"
+   ],
+   "disciplina": "leg-especial",
+   "assunto": "Lei nº 8.069/1990 (ECA)",
+   "subassunto": "Ato infracional praticado por criança",
+   "formato": "ME",
+   "dificuldade": "Média",
+   "raciocinio": "Aplicação prática",
+   "enunciado": "Davi, de 11 anos de idade, subtraiu um aparelho celular de um colega de escola. Nos termos do Estatuto da Criança e do Adolescente, o caso",
+   "alternativas": {
+    "A": "autoriza a aplicação de medida socioeducativa de internação por até três meses.",
+    "B": "deve ser encaminhado ao Conselho Tutelar, que poderá aplicar as medidas protetivas do art. 101, sem medidas socioeducativas.",
+    "C": "autoriza o juiz a aplicar liberdade assistida.",
+    "D": "autoriza a lavratura de auto de prisão em flagrante e o recolhimento a estabelecimento prisional.",
+    "E": "autoriza a aplicação de semiliberdade, por prazo máximo de seis meses."
+   },
+   "gabarito": "B",
+   "comentario": "A criança (pessoa com até 12 anos incompletos) que pratica ato infracional sujeita-se apenas às medidas protetivas do art. 101 (ECA, art. 105), aplicadas pelo Conselho Tutelar (art. 136, I). As medidas socioeducativas do art. 112 destinam-se aos adolescentes (12 a 18 anos).",
+   "base": "ECA, arts. 2º, 101, 105 e 136, I"
+  },
+  {
+   "id": "INE-CEB-LEG-016",
+   "cargos": [
+    "prf-policial"
+   ],
+   "disciplina": "leg-especial",
+   "assunto": "Lei nº 8.069/1990 (ECA)",
+   "subassunto": "Internação: prazo máximo",
+   "formato": "CE",
+   "dificuldade": "Média",
+   "raciocinio": "Literalidade",
+   "enunciado": "A medida socioeducativa de internação não excederá o prazo de três anos e a liberação do adolescente será compulsória aos vinte e um anos de idade.",
+   "gabarito": "C",
+   "comentario": "O art. 121, § 3º, do ECA fixa em três anos o período máximo de internação, e o § 5º determina a liberação compulsória aos 21 anos. A internação não comporta prazo determinado, devendo ser reavaliada no máximo a cada seis meses (§ 2º).",
+   "base": "ECA, art. 121, §§ 2º, 3º e 5º"
+  },
+  {
+   "id": "INE-CEB-LEG-017",
+   "cargos": [
+    "pcto-oficial",
+    "pcto-perito"
+   ],
+   "disciplina": "leg-especial",
+   "assunto": "Lei nº 12.037/2009",
+   "subassunto": "Identificação criminal",
+   "formato": "ME",
+   "dificuldade": "Média",
+   "raciocinio": "Aplicação prática",
+   "enunciado": "Carlos, indiciado por furto, apresentou à autoridade policial seu documento de identidade original, íntegro e legível, sem indícios de falsificação. Nesse caso, segundo a Lei nº 12.037/2009,",
+   "alternativas": {
+    "A": "Carlos será obrigatoriamente submetido a identificação criminal, por ser indiciado.",
+    "B": "Carlos, civilmente identificado, não será submetido a identificação criminal, salvo nas hipóteses previstas na própria lei, que não se verificam no caso.",
+    "C": "a identificação criminal pode ser exigida de qualquer indiciado, a critério do delegado, pela gravidade do crime.",
+    "D": "a identificação criminal só será dispensada se Carlos confessar o crime.",
+    "E": "a identificação criminal substitui, no caso, o documento civil apresentado."
+   },
+   "gabarito": "B",
+   "comentario": "Nos termos do art. 1º da Lei 12.037/2009 (e do art. 5º, LVIII, da CF), o civilmente identificado não será submetido a identificação criminal, salvo nos casos do art. 3º (documento rasurado, insuficiente, conflitante, essencialidade para a investigação etc.). Nenhuma dessas hipóteses está descrita.",
+   "base": "CF/1988, art. 5º, LVIII; Lei nº 12.037/2009, arts. 1º e 3º"
+  },
+  {
+   "id": "INE-CEB-LEG-018",
+   "cargos": [
+    "pcto-oficial",
+    "pcto-perito"
+   ],
+   "disciplina": "leg-especial",
+   "assunto": "Lei nº 12.830/2013",
+   "subassunto": "Investigação criminal conduzida pelo delegado",
+   "formato": "ME",
+   "dificuldade": "Fácil",
+   "raciocinio": "Literalidade",
+   "enunciado": "De acordo com a Lei nº 12.830/2013, que dispõe sobre a investigação criminal conduzida pelo delegado de polícia, é correto afirmar que",
+   "alternativas": {
+    "A": "o indiciamento é ato privativo do Ministério Público.",
+    "B": "a remoção do delegado de polícia pode ocorrer por conveniência administrativa, independentemente de fundamentação.",
+    "C": "o inquérito policial em curso pode ser avocado livremente por qualquer superior hierárquico, sem necessidade de despacho fundamentado.",
+    "D": "o delegado de polícia conduz a investigação segundo as determinações do juiz e do Ministério Público, sem autonomia técnica.",
+    "E": "o indiciamento é privativo do delegado de polícia e deve ocorrer por ato fundamentado, mediante análise técnico-jurídica do fato, indicando autoria, materialidade e circunstâncias."
+   },
+   "gabarito": "E",
+   "comentario": "O art. 2º, § 6º, estabelece o indiciamento como ato privativo do delegado, fundamentado e baseado em análise técnico-jurídica. Quanto às demais: a remoção exige ato fundamentado (§ 5º); a avocação exige despacho fundamentado e motivo de interesse público ou inobservância de procedimentos (§ 4º); o delegado conduz a investigação com livre convencimento técnico-jurídico, isenção e imparcialidade (§ 3º).",
+   "base": "Lei nº 12.830/2013, art. 2º, §§ 3º a 6º"
+  },
+  {
+   "id": "INE-CEB-LEG-019",
+   "cargos": [
+    "pcto-oficial",
+    "pcto-perito"
+   ],
+   "disciplina": "leg-especial",
+   "assunto": "Lei nº 13.344/2016",
+   "subassunto": "Tráfico de pessoas",
+   "formato": "ME",
+   "dificuldade": "Difícil",
+   "raciocinio": "Integração",
+   "enunciado": "Vitor, policial civil, no exercício de suas funções e mediante fraude, aliciou Ana para submetê-la à exploração sexual. Nessa situação, Vitor responde, em tese, por",
+   "alternativas": {
+    "A": "tráfico de pessoas (CP, art. 149-A, V), com reclusão de quatro a oito anos e multa, sem aumento de pena.",
+    "B": "tráfico de pessoas (CP, art. 149-A, V), com reclusão de quatro a oito anos e multa, aumentada de um terço até a metade por ser funcionário público no exercício das funções.",
+    "C": "tráfico de pessoas (CP, art. 149-A, V), com aumento de um sexto a um terço.",
+    "D": "favorecimento da prostituição (CP, art. 228), sem aumento de pena.",
+    "E": "tráfico de pessoas (CP, art. 149-A, V), cuja pena será reduzida de um terço a dois terços por ser agente primário."
+   },
+   "gabarito": "B",
+   "comentario": "O art. 149-A do CP (inserido pela Lei 13.344/2016) pune com reclusão de 4 a 8 anos e multa quem alicia pessoa, mediante fraude, para exploração sexual (inciso V). O § 1º, I, aumenta a pena de um terço até a metade se o crime é cometido por funcionário público no exercício de suas funções ou a pretexto de exercê-las. A redução do § 2º exige agente primário e que não integre organização criminosa, mas não é compatível com o enunciado, que não traz tais dados.",
+   "base": "CP, art. 149-A, V, § 1º, I",
+   "atencao": "Confira a pena e as frações do CP, art. 149-A."
+  },
+  {
+   "id": "INE-CEB-LEG-020",
+   "cargos": [
+    "pcto-oficial",
+    "pcto-perito"
+   ],
+   "disciplina": "leg-especial",
+   "assunto": "Lei nº 13.022/2014",
+   "subassunto": "Guardas municipais",
+   "formato": "ME",
+   "dificuldade": "Fácil",
+   "raciocinio": "Literalidade",
+   "enunciado": "Nos termos do Estatuto Geral das Guardas Municipais (Lei nº 13.022/2014), incumbe às guardas municipais, instituições de caráter civil, uniformizadas e armadas conforme previsto em lei,",
+   "alternativas": {
+    "A": "a investigação criminal e a lavratura de inquérito policial.",
+    "B": "a função de polícia judiciária em substituição às polícias civis.",
+    "C": "a função de proteção municipal preventiva, ressalvadas as competências da União, dos Estados e do Distrito Federal.",
+    "D": "o policiamento ostensivo em todo o território estadual, em caráter subsidiário às polícias militares.",
+    "E": "a apuração de infrações penais e a condução das investigações no âmbito do Município."
+   },
+   "gabarito": "C",
+   "comentario": "O art. 2º da Lei 13.022/2014 define a função de proteção municipal preventiva, ressalvadas as competências dos demais entes. Entre as competências específicas (art. 5º), as guardas devem encaminhar ao delegado de polícia o autor de flagrante delito, preservando o local do crime quando possível. Investigação e polícia judiciária são funções das polícias civis.",
+   "base": "Lei nº 13.022/2014, arts. 2º e 5º",
+   "atencao": "Lei 13.022/2014: leitura literal da lei; há debate recente do STF sobre o papel das guardas."
+  },
+  {
+   "id": "INE-CEB-LEG-021",
+   "cargos": [
+    "pcto-oficial",
+    "pcto-perito"
+   ],
+   "disciplina": "leg-especial",
+   "assunto": "Lei nº 9.605/1998",
+   "subassunto": "Crimes contra a fauna",
+   "formato": "ME",
+   "dificuldade": "Média",
+   "raciocinio": "Aplicação prática",
+   "enunciado": "Ricardo caçou uma paca, espécime da fauna silvestre nativa, sem a devida licença, durante a noite. Nessa situação, segundo a Lei nº 9.605/1998, Ricardo responde por",
+   "alternativas": {
+    "A": "caça de espécime da fauna silvestre sem autorização (art. 29, caput), com detenção de seis meses a um ano e multa, aumentada de metade por ter sido praticada durante a noite.",
+    "B": "caça de espécime da fauna silvestre sem autorização (art. 29, caput), com pena de reclusão, sem aumento.",
+    "C": "caça de espécime da fauna silvestre sem autorização, com aumento de um terço por ter sido praticada à noite.",
+    "D": "maus-tratos a animais (art. 32), com reclusão de dois a cinco anos.",
+    "E": "fato atípico, pois a paca não é espécie rara ou ameaçada de extinção."
+   },
+   "gabarito": "A",
+   "comentario": "O art. 29, caput, pune matar, perseguir, caçar ou apanhar espécimes da fauna silvestre sem permissão, com detenção de 6 meses a 1 ano e multa. O § 4º, III, aumenta a pena de metade se o crime é praticado durante a noite; o aumento não se restringe a espécies raras ou ameaçadas (§ 4º, I, é hipótese autônoma).",
+   "base": "Lei nº 9.605/1998, art. 29, caput e § 4º, III",
+   "atencao": "Lei 9.605, art. 29, § 4º: confira o aumento de pena."
+  },
+  {
+   "id": "INE-CEB-PREV-008",
+   "cargos": [
+    "inss-tecnico"
+   ],
+   "disciplina": "previdenciario",
+   "assunto": "Seguridade Social",
+   "subassunto": "Saúde, previdência e assistência",
+   "formato": "CE",
+   "dificuldade": "Fácil",
+   "raciocinio": "Literalidade",
+   "enunciado": "No sistema constitucional da seguridade social, a saúde, a previdência social e a assistência social estão igualmente condicionadas à prévia contribuição do beneficiário.",
+   "gabarito": "E",
+   "comentario": "Somente a previdência social tem caráter contributivo. A saúde é direito de todos e dever do Estado, e a assistência social é prestada a quem dela necessitar, independentemente de contribuição.",
+   "base": "CF/1988, arts. 194, 196, 201 e 203"
+  },
+  {
+   "id": "INE-CEB-PREV-009",
+   "cargos": [
+    "inss-tecnico"
+   ],
+   "disciplina": "previdenciario",
+   "assunto": "Previdência social",
+   "subassunto": "Segurado facultativo",
+   "formato": "CE",
+   "dificuldade": "Fácil",
+   "raciocinio": "Aplicação prática",
+   "enunciado": "Helena cuida exclusivamente do lar e não exerce atividade remunerada. Nessa situação hipotética, ela poderá filiar-se ao Regime Geral de Previdência Social como segurada facultativa, mediante contribuição, pois essa condição alcança quem não exerce atividade que o enquadre como segurado obrigatório.",
+   "gabarito": "C",
+   "comentario": "O segurado facultativo é a pessoa que se filia ao RGPS mediante contribuição, sem exercer atividade que a enquadre como segurada obrigatória. A dona de casa é o exemplo clássico.",
+   "base": "Lei nº 8.213/1991, art. 13; Lei nº 8.212/1991, art. 14"
+  },
+  {
+   "id": "INE-CEB-PREV-010",
+   "cargos": [
+    "inss-tecnico"
+   ],
+   "disciplina": "previdenciario",
+   "assunto": "Previdência social",
+   "subassunto": "Filiação de servidor público",
+   "formato": "CE",
+   "dificuldade": "Média",
+   "raciocinio": "Literalidade",
+   "enunciado": "A Constituição Federal permite que o servidor titular de cargo efetivo, participante de regime próprio de previdência social, também se filie ao Regime Geral de Previdência Social na qualidade de segurado facultativo, para ampliar sua proteção.",
+   "gabarito": "E",
+   "comentario": "O art. 201, § 5º, da CF veda a filiação ao RGPS, na qualidade de segurado facultativo, de pessoa participante de regime próprio de previdência social.",
+   "base": "CF/1988, art. 201, § 5º"
+  },
+  {
+   "id": "INE-CEB-PREV-011",
+   "cargos": [
+    "inss-tecnico"
+   ],
+   "disciplina": "previdenciario",
+   "assunto": "Previdência social",
+   "subassunto": "Dependentes",
+   "formato": "CE",
+   "dificuldade": "Média",
+   "raciocinio": "Literalidade",
+   "enunciado": "Os pais do segurado integram a classe de dependentes cuja dependência econômica é presumida, o que dispensa a comprovação da dependência para fins de concessão de benefício.",
+   "gabarito": "E",
+   "comentario": "A dependência é presumida apenas para o cônjuge, o companheiro e o filho nas condições legais (classe I). Para os pais (classe II) e para o irmão (classe III), a dependência econômica deve ser comprovada.",
+   "base": "Lei nº 8.213/1991, art. 16, I a III e § 4º"
+  },
+  {
+   "id": "INE-CEB-PREV-012",
+   "cargos": [
+    "inss-tecnico"
+   ],
+   "disciplina": "previdenciario",
+   "assunto": "Previdência social",
+   "subassunto": "Dependentes",
+   "formato": "CE",
+   "dificuldade": "Média",
+   "raciocinio": "Aplicação prática",
+   "enunciado": "Rafael, segurado do RGPS, declarou à Previdência Social o enteado Lucas, menor de 21 anos, como seu dependente e comprovou que o menino depende economicamente dele. Nessa situação hipotética, Lucas será equiparado a filho para fins previdenciários.",
+   "gabarito": "C",
+   "comentario": "O enteado e o menor tutelado equiparam-se a filho mediante declaração do segurado e desde que comprovada a dependência econômica. Com isso, passam à classe I.",
+   "base": "Lei nº 8.213/1991, art. 16, § 2º",
+   "atencao": "Dependente enteado: confirme a redação atual do art. 16, § 2º (alterado pela Lei 13.846/2019)."
+  },
+  {
+   "id": "INE-CEB-PREV-013",
+   "cargos": [
+    "inss-tecnico"
+   ],
+   "disciplina": "previdenciario",
+   "assunto": "Qualidade de segurado",
+   "subassunto": "Período de graça com prorrogações",
+   "formato": "CE",
+   "dificuldade": "Difícil",
+   "raciocinio": "Integração",
+   "enunciado": "Carlos, empregado, recolheu 130 contribuições mensais ininterruptas e, ao ser dispensado, comprovou o desemprego perante o órgão competente. Nessa situação hipotética, a manutenção da qualidade de segurado de Carlos, sem contribuir, poderá alcançar 36 meses, resultado da prorrogação por mais de 120 contribuições somada à prorrogação por desemprego comprovado.",
+   "gabarito": "C",
+   "comentario": "O prazo-base de 12 meses é prorrogado para até 24 meses quando há mais de 120 contribuições mensais sem interrupção que acarrete a perda da qualidade. Há acréscimo de mais 12 meses ao segurado desempregado que comprove a situação. Total: 12 + 12 + 12 = 36 meses.",
+   "base": "Lei nº 8.213/1991, art. 15, II, §§ 1º e 2º"
+  },
+  {
+   "id": "INE-CEB-PREV-014",
+   "cargos": [
+    "inss-tecnico"
+   ],
+   "disciplina": "previdenciario",
+   "assunto": "Qualidade de segurado",
+   "subassunto": "Período de graça do facultativo",
+   "formato": "CE",
+   "dificuldade": "Fácil",
+   "raciocinio": "Aplicação prática",
+   "enunciado": "Lúcia, segurada facultativa, deixou de recolher suas contribuições em determinado mês. Nessa situação hipotética, Lúcia mantém a qualidade de segurada, independentemente de contribuição, por até seis meses após a cessação das contribuições.",
+   "gabarito": "C",
+   "comentario": "Para o segurado facultativo, o período de graça é de até 6 meses após a cessação das contribuições, prazo menor que o geral de 12 meses.",
+   "base": "Lei nº 8.213/1991, art. 15, VI"
+  },
+  {
+   "id": "INE-CEB-PREV-015",
+   "cargos": [
+    "inss-tecnico"
+   ],
+   "disciplina": "previdenciario",
+   "assunto": "Carência",
+   "subassunto": "Dispensa de carência",
+   "formato": "CE",
+   "dificuldade": "Média",
+   "raciocinio": "Aplicação prática",
+   "enunciado": "Pedro, empregado com apenas três contribuições mensais, sofreu acidente de trânsito durante um passeio, sem relação com o trabalho, e ficou incapacitado por 60 dias. Nessa situação hipotética, a carência para o auxílio por incapacidade temporária é dispensada, pois a lei a afasta nos casos de acidente de qualquer natureza ou causa.",
+   "gabarito": "C",
+   "comentario": "Em regra, o auxílio por incapacidade temporária exige 12 contribuições mensais. A carência é dispensada nos casos de acidente de qualquer natureza ou causa, inclusive o ocorrido fora do trabalho, e de doença profissional ou do trabalho.",
+   "base": "Lei nº 8.213/1991, arts. 25, I, e 26, II"
+  },
+  {
+   "id": "INE-CEB-PREV-016",
+   "cargos": [
+    "inss-tecnico"
+   ],
+   "disciplina": "previdenciario",
+   "assunto": "Benefícios do RGPS",
+   "subassunto": "Pensão por morte",
+   "formato": "CE",
+   "dificuldade": "Difícil",
+   "raciocinio": "Integração",
+   "enunciado": "Ricardo, empregado, contribuiu por apenas dez meses para o RGPS e morreu em decorrência de doença comum. Era casado havia cinco anos com Beatriz, de 35 anos de idade. Nessa situação hipotética, Beatriz terá direito à pensão por morte, mas pelo prazo de quatro meses, pois o segurado não havia vertido 18 contribuições mensais, ainda que o casamento tivesse mais de dois anos.",
+   "gabarito": "C",
+   "comentario": "A pensão do cônjuge dura 4 meses se o óbito ocorrer sem 18 contribuições mensais ou se o casamento ou a união estável tiver menos de 2 anos. A exceção é o óbito por acidente de qualquer natureza ou doença profissional ou do trabalho. Como a morte foi por doença comum, aplica-se o prazo de 4 meses.",
+   "base": "Lei nº 8.213/1991, art. 77, § 2º, V, b",
+   "atencao": "Pensão por morte de 4 meses: confirme as condições (18 contribuições e 2 anos de casamento) e as exceções."
+  },
+  {
+   "id": "INE-CEB-PREV-017",
+   "cargos": [
+    "inss-tecnico"
+   ],
+   "disciplina": "previdenciario",
+   "assunto": "Benefícios do RGPS",
+   "subassunto": "Auxílio-reclusão",
+   "formato": "CE",
+   "dificuldade": "Média",
+   "raciocinio": "Literalidade",
+   "enunciado": "O auxílio-reclusão é devido aos dependentes do segurado de baixa renda recolhido à prisão, independentemente do regime de cumprimento da pena, inclusive o regime aberto.",
+   "gabarito": "E",
+   "comentario": "O benefício é devido aos dependentes do segurado recolhido à prisão em regime fechado. Não alcança o regime aberto.",
+   "base": "Lei nº 8.213/1991, art. 80; CF/1988, art. 201, IV",
+   "atencao": "Auxílio-reclusão: confirme a redação atual (regime fechado)."
+  },
+  {
+   "id": "INE-CEB-PREV-018",
+   "cargos": [
+    "inss-tecnico"
+   ],
+   "disciplina": "previdenciario",
+   "assunto": "Benefícios do RGPS",
+   "subassunto": "Salário-família",
+   "formato": "CE",
+   "dificuldade": "Média",
+   "raciocinio": "Literalidade",
+   "enunciado": "O salário-família é devido, entre outros, ao contribuinte individual de baixa renda, por filho de até 14 anos de idade ou inválido de qualquer idade.",
+   "gabarito": "E",
+   "comentario": "O salário-família é devido ao segurado empregado, inclusive o doméstico, e ao trabalhador avulso, de baixa renda. Não alcança o contribuinte individual. O limite de idade (14 anos) e a invalidez estão corretos.",
+   "base": "Lei nº 8.213/1991, art. 65; CF/1988, art. 201, IV"
+  },
+  {
+   "id": "INE-CEB-PREV-019",
+   "cargos": [
+    "inss-tecnico"
+   ],
+   "disciplina": "previdenciario",
+   "assunto": "Benefícios do RGPS",
+   "subassunto": "Salário-maternidade na adoção",
+   "formato": "CE",
+   "dificuldade": "Média",
+   "raciocinio": "Aplicação prática",
+   "enunciado": "Fernanda, empregada, obteve a guarda judicial para fins de adoção de uma criança de seis anos de idade. Nessa situação hipotética, ela terá direito ao salário-maternidade por 120 dias, pois o benefício na adoção independe da idade da criança adotada.",
+   "gabarito": "C",
+   "comentario": "Ao segurado ou à segurada que adotar ou obtiver guarda judicial para fins de adoção de criança é devido salário-maternidade por 120 dias, sem distinção de faixa etária.",
+   "base": "Lei nº 8.213/1991, art. 71-A"
+  },
+  {
+   "id": "INE-CEB-PREV-020",
+   "cargos": [
+    "inss-tecnico"
+   ],
+   "disciplina": "previdenciario",
+   "assunto": "Benefícios do RGPS",
+   "subassunto": "Auxílio-acidente",
+   "formato": "CE",
+   "dificuldade": "Difícil",
+   "raciocinio": "Integração",
+   "enunciado": "Joaquim, empregado, recebe auxílio-acidente por sequela, decorrente de acidente fora do trabalho, que reduz sua capacidade para o trabalho habitual. Ele continua empregado e, anos depois, requer aposentadoria por idade. Nessa situação hipotética, o salário recebido não prejudica o auxílio-acidente, mas o benefício será devido apenas até a véspera do início de qualquer aposentadoria, pois a lei veda a acumulação.",
+   "gabarito": "C",
+   "comentario": "O auxílio-acidente tem caráter indenizatório e é devido independentemente de remuneração ou rendimento do acidentado. A lei veda a acumulação com qualquer aposentadoria, e por isso o auxílio cessa na véspera do início desta.",
+   "base": "Lei nº 8.213/1991, art. 86",
+   "atencao": "Auxílio-acidente: confirme a redação atual sobre acumulação com aposentadoria."
+  },
+  {
+   "id": "INE-CEB-PREV-021",
+   "cargos": [
+    "inss-tecnico"
+   ],
+   "disciplina": "previdenciario",
+   "assunto": "Benefícios do RGPS",
+   "subassunto": "Pensão por morte e qualidade de segurado",
+   "formato": "CE",
+   "dificuldade": "Difícil",
+   "raciocinio": "Integração",
+   "enunciado": "Ana, empregada, perdeu a qualidade de segurada ao deixar de contribuir além do período de graça e faleceu em seguida, sem ter preenchido os requisitos para obter qualquer aposentadoria. Nessa situação hipotética, seus filhos menores têm direito à pensão por morte, porque a condição de menor dependente afasta a exigência de qualidade de segurado do instituidor.",
+   "gabarito": "E",
+   "comentario": "Não é concedida pensão por morte aos dependentes do segurado que falecer após a perda da qualidade, salvo se preenchidos os requisitos para a obtenção de aposentadoria. Como Ana não os preencheu, não há direito, mesmo para filhos menores.",
+   "base": "Lei nº 8.213/1991, art. 102, §§ 1º e 2º"
+  },
+  {
+   "id": "INE-CEB-PREV-022",
+   "cargos": [
+    "inss-tecnico"
+   ],
+   "disciplina": "previdenciario",
+   "assunto": "Custeio da Seguridade Social",
+   "subassunto": "Anterioridade nonagesimal",
+   "formato": "CE",
+   "dificuldade": "Média",
+   "raciocinio": "Literalidade",
+   "enunciado": "As contribuições sociais destinadas ao financiamento da seguridade social só podem ser exigidas a partir do exercício financeiro seguinte ao da publicação da lei que as instituiu ou as modificou, em observância à anterioridade anual, aplicável integralmente a elas.",
+   "gabarito": "E",
+   "comentario": "Para essas contribuições, a CF prevê a anterioridade nonagesimal. Elas só podem ser exigidas após 90 dias da publicação da lei que as instituiu ou modificou, e não se aplica a anterioridade do exercício financeiro (art. 150, III, b).",
+   "base": "CF/1988, art. 195, § 6º"
+  },
+  {
+   "id": "INE-CEB-PREV-023",
+   "cargos": [
+    "inss-tecnico"
+   ],
+   "disciplina": "previdenciario",
+   "assunto": "Assistência social",
+   "subassunto": "Benefício de prestação continuada",
+   "formato": "CE",
+   "dificuldade": "Fácil",
+   "raciocinio": "Interpretação",
+   "enunciado": "O benefício de prestação continuada da LOAS é devido ao idoso com 65 anos ou mais e à pessoa com deficiência que comprovem não possuir meios de prover a própria manutenção nem de tê-la provida pela família. Por ser de prestação continuada, o falecimento do titular gera pensão por morte aos seus dependentes.",
+   "gabarito": "E",
+   "comentario": "A primeira oração está correta. O BPC é intransferível e, por ser benefício assistencial e não previdenciário, não gera pensão por morte aos herdeiros ou sucessores.",
+   "base": "Lei nº 8.742/1993, arts. 20 e 21; Decreto nº 6.214/2007, art. 23",
+   "atencao": "Confirme o número do artigo do Decreto 6.214/2007 citado no comentário."
+  },
+  {
+   "id": "INE-CEB-PREV-024",
+   "cargos": [
+    "inss-tecnico"
+   ],
+   "disciplina": "previdenciario",
+   "assunto": "Decadência e prescrição",
+   "subassunto": "Revisão do ato de concessão",
+   "formato": "CE",
+   "dificuldade": "Difícil",
+   "raciocinio": "Aplicação prática",
+   "enunciado": "Marta teve uma aposentadoria concedida e recebeu a primeira prestação em 15/03/2012. Em 20/05/2023, requereu a revisão do ato de concessão alegando erro de cálculo. Nessa situação hipotética, o direito de revisão está sujeito a prazo decadencial de dez anos, contado do primeiro dia do mês seguinte ao do recebimento da primeira prestação, de modo que, em regra, o prazo já se esgotara quando do pedido.",
+   "gabarito": "C",
+   "comentario": "O prazo de 10 anos começou em 01/04/2012 e terminou em 01/04/2022. O pedido, feito em 2023, ocorreu depois do prazo. A decadência atinge o direito de revisão do ato de concessão, enquanto a prescrição de 5 anos atinge as parcelas.",
+   "base": "Lei nº 8.213/1991, art. 103, caput e parágrafo único",
+   "atencao": "Decadência: confirme o prazo e o termo inicial no art. 103."
+  },
+  {
+   "id": "INE-CEB-PREV-025",
+   "cargos": [
+    "inss-tecnico"
+   ],
+   "disciplina": "previdenciario",
+   "assunto": "Crimes contra a seguridade social",
+   "subassunto": "Apropriação indébita previdenciária",
+   "formato": "CE",
+   "dificuldade": "Fácil",
+   "raciocinio": "Conceitual",
+   "enunciado": "O crime de apropriação indébita previdenciária está tipificado entre os crimes contra a Administração Pública e é praticado, por exemplo, pelo empregador que desconta contribuições de seus empregados e deixa de repassá-las à previdência social no prazo legal.",
+   "gabarito": "E",
+   "comentario": "A conduta descrita está correta, mas o art. 168-A está no título dos crimes contra o patrimônio. Já a sonegação de contribuição previdenciária (art. 337-A) integra os crimes praticados por particular contra a Administração em geral.",
+   "base": "Código Penal, arts. 168-A e 337-A"
+  },
+  {
+   "id": "INE-CEB-TRAN-006",
+   "cargos": [
+    "prf-policial"
+   ],
+   "disciplina": "transito",
+   "assunto": "Normas gerais de circulação",
+   "subassunto": "Responsabilidade entre usuários",
+   "formato": "CE",
+   "dificuldade": "Fácil",
+   "raciocinio": "Literalidade",
+   "enunciado": "Respeitadas as normas de circulação e conduta, os veículos de maior porte são sempre responsáveis pela segurança dos menores, os motorizados pelos não motorizados e, juntos, pela incolumidade dos pedestres.",
+   "gabarito": "C",
+   "comentario": "É a literalidade do CTB, que estabelece a responsabilidade em ordem decrescente: maior porte pelos menores, motorizados pelos não motorizados e todos pelos pedestres.",
+   "base": "Lei nº 9.503/1997, art. 29, § 2º"
+  },
+  {
+   "id": "INE-CEB-TRAN-007",
+   "cargos": [
+    "prf-policial"
+   ],
+   "disciplina": "transito",
+   "assunto": "Sinalização",
+   "subassunto": "Prevalência de sinais",
+   "formato": "CE",
+   "dificuldade": "Média",
+   "raciocinio": "Literalidade",
+   "enunciado": "Em caso de conflito entre as indicações do semáforo e as ordens do agente de trânsito, prevalecem as indicações do semáforo, por serem sinais regulamentares fixos.",
+   "gabarito": "E",
+   "comentario": "As ordens do agente de trânsito prevalecem sobre as normas de circulação e outros sinais, inclusive o semáforo. As indicações do semáforo prevalecem sobre os demais sinais, e as dos sinais sobre as demais normas.",
+   "base": "Lei nº 9.503/1997, art. 89, I a III"
+  },
+  {
+   "id": "INE-CEB-TRAN-008",
+   "cargos": [
+    "prf-policial"
+   ],
+   "disciplina": "transito",
+   "assunto": "Normas gerais de circulação",
+   "subassunto": "Preferência do pedestre",
+   "formato": "CE",
+   "dificuldade": "Fácil",
+   "raciocinio": "Aplicação prática",
+   "enunciado": "Um pedestre atravessava a via, sobre a faixa, em local com semáforo e ainda não havia concluído a travessia quando o sinal abriu para os veículos. Nessa situação hipotética, o condutor deve dar preferência ao pedestre que não concluiu a travessia.",
+   "gabarito": "C",
+   "comentario": "Nos locais com sinalização semafórica, é dada preferência aos pedestres que não tenham concluído a travessia, mesmo que o semáforo libere a passagem dos veículos.",
+   "base": "Lei nº 9.503/1997, art. 70, parágrafo único"
+  },
+  {
+   "id": "INE-CEB-TRAN-009",
+   "cargos": [
+    "prf-policial"
+   ],
+   "disciplina": "transito",
+   "assunto": "Infrações e penalidades",
+   "subassunto": "Excesso de velocidade",
+   "formato": "CE",
+   "dificuldade": "Difícil",
+   "raciocinio": "Aplicação prática",
+   "enunciado": "Em via com velocidade máxima regulamentada de 60 km/h, devidamente sinalizada, um condutor foi flagrado a 100 km/h. Nessa situação hipotética, a conduta configura infração gravíssima, punida com multa em valor multiplicado por três e suspensão do direito de dirigir, porque a velocidade excedeu a máxima em mais de 50%.",
+   "gabarito": "C",
+   "comentario": "A 100 km/h em via de 60 km/h, o excesso é de mais de 66%. Transitar em velocidade superior à máxima em mais de 50% é infração gravíssima, com multa de valor três vezes o da infração gravíssima e suspensão do direito de dirigir.",
+   "base": "Lei nº 9.503/1997, art. 218, III",
+   "atencao": "Confirme a redação do art. 291, § 1º, e do art. 218, III."
+  },
+  {
+   "id": "INE-CEB-TRAN-010",
+   "cargos": [
+    "prf-policial"
+   ],
+   "disciplina": "transito",
+   "assunto": "Crimes de trânsito",
+   "subassunto": "Embriaguez ao volante e recusa ao teste",
+   "formato": "CE",
+   "dificuldade": "Média",
+   "raciocinio": "Interpretação",
+   "enunciado": "A recusa do condutor em se submeter ao teste de alcoolemia configura, por si só, o crime de embriaguez ao volante previsto no CTB.",
+   "gabarito": "E",
+   "comentario": "A recusa é infração administrativa autônoma, de natureza gravíssima. O crime do art. 306 exige conduzir veículo com capacidade psicomotora alterada em razão de álcool ou substância psicoativa, e a recusa isolada não o configura.",
+   "base": "Lei nº 9.503/1997, arts. 165-A e 306"
+  },
+  {
+   "id": "INE-CEB-TRAN-011",
+   "cargos": [
+    "prf-policial"
+   ],
+   "disciplina": "transito",
+   "assunto": "Crimes de trânsito",
+   "subassunto": "Direção sem habilitação",
+   "formato": "CE",
+   "dificuldade": "Média",
+   "raciocinio": "Conceitual",
+   "enunciado": "Conduzir veículo automotor, na via pública, sem possuir Carteira Nacional de Habilitação ou Permissão para Dirigir configura, por si só, o crime previsto no CTB, ainda que a conduta não gere perigo de dano.",
+   "gabarito": "E",
+   "comentario": "Conduzir sem habilitação é infração administrativa. Para haver o crime do art. 309, é necessário que a direção, sem habilitação ou com habilitação cassada ou suspensa, gere perigo de dano.",
+   "base": "Lei nº 9.503/1997, arts. 162, I, e 309"
+  },
+  {
+   "id": "INE-CEB-TRAN-012",
+   "cargos": [
+    "prf-policial"
+   ],
+   "disciplina": "transito",
+   "assunto": "Crimes de trânsito",
+   "subassunto": "Prisão em flagrante e socorro à vítima",
+   "formato": "CE",
+   "dificuldade": "Média",
+   "raciocinio": "Literalidade",
+   "enunciado": "Ao condutor de veículo envolvido em acidente de trânsito de que resulte vítima não se imporá a prisão em flagrante, nem se exigirá fiança, se prestar pronto e integral socorro àquela.",
+   "gabarito": "C",
+   "comentario": "É a literalidade do art. 301. A regra beneficia quem presta pronto e integral socorro, e a omissão desse dever afasta a vedação.",
+   "base": "Lei nº 9.503/1997, art. 301"
+  },
+  {
+   "id": "INE-CEB-TRAN-013",
+   "cargos": [
+    "prf-policial"
+   ],
+   "disciplina": "transito",
+   "assunto": "Crimes de trânsito",
+   "subassunto": "Omissão de socorro",
+   "formato": "CE",
+   "dificuldade": "Difícil",
+   "raciocinio": "Aplicação prática",
+   "enunciado": "Após atropelar um pedestre que morreu na hora, o condutor fugiu sem prestar socorro nem acionar a autoridade pública, mas outras pessoas chamaram o resgate. Nessa situação hipotética, ele incide nas penas da omissão de socorro do CTB, pois a lei afasta a exclusão do crime quando a omissão é suprida por terceiros ou a vítima morre instantaneamente.",
+   "gabarito": "C",
+   "comentario": "O art. 304 prevê que incide nas penas o condutor, ainda que a omissão seja suprida por terceiros ou que se trate de vítima com morte instantânea ou ferimentos leves. A discussão sobre o concurso com outros tipos, como a fuga do local (art. 305), não altera esse ponto.",
+   "base": "Lei nº 9.503/1997, art. 304, parágrafo único",
+   "atencao": "CTB, art. 304, parágrafo único (omissão de socorro): confira a redação."
+  },
+  {
+   "id": "INE-CEB-TRAN-014",
+   "cargos": [
+    "prf-policial"
+   ],
+   "disciplina": "transito",
+   "assunto": "Crimes de trânsito",
+   "subassunto": "Juizados Especiais e crimes de trânsito",
+   "formato": "CE",
+   "dificuldade": "Difícil",
+   "raciocinio": "Integração",
+   "enunciado": "Um condutor, trafegando a 130 km/h em via com limite de 60 km/h, causou lesão corporal culposa em outro condutor. Nessa situação hipotética, são cabíveis a composição civil dos danos e a transação penal da Lei nº 9.099/1995, pois esses institutos se aplicam aos crimes de trânsito de lesão corporal culposa sem qualquer exceção.",
+   "gabarito": "E",
+   "comentario": "O CTB afasta os arts. 74, 76 e 88 da Lei nº 9.099/1995 quando o agente está sob influência de álcool ou substância psicoativa, participa de racha ou trafega em velocidade superior à máxima da via em 50 km/h. Aqui, o excesso foi de 70 km/h.",
+   "base": "Lei nº 9.503/1997, art. 291, § 1º",
+   "atencao": "Confirme a redação do art. 291, § 1º, e do art. 218, III."
+  },
+  {
+   "id": "INE-CEB-TRAN-015",
+   "cargos": [
+    "prf-policial"
+   ],
+   "disciplina": "transito",
+   "assunto": "Crimes de trânsito",
+   "subassunto": "Penas de suspensão ou proibição de habilitação",
+   "formato": "CE",
+   "dificuldade": "Fácil",
+   "raciocinio": "Literalidade",
+   "enunciado": "A penalidade de suspensão ou de proibição de se obter a permissão ou a habilitação para dirigir veículo automotor, prevista para os crimes de trânsito, tem duração de seis meses a dez anos.",
+   "gabarito": "E",
+   "comentario": "A duração é de dois meses a cinco anos.",
+   "base": "Lei nº 9.503/1997, art. 293, caput"
+  },
+  {
+   "id": "INE-CEB-TRAN-016",
+   "cargos": [
+    "prf-policial"
+   ],
+   "disciplina": "transito",
+   "assunto": "Crimes de trânsito",
+   "subassunto": "Fraude processual",
+   "formato": "CE",
+   "dificuldade": "Difícil",
+   "raciocinio": "Aplicação prática",
+   "enunciado": "Após um acidente com vítima, um condutor mudou a posição de seu veículo para induzir o perito a erro, antes mesmo de ser instaurado o inquérito policial. Nessa situação hipotética, a conduta pode configurar fraude processual do CTB, pois a lei alcança a inovação artificiosa ainda que o procedimento não tenha sido iniciado.",
+   "gabarito": "C",
+   "comentario": "O art. 312 pune quem inova artificiosamente o estado de lugar, de coisa ou de pessoa, em caso de acidente com vítima, para induzir a erro o agente policial, o perito ou o juiz. Seu parágrafo único estende a aplicação aos casos em que o procedimento ainda não foi iniciado quando da inovação.",
+   "base": "Lei nº 9.503/1997, art. 312 e parágrafo único",
+   "atencao": "CTB, art. 312, parágrafo único (fraude processual): confira a redação."
+  },
+  {
+   "id": "INE-CEB-TRAN-017",
+   "cargos": [
+    "prf-policial"
+   ],
+   "disciplina": "transito",
+   "assunto": "Acidentes de trânsito",
+   "subassunto": "Remoção de veículos e vítimas",
+   "formato": "CE",
+   "dificuldade": "Média",
+   "raciocinio": "Aplicação prática",
+   "enunciado": "Em acidente em rodovia federal, veículos envolvidos permaneceram no leito da via e prejudicaram o tráfego. Nessa situação hipotética, o agente policial que primeiro tomou conhecimento do fato poderá autorizar a imediata remoção dos veículos, independentemente de exame do local, lavrando boletim de ocorrência.",
+   "gabarito": "C",
+   "comentario": "A Lei nº 5.970/1973 autoriza a autoridade ou o agente policial que primeiro tomar conhecimento do acidente a determinar a remoção dos veículos que estejam no leito da via e prejudiquem o tráfego, bem como das pessoas lesionadas, sem necessidade de exame do local.",
+   "base": "Lei nº 5.970/1973, art. 1º"
+  },
+  {
+   "id": "INE-CEB-TRAN-018",
+   "cargos": [
+    "prf-policial"
+   ],
+   "disciplina": "transito",
+   "assunto": "Veículos",
+   "subassunto": "Registro de veículos",
+   "formato": "CE",
+   "dificuldade": "Fácil",
+   "raciocinio": "Literalidade",
+   "enunciado": "Todo veículo automotor, elétrico, articulado, reboque ou semirreboque deve ser registrado perante o órgão executivo de trânsito do Estado ou do Distrito Federal, no Município de domicílio ou residência de seu proprietário.",
+   "gabarito": "C",
+   "comentario": "É a literalidade do art. 120 do CTB.",
+   "base": "Lei nº 9.503/1997, art. 120"
+  },
+  {
+   "id": "INE-CEB-TRAN-019",
+   "cargos": [
+    "prf-policial"
+   ],
+   "disciplina": "transito",
+   "assunto": "Habilitação",
+   "subassunto": "Suspensão por pontuação",
+   "formato": "CE",
+   "dificuldade": "Difícil",
+   "raciocinio": "Integração",
+   "enunciado": "Segundo o CTB, o condutor terá o direito de dirigir suspenso ao atingir 20 pontos no período de 12 meses, independentemente de haver, ou não, infração gravíssima entre as que somaram a pontuação.",
+   "gabarito": "E",
+   "comentario": "O limite de pontos depende do número de infrações gravíssimas: 20 pontos se houver duas ou mais, 30 se houver uma e 40 se não houver nenhuma.",
+   "base": "Lei nº 9.503/1997, art. 261, § 1º",
+   "atencao": "Pontuação da CNH (Lei 14.071/2020): confirme o escalonamento de 20/30/40 pontos."
+  },
+  {
+   "id": "INE-CEB-ARQ-001",
+   "cargos": [
+    "prf-adm"
+   ],
+   "disciplina": "arquivologia",
+   "assunto": "Legislação arquivística",
+   "subassunto": "Conceito de arquivo",
+   "formato": "ME",
+   "dificuldade": "Fácil",
+   "raciocinio": "Literalidade",
+   "enunciado": "Segundo a Lei nº 8.159/1991, arquivos são conjuntos de documentos",
+   "alternativas": {
+    "A": "produzidos exclusivamente por órgãos públicos, em suporte papel, que tenham valor histórico.",
+    "B": "reunidos por critério temático, independentemente da origem, para facilitar a pesquisa.",
+    "C": "produzidos e recebidos por órgãos públicos, instituições de caráter público e entidades privadas, em decorrência do exercício de atividades específicas, bem como por pessoa física, qualquer que seja o suporte da informação.",
+    "D": "destinados à guarda permanente, depois de cumprido o prazo de guarda nos arquivos correntes e intermediários.",
+    "E": "organizados segundo o assunto e mantidos pelos serviços de protocolo e de biblioteca."
+   },
+   "gabarito": "C",
+   "comentario": "O art. 2º da Lei nº 8.159/1991 define arquivo sem restringir o suporte nem a natureza do produtor. A é incorreta por limitar ao suporte papel e aos órgãos públicos. B descreve coleção. D descreve só o arquivo permanente. E confunde arquivo com biblioteca.",
+   "base": "Lei nº 8.159/1991, art. 2º"
+  },
+  {
+   "id": "INE-CEB-ARQ-002",
+   "cargos": [
+    "prf-adm"
+   ],
+   "disciplina": "arquivologia",
+   "assunto": "Gestão documental",
+   "subassunto": "Ciclo de vida dos documentos",
+   "formato": "ME",
+   "dificuldade": "Média",
+   "raciocinio": "Aplicação prática",
+   "enunciado": "Um órgão mantém processos concluídos, de uso eventual e que aguardam o cumprimento do prazo de guarda previsto na tabela de temporalidade para serem eliminados ou recolhidos. Segundo a Lei nº 8.159/1991, esses documentos são classificados, quanto à idade, como",
+   "alternativas": {
+    "A": "correntes.",
+    "B": "intermediários.",
+    "C": "permanentes.",
+    "D": "históricos.",
+    "E": "correntes de uso restrito."
+   },
+   "gabarito": "B",
+   "comentario": "Documentos intermediários não são mais de uso frequente e aguardam a destinação final (eliminação ou guarda permanente). Correntes estão em trâmite ou de consulta frequente. Permanentes têm valor probatório, informativo ou histórico.",
+   "base": "Lei nº 8.159/1991, art. 8º"
+  },
+  {
+   "id": "INE-CEB-ARQ-003",
+   "cargos": [
+    "prf-adm"
+   ],
+   "disciplina": "arquivologia",
+   "assunto": "Arranjo e classificação",
+   "subassunto": "Princípio da proveniência",
+   "formato": "ME",
+   "dificuldade": "Média",
+   "raciocinio": "Conceitual",
+   "enunciado": "O princípio arquivístico segundo o qual os documentos originários de uma instituição ou pessoa não devem ser misturados aos de outra é o princípio da",
+   "alternativas": {
+    "A": "pertinência temática.",
+    "B": "ordem original.",
+    "C": "territorialidade.",
+    "D": "reversibilidade.",
+    "E": "proveniência (respeito aos fundos)."
+   },
+   "gabarito": "E",
+   "comentario": "A proveniência impede a mistura de fundos distintos. A ordem original é outro princípio, relativo à manutenção da organização dada pelo produtor. Pertinência temática é critério de biblioteca e não arquivístico.",
+   "base": "Princípios arquivísticos: proveniência ou respeito aos fundos"
+  },
+  {
+   "id": "INE-CEB-ARQ-004",
+   "cargos": [
+    "prf-adm"
+   ],
+   "disciplina": "arquivologia",
+   "assunto": "Gestão documental",
+   "subassunto": "Tabela de temporalidade e eliminação",
+   "formato": "ME",
+   "dificuldade": "Difícil",
+   "raciocinio": "Integração",
+   "enunciado": "Sobre a tabela de temporalidade e a eliminação de documentos públicos, é correto afirmar que",
+   "alternativas": {
+    "A": "a eliminação pode ser decidida pelo próprio órgão produtor, desde que conste na tabela de temporalidade.",
+    "B": "documentos de guarda permanente podem ser eliminados após microfilmagem, sem autorização.",
+    "C": "a tabela se aplica apenas aos documentos intermediários.",
+    "D": "a tabela define prazos de guarda e destinação final, e a eliminação só pode ocorrer mediante autorização da instituição arquivística pública, na sua esfera de competência.",
+    "E": "o prazo de guarda é sempre o mesmo para todos os documentos do órgão."
+   },
+   "gabarito": "D",
+   "comentario": "A tabela fixa prazos de guarda e a destinação (eliminação ou guarda permanente), e a Lei nº 8.159/1991 condiciona a eliminação à autorização da instituição arquivística pública. A é incorreta pela ausência da autorização. B, C e E contrariam a lógica da gestão documental.",
+   "base": "Lei nº 8.159/1991, art. 9º; conceito de tabela de temporalidade"
+  },
+  {
+   "id": "INE-CEB-ARQ-005",
+   "cargos": [
+    "prf-adm"
+   ],
+   "disciplina": "arquivologia",
+   "assunto": "Arranjo e classificação",
+   "subassunto": "Método numérico de arquivamento",
+   "formato": "ME",
+   "dificuldade": "Média",
+   "raciocinio": "Conceitual",
+   "enunciado": "No método de arquivamento numérico simples, os documentos são ordenados pelo número que lhes foi atribuído. Por isso, esse método",
+   "alternativas": {
+    "A": "exige índice alfabético remissivo para localizar o documento a partir do nome do interessado.",
+    "B": "dispensa qualquer instrumento auxiliar, por ser autoexplicativo.",
+    "C": "é o mais indicado para quem busca documentos por assunto.",
+    "D": "não admite a inclusão de novos documentos.",
+    "E": "só pode ser usado em arquivos permanentes."
+   },
+   "gabarito": "A",
+   "comentario": "O método numérico simples ordena por número, e a consulta costuma partir do nome ou do assunto. Por isso, exige um índice alfabético auxiliar que remeta ao número.",
+   "base": "Métodos de arquivamento: numérico simples"
+  },
+  {
+   "id": "INE-CEB-ARQ-006",
+   "cargos": [
+    "prf-adm"
+   ],
+   "disciplina": "arquivologia",
+   "assunto": "Conservação",
+   "subassunto": "Condições ambientais",
+   "formato": "ME",
+   "dificuldade": "Fácil",
+   "raciocinio": "Conceitual",
+   "enunciado": "A conservação de documentos em suporte papel é favorecida por",
+   "alternativas": {
+    "A": "temperatura e umidade relativa elevadas e estáveis, que mantêm a flexibilidade do papel.",
+    "B": "exposição frequente à luz solar, que impede a proliferação de insetos.",
+    "C": "controle de temperatura e umidade relativa, evitando variações bruscas, e limpeza regular do ambiente.",
+    "D": "uso de fita adesiva para consertar rasgos.",
+    "E": "armazenamento em locais sem ventilação, para reduzir a poeira."
+   },
+   "gabarito": "C",
+   "comentario": "Temperatura e umidade elevadas favorecem fungos e insetos. Variações bruscas aceleram a deterioração. A luz acelera o desgaste do papel. Fita adesiva e locais sem ventilação danificam e prejudicam.",
+   "base": "Conservação preventiva de documentos"
+  },
+  {
+   "id": "INE-CEB-ADMN-001",
+   "cargos": [
+    "prf-adm"
+   ],
+   "disciplina": "administracao",
+   "assunto": "Funções administrativas",
+   "subassunto": "Controle",
+   "formato": "ME",
+   "dificuldade": "Fácil",
+   "raciocinio": "Conceitual",
+   "enunciado": "Na abordagem clássica do processo administrativo, a função que consiste em comparar o desempenho realizado com os padrões previamente estabelecidos, para identificar desvios e orientar ações corretivas, é o",
+   "alternativas": {
+    "A": "planejamento.",
+    "B": "controle.",
+    "C": "comando.",
+    "D": "organização.",
+    "E": "recrutamento."
+   },
+   "gabarito": "B",
+   "comentario": "Controle é a função que mede e compara resultados com padrões e corrige desvios. Planejamento define objetivos e meios, e organização estrutura recursos e tarefas.",
+   "base": "Funções administrativas: planejar, organizar, dirigir e controlar"
+  },
+  {
+   "id": "INE-CEB-ADMN-002",
+   "cargos": [
+    "prf-adm"
+   ],
+   "disciplina": "administracao",
+   "assunto": "Teorias clássicas",
+   "subassunto": "Fayol e princípios administrativos",
+   "formato": "ME",
+   "dificuldade": "Média",
+   "raciocinio": "Conceitual",
+   "enunciado": "A teoria clássica de Fayol, ao enfatizar a estrutura da organização, estabeleceu princípios gerais da administração. Entre eles está a unidade de comando, segundo a qual",
+   "alternativas": {
+    "A": "cada empregado deve se especializar em uma única tarefa.",
+    "B": "a autoridade deve ser descentralizada ao máximo.",
+    "C": "o trabalho deve ser medido por estudos de tempos e movimentos.",
+    "D": "as decisões devem ser tomadas por consenso do grupo.",
+    "E": "cada subordinado deve receber ordens de apenas um superior."
+   },
+   "gabarito": "E",
+   "comentario": "A unidade de comando indica que o empregado deve receber ordens de um único chefe. A refere-se à divisão do trabalho, e C é a administração científica, de Taylor.",
+   "base": "Teoria clássica; Henri Fayol"
+  },
+  {
+   "id": "INE-CEB-ADMN-003",
+   "cargos": [
+    "prf-adm"
+   ],
+   "disciplina": "administracao",
+   "assunto": "Gestão de pessoas",
+   "subassunto": "Teoria dos dois fatores",
+   "formato": "ME",
+   "dificuldade": "Média",
+   "raciocinio": "Aplicação prática",
+   "enunciado": "Segundo a teoria dos dois fatores de Herzberg, o salário e as condições físicas de trabalho são fatores higiênicos. Isso significa que",
+   "alternativas": {
+    "A": "quando adequados, evitam a insatisfação, mas não geram, por si, motivação duradoura.",
+    "B": "são os principais fatores de motivação e de autorrealização.",
+    "C": "só importam para empregados em cargos de chefia.",
+    "D": "substituem o reconhecimento e a responsabilidade como fonte de motivação.",
+    "E": "afetam a motivação apenas quando são insuficientes, mas nunca a insatisfação."
+   },
+   "gabarito": "A",
+   "comentario": "Fatores higiênicos evitam a insatisfação, mas não motivam por si. Os motivacionais (reconhecimento, responsabilidade, crescimento) levam à satisfação. B atribui ao fator higiênico o papel dos motivacionais, e D inverte a relação entre os dois grupos de fatores.",
+   "base": "Teoria dos dois fatores, de Herzberg"
+  },
+  {
+   "id": "INE-CEB-ADMN-004",
+   "cargos": [
+    "prf-adm"
+   ],
+   "disciplina": "administracao",
+   "assunto": "Liderança",
+   "subassunto": "Estilos de liderança",
+   "formato": "ME",
+   "dificuldade": "Média",
+   "raciocinio": "Aplicação prática",
+   "enunciado": "Um gestor toma sozinho todas as decisões, define como as tarefas serão executadas e não admite sugestões da equipe. Segundo a classificação de Lewin, esse gestor adota o estilo de liderança",
+   "alternativas": {
+    "A": "democrática.",
+    "B": "liberal (laissez-faire).",
+    "C": "situacional.",
+    "D": "autocrática.",
+    "E": "transformacional."
+   },
+   "gabarito": "D",
+   "comentario": "A liderança autocrática centraliza decisões. A democrática envolve o grupo. A liberal dá ampla liberdade ao grupo. Situacional e transformacional não integram a classificação de Lewin.",
+   "base": "Estilos de liderança de Lewin"
+  },
+  {
+   "id": "INE-CEB-ADMN-005",
+   "cargos": [
+    "prf-adm"
+   ],
+   "disciplina": "administracao",
+   "assunto": "Gestão de materiais",
+   "subassunto": "Curva ABC",
+   "formato": "ME",
+   "dificuldade": "Média",
+   "raciocinio": "Conceitual",
+   "enunciado": "Na classificação ABC de estoques, os itens da classe A caracterizam-se por",
+   "alternativas": {
+    "A": "serem numerosos e de baixo valor, exigindo controle simplificado.",
+    "B": "terem consumo nulo e deverem ser descartados.",
+    "C": "serem poucos e responderem pela maior parcela do valor do estoque, exigindo controle rigoroso.",
+    "D": "representarem a maior quantidade de itens e a maior parcela do valor.",
+    "E": "serem itens de classificação intermediária entre valor alto e baixo."
+   },
+   "gabarito": "C",
+   "comentario": "Na curva ABC, a classe A reúne poucos itens de maior valor, e a classe C reúne muitos itens de menor valor. A descreve a classe C, e E, a classe B.",
+   "base": "Curva ABC na gestão de estoques"
+  },
+  {
+   "id": "INE-CEB-ADMN-006",
+   "cargos": [
+    "prf-adm"
+   ],
+   "disciplina": "administracao",
+   "assunto": "Processos e qualidade",
+   "subassunto": "Organograma e fluxograma",
+   "formato": "ME",
+   "dificuldade": "Fácil",
+   "raciocinio": "Conceitual",
+   "enunciado": "Para representar graficamente a estrutura formal de uma organização, evidenciando níveis hierárquicos, unidades e relações de subordinação, utiliza-se o",
+   "alternativas": {
+    "A": "fluxograma.",
+    "B": "diagrama de Pareto.",
+    "C": "organograma.",
+    "D": "cronograma.",
+    "E": "histograma."
+   },
+   "gabarito": "C",
+   "comentario": "O organograma representa a estrutura e a hierarquia. O fluxograma representa a sequência de etapas de um processo.",
+   "base": "Organograma e fluxograma"
+  },
+  {
+   "id": "INE-CEB-CONT-001",
+   "cargos": [
+    "pcto-oficial"
+   ],
+   "disciplina": "contabilidade",
+   "assunto": "Patrimônio",
+   "subassunto": "Equação fundamental",
+   "formato": "ME",
+   "dificuldade": "Fácil",
+   "raciocinio": "Aplicação prática",
+   "enunciado": "Uma entidade possui ativos de R$ 500.000,00 e obrigações com terceiros (passivo exigível) de R$ 320.000,00. Com base na equação fundamental da contabilidade, o patrimônio líquido da entidade é de",
+   "alternativas": {
+    "A": "R$ 820.000,00.",
+    "B": "R$ 320.000,00.",
+    "C": "R$ 500.000,00.",
+    "D": "R$ 180.000,00.",
+    "E": "R$ 80.000,00."
+   },
+   "gabarito": "D",
+   "comentario": "Ativo = Passivo + Patrimônio Líquido. Logo, PL = 500.000 - 320.000 = 180.000.",
+   "base": "Equação fundamental: A = P + PL"
+  },
+  {
+   "id": "INE-CEB-CONT-002",
+   "cargos": [
+    "pcto-oficial"
+   ],
+   "disciplina": "contabilidade",
+   "assunto": "Escrituração",
+   "subassunto": "Débito e crédito",
+   "formato": "ME",
+   "dificuldade": "Média",
+   "raciocinio": "Aplicação prática",
+   "enunciado": "Em determinada data, a empresa pagou, em dinheiro, uma dívida com fornecedores no valor de R$ 10.000,00. No lançamento contábil desse fato, deve-se",
+   "alternativas": {
+    "A": "debitar Fornecedores e creditar Caixa.",
+    "B": "debitar Caixa e creditar Fornecedores.",
+    "C": "debitar Estoques e creditar Caixa.",
+    "D": "debitar Despesas e creditar Fornecedores.",
+    "E": "creditar Fornecedores e creditar Caixa."
+   },
+   "gabarito": "A",
+   "comentario": "O pagamento reduz o passivo (Fornecedores), que se debita, e reduz o ativo (Caixa), que se credita. Fornecedores é conta de passivo, em que a diminuição é registrada a débito.",
+   "base": "Método das partidas dobradas"
+  },
+  {
+   "id": "INE-CEB-CONT-003",
+   "cargos": [
+    "pcto-oficial"
+   ],
+   "disciplina": "contabilidade",
+   "assunto": "Princípios contábeis",
+   "subassunto": "Regime de competência",
+   "formato": "ME",
+   "dificuldade": "Média",
+   "raciocinio": "Aplicação prática",
+   "enunciado": "Uma empresa prestou serviços em dezembro de 2025 e recebeu o pagamento apenas em janeiro de 2026. De acordo com o regime de competência, a receita deve ser reconhecida",
+   "alternativas": {
+    "A": "em janeiro de 2026, quando o dinheiro for recebido.",
+    "B": "em dezembro de 2025 e em janeiro de 2026, proporcionalmente.",
+    "C": "em dezembro de 2025, período em que ocorreu o fato gerador.",
+    "D": "na data de emissão do balanço.",
+    "E": "somente após o fechamento do exercício de 2026."
+   },
+   "gabarito": "C",
+   "comentario": "Pelo regime de competência, receitas e despesas são reconhecidas no período em que ocorrem os fatos geradores, independentemente do recebimento ou do pagamento.",
+   "base": "Regime de competência"
+  },
+  {
+   "id": "INE-CEB-CONT-004",
+   "cargos": [
+    "pcto-oficial"
+   ],
+   "disciplina": "contabilidade",
+   "assunto": "Demonstrações contábeis",
+   "subassunto": "Demonstração do Resultado do Exercício",
+   "formato": "ME",
+   "dificuldade": "Difícil",
+   "raciocinio": "Aplicação prática",
+   "enunciado": "Em determinado período, uma empresa apresentou receita bruta de R$ 100.000,00, deduções da receita bruta de R$ 10.000,00, custo das mercadorias vendidas de R$ 50.000,00 e despesas operacionais de R$ 20.000,00, sem outras receitas ou despesas. O resultado operacional apurado na Demonstração do Resultado do Exercício é de",
+   "alternativas": {
+    "A": "R$ 40.000,00.",
+    "B": "R$ 30.000,00.",
+    "C": "R$ 70.000,00.",
+    "D": "R$ 10.000,00.",
+    "E": "R$ 20.000,00."
+   },
+   "gabarito": "E",
+   "comentario": "Receita líquida = 100.000 - 10.000 = 90.000. Lucro bruto = 90.000 - 50.000 = 40.000. Resultado operacional = 40.000 - 20.000 = 20.000. A alternativa A é o lucro bruto.",
+   "base": "Estrutura da DRE (Lei nº 6.404/1976, art. 187)"
   }
  ]
 }

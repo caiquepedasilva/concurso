@@ -6,57 +6,171 @@
     {
       "area": "Direito Constitucional e Direitos Humanos",
       "normas": [
-        { "norma": "Constituição Federal de 1988", "descricao": "Arts. 1º–4º; 5º–17 (direitos e garantias fundamentais); 20–24 (União); 37–41 (Administração Pública); 44–135 (Poderes e funções essenciais — PRF Adm); 142 e 144 (Segurança Pública); 194–204 (Seguridade Social)." },
-        { "norma": "Declaração Universal dos Direitos Humanos (1948)", "descricao": "PRF Policial e PC-TO." },
-        { "norma": "Pacto de San José da Costa Rica (Decreto nº 678/1992)", "descricao": "Convenção Americana sobre Direitos Humanos; PRF Policial e PC-TO." }
+        {
+          "norma": "Constituição Federal de 1988",
+          "descricao": "Arts. 1º–4º; 5º–17 (direitos e garantias fundamentais); 20–24 (União); 37–41 (Administração Pública); 44–135 (Poderes e funções essenciais — PRF Adm); 142 e 144 (Segurança Pública); 194–204 (Seguridade Social)."
+        },
+        {
+          "norma": "Declaração Universal dos Direitos Humanos (1948)",
+          "descricao": "PRF Policial e PC-TO."
+        },
+        {
+          "norma": "Pacto de San José da Costa Rica (Decreto nº 678/1992)",
+          "descricao": "Convenção Americana sobre Direitos Humanos; PRF Policial e PC-TO."
+        }
       ]
     },
     {
       "area": "Direito Administrativo e Ética",
       "normas": [
-        { "norma": "Lei nº 8.112/1990", "descricao": "Regime Jurídico Único: provimento, vacância, direitos, vantagens, regime disciplinar e PAD." },
-        { "norma": "Lei nº 14.133/2021", "descricao": "Nova Lei de Licitações e Contratos.", "alerta": { "tipo": "revogada", "texto": "A Lei nº 8.666/1993 foi integralmente revogada em 30/12/2023. Use exclusivamente a Lei nº 14.133/2021." } },
-        { "norma": "Lei nº 8.429/1992 (Improbidade)", "descricao": "Alterada pela Lei nº 14.230/2021.", "alerta": { "tipo": "atualizada", "texto": "Exige dolo específico (fim da modalidade culposa); redefinição dos arts. 9º, 10 e 11; novos prazos prescricionais e regras de legitimidade." } },
-        { "norma": "Decreto nº 1.171/1994", "descricao": "Código de Ética Profissional do Servidor Público Civil do Poder Executivo Federal." },
-        { "norma": "Decreto nº 6.029/2007", "descricao": "Sistema de Gestão da Ética do Poder Executivo Federal." },
-        { "norma": "Decreto nº 9.203/2017", "descricao": "Política de Governança da Administração Pública Federal (PRF Policial)." }
+        {
+          "norma": "Lei nº 8.112/1990",
+          "descricao": "Regime Jurídico Único: provimento, vacância, direitos, vantagens, regime disciplinar e PAD."
+        },
+        {
+          "norma": "Lei nº 14.133/2021",
+          "descricao": "Nova Lei de Licitações e Contratos.",
+          "alerta": {
+            "tipo": "revogada",
+            "texto": "A Lei nº 8.666/1993 foi integralmente revogada em 30/12/2023. Use exclusivamente a Lei nº 14.133/2021."
+          }
+        },
+        {
+          "norma": "Lei nº 8.429/1992 (Improbidade)",
+          "descricao": "Alterada pela Lei nº 14.230/2021.",
+          "alerta": {
+            "tipo": "atualizada",
+            "texto": "Exige dolo específico (fim da modalidade culposa); redefinição dos arts. 9º, 10 e 11; novos prazos prescricionais e regras de legitimidade."
+          }
+        },
+        {
+          "norma": "Decreto nº 1.171/1994",
+          "descricao": "Código de Ética Profissional do Servidor Público Civil do Poder Executivo Federal."
+        },
+        {
+          "norma": "Decreto nº 6.029/2007",
+          "descricao": "Sistema de Gestão da Ética do Poder Executivo Federal."
+        },
+        {
+          "norma": "Decreto nº 9.203/2017",
+          "descricao": "Política de Governança da Administração Pública Federal (PRF Policial)."
+        }
       ]
     },
     {
       "area": "Trânsito e normas da PRF",
       "normas": [
-        { "norma": "Lei nº 9.503/1997 (CTB)", "descricao": "Texto consolidado.", "alerta": { "tipo": "atualizada", "texto": "Atenção às reformas pós-2020/2021: Lei nº 14.071/2020, digitalização de documentos, free flow, exames toxicológicos periódicos e alterações de 2022–2026." } },
-        { "norma": "Lei nº 5.970/1973", "descricao": "Acidentes de trânsito: não retenção de veículo para perícia em hipóteses específicas." },
-        { "norma": "Resoluções do CONTRAN", "descricao": "O rol de 34 resoluções do edital PRF 2021 sofreu amplas revogações e consolidações.", "alerta": { "tipo": "revogada", "texto": "Res. 969/2022 (placas Mercosul, consolida a 780/2019); Res. 985/2022 (MBFT, substitui a 561/2015); Res. 1.031/2026 (17/08/2026: fiscalização de álcool/substância psicoativa; revogou a Res. 432/2013 e alterou o Anexo da Res. 985/2022)." } },
-        { "norma": "Decreto nº 1.655/1995; Lei nº 9.654/1998; Decreto nº 9.662/2019", "descricao": "Normas institucionais da PRF.", "alerta": { "tipo": "atualizada", "texto": "O Decreto nº 9.662/2019 substituiu o antigo Decreto nº 6.061/2007 citado no edital de 2014." } }
+        {
+          "norma": "Lei nº 9.503/1997 (CTB)",
+          "descricao": "Texto consolidado.",
+          "alerta": {
+            "tipo": "atualizada",
+            "texto": "Atenção às reformas pós-2020/2021: Lei nº 14.071/2020, digitalização de documentos, free flow, exames toxicológicos periódicos e alterações de 2022–2026."
+          }
+        },
+        {
+          "norma": "Lei nº 5.970/1973",
+          "descricao": "Acidentes de trânsito: não retenção de veículo para perícia em hipóteses específicas."
+        },
+        {
+          "norma": "Resoluções do CONTRAN",
+          "descricao": "O rol de 34 resoluções do edital PRF 2021 sofreu amplas revogações e consolidações.",
+          "alerta": {
+            "tipo": "revogada",
+            "texto": "Res. 969/2022 (placas Mercosul, consolida a 780/2019); Res. 985/2022 (MBFT, substitui a 561/2015); Res. 1.031/2026 (17/08/2026: fiscalização de álcool/substância psicoativa; revogou a Res. 432/2013 e alterou o Anexo da Res. 985/2022)."
+          }
+        },
+        {
+          "norma": "Decreto nº 1.655/1995; Lei nº 9.654/1998; Decreto nº 9.662/2019",
+          "descricao": "Normas institucionais da PRF (Decreto 1.655/1995, Lei 9.654/1998 e decreto de estrutura regimental — verificar o vigente).",
+          "alerta": {
+            "tipo": "atualizada",
+            "texto": "CONFERIR: segundo o Planalto, o Decreto nº 9.662/2019 consta como revogado pelo Decreto nº 11.103/2022 (estrutura regimental do Ministério da Justiça e Segurança Pública). A Fase 6 o trata como vigente; confirme no Planalto qual decreto de estrutura está em vigor antes de estudar por ele. O Decreto nº 9.662/2019 já havia substituído o Decreto nº 6.061/2007 citado no edital de 2014."
+          }
+        }
       ]
     },
     {
       "area": "Seguridade Social e Direito Previdenciário",
       "normas": [
-        { "norma": "CF arts. 194–204 e EC nº 103/2019", "descricao": "Base constitucional e reforma da previdência." },
-        { "norma": "Lei nº 8.212/1991 e Decreto nº 3.048/1999", "descricao": "Custeio e Regulamento da Previdência Social (consolidado)." },
-        { "norma": "Lei nº 8.213/1991", "descricao": "Plano de Benefícios.", "alerta": { "tipo": "atualizada", "texto": "Observar atualizações de 2025–2026: Lei nº 15.327/2026 (vedação de descontos associativos sem autorização expressa) e Lei nº 15.415/2026 (salário-maternidade)." } },
-        { "norma": "Lei nº 8.742/1993 (LOAS — BPC)", "descricao": "Benefício de Prestação Continuada.", "alerta": { "tipo": "atualizada", "texto": "Observar a Lei nº 15.077/2024 e o Decreto nº 12.534/2025 (renda familiar bruta, deduções válidas, atualização obrigatória no CadÚnico)." } },
-        { "norma": "Lei nº 10.855/2004 e Código Penal", "descricao": "Carreira do Seguro Social e crimes contra a Seguridade Social." }
+        {
+          "norma": "CF arts. 194–204 e EC nº 103/2019",
+          "descricao": "Base constitucional e reforma da previdência."
+        },
+        {
+          "norma": "Lei nº 8.212/1991 e Decreto nº 3.048/1999",
+          "descricao": "Custeio e Regulamento da Previdência Social (consolidado)."
+        },
+        {
+          "norma": "Lei nº 8.213/1991",
+          "descricao": "Plano de Benefícios.",
+          "alerta": {
+            "tipo": "atualizada",
+            "texto": "Observar atualizações de 2025–2026: Lei nº 15.327/2026 (vedação de descontos associativos sem autorização expressa) e Lei nº 15.415/2026 (salário-maternidade)."
+          }
+        },
+        {
+          "norma": "Lei nº 8.742/1993 (LOAS — BPC)",
+          "descricao": "Benefício de Prestação Continuada.",
+          "alerta": {
+            "tipo": "atualizada",
+            "texto": "Observar a Lei nº 15.077/2024 e o Decreto nº 12.534/2025 (renda familiar bruta, deduções válidas, atualização obrigatória no CadÚnico)."
+          }
+        },
+        {
+          "norma": "Lei nº 10.855/2004 e Código Penal",
+          "descricao": "Carreira do Seguro Social e crimes contra a Seguridade Social."
+        }
       ]
     },
     {
       "area": "Penal, Processual Penal, Legislação Especial e PC-TO",
       "normas": [
-        { "norma": "Código Penal (DL 2.848/1940) e CPP (DL 3.689/1941)", "descricao": "Textos consolidados no Planalto." },
-        { "norma": "Legislação penal especial (comum a PRF Policial e PC-TO)", "descricao": "Leis 8.069/90 (ECA), 8.072/90, 9.099/95, 9.455/97, 9.605/98, 10.826/03, 11.343/06, 12.037/09, 12.830/13, 13.344/16 e 13.869/19." },
-        { "norma": "Lei Federal nº 14.735/2023", "descricao": "Lei Orgânica Nacional das Polícias Civis." },
-        { "norma": "Lei Estadual TO nº 3.461/2019", "descricao": "Estatuto da Polícia Civil do Tocantins.", "alerta": { "tipo": "atualizada", "texto": "Substituiu a antiga Lei nº 1.654/2006 do edital de 2014." } },
-        { "norma": "Lei Estadual TO nº 4.653/2025 (09/04/2025)", "descricao": "Alterou a Lei nº 3.461/2019.", "alerta": { "tipo": "atualizada", "texto": "Unificou os cargos de Agente e Escrivão no cargo de Oficial Investigador de Polícia." } }
+        {
+          "norma": "Código Penal (DL 2.848/1940) e CPP (DL 3.689/1941)",
+          "descricao": "Textos consolidados no Planalto."
+        },
+        {
+          "norma": "Legislação penal especial (comum a PRF Policial e PC-TO)",
+          "descricao": "Leis 8.069/90 (ECA), 8.072/90, 9.099/95, 9.455/97, 9.605/98, 10.826/03, 11.343/06, 12.037/09, 12.830/13, 13.344/16 e 13.869/19."
+        },
+        {
+          "norma": "Lei Federal nº 14.735/2023",
+          "descricao": "Lei Orgânica Nacional das Polícias Civis."
+        },
+        {
+          "norma": "Lei Estadual TO nº 3.461/2019",
+          "descricao": "Estatuto da Polícia Civil do Tocantins.",
+          "alerta": {
+            "tipo": "atualizada",
+            "texto": "Substituiu a antiga Lei nº 1.654/2006 do edital de 2014."
+          }
+        },
+        {
+          "norma": "Lei Estadual TO nº 4.653/2025 (09/04/2025)",
+          "descricao": "Alterou a Lei nº 3.461/2019.",
+          "alerta": {
+            "tipo": "atualizada",
+            "texto": "Unificou os cargos de Agente e Escrivão no cargo de Oficial Investigador de Polícia."
+          }
+        }
       ]
     },
     {
       "area": "Referências gerais (matérias não jurídicas)",
       "normas": [
-        { "norma": "Língua Portuguesa", "descricao": "Gramáticas normativas e Manual de Redação da Presidência da República (3ª edição)." },
-        { "norma": "Administração/Arquivologia (PRF Adm)", "descricao": "Lei nº 8.159/1991 e literatura clássica (Chiavenato, Paludo, Paes)." },
-        { "norma": "Física, RLM, Informática e Geopolítica", "descricao": "Mecânica clássica, lógica proposicional, documentação oficial Windows/Office/LibreOffice e IBGE/IPEA." }
+        {
+          "norma": "Língua Portuguesa",
+          "descricao": "Gramáticas normativas e Manual de Redação da Presidência da República (3ª edição)."
+        },
+        {
+          "norma": "Administração/Arquivologia (PRF Adm)",
+          "descricao": "Lei nº 8.159/1991 e literatura clássica (Chiavenato, Paludo, Paes)."
+        },
+        {
+          "norma": "Física, RLM, Informática e Geopolítica",
+          "descricao": "Mecânica clássica, lógica proposicional, documentação oficial Windows/Office/LibreOffice e IBGE/IPEA."
+        }
       ]
     }
   ]

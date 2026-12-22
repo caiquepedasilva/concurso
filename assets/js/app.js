@@ -2,7 +2,7 @@
 /* Painel de Estudos — HTML/CSS/JS puro. Dados em data/*.json (extraídos de docs/*.md). */
 
 const D = {};
-const FILES = ['concursos', 'disciplinas', 'prioridades', 'plano', 'legislacao', 'bancas', 'lacunas', 'questoes'];
+const FILES = ['concursos', 'disciplinas', 'prioridades', 'plano', 'legislacao', 'bancas', 'lacunas', 'questoes', 'recursos'];
 const $ = (s, r = document) => r.querySelector(s);
 const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const pad = n => String(n).padStart(2, '0');
@@ -26,12 +26,13 @@ const nomeFoco = f => f === 'geral' ? 'Visão geral (todos os concursos)' : (car
 /* ---------- navegação ---------- */
 const ROTAS = {
   visao: viewVisao, editais: viewEditais, prioridades: viewPrioridades, plano: viewPlano, legislacao: viewLegislacao,
-  bancas: viewBancas, simulado: viewSimulado, erros: viewErros, banco: viewBanco, progresso: viewProgresso
+  bancas: viewBancas, materiais: viewMateriais, simulado: viewSimulado, erros: viewErros, banco: viewBanco, progresso: viewProgresso
 };
-const estado = { semana: 0, edFiltro: 'todas', edSoFoco: true, sim: null, erroStatus: 'pendentes', erroDisc: '', banco: { cargo: '', disc: '', dif: '', fmt: '' } };
+const estado = { param: '', semana: 0, edFiltro: 'todas', edSoFoco: true, sim: null, erroStatus: 'pendentes', erroDisc: '', banco: { cargo: '', disc: '', dif: '', fmt: '' } };
 
 function rotaAtual() {
-  const m = location.hash.match(/^#\/([a-z]+)/);
+  const m = location.hash.match(/^#\/([a-z]+)(?:\/([a-z0-9-]+))?/);
+  estado.param = m && m[2] ? m[2] : '';
   return m && ROTAS[m[1]] ? m[1] : 'visao';
 }
 
@@ -41,6 +42,10 @@ function render() {
   const app = $('#app');
   app.innerHTML = ROTAS[r]();
   if (r === 'legislacao') filtrarLegislacao('');
+  if (r === 'materiais' && estado.param) {
+    const el = document.getElementById('mat-' + estado.param);
+    if (el) { el.open = true; el.scrollIntoView(); }
+  }
 }
 
 function montarFoco() {
@@ -60,6 +65,39 @@ function celulaCargo(d, cid, extra = '') {
   const c = d.cargos[cid];
   if (!c) return `<td class="vazio ${extra}" title="Não consta">—</td>`;
   return `<td class="${extra}" title="${esc(c.p ? 'Profundidade: ' + c.p : '')}">${esc(c.t)}${c.p ? `<small>${esc(c.p)}</small>` : ''}</td>`;
+}
+
+/* ---------- Materiais: teoria e vídeos ---------- */
+const ytURL = q => 'https://www.youtube.com/results?search_query=' + encodeURIComponent(q);
+const ROTULO_TIPO = { lei: 'Legislação oficial', oficial: 'Fonte oficial', apoio: 'Material de apoio', busca: 'Busca' };
+const ext = (url, texto) => `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(texto)}</a>`;
+function recursosHTML(id) {
+  const r = D.recursos.disciplinas[id];
+  if (!r) return '';
+  const teoria = r.teoria.map(k => D.recursos.fontes[k]).filter(Boolean)
+    .map(s => `<li>${ext(s.url, s.titulo)} ${chip(ROTULO_TIPO[s.tipo] || s.tipo)}</li>`).join('');
+  const videos = r.topicos.map(t => `<li>${esc(t.t)} — ${ext(ytURL(t.q), '▶ aulas')} · ${ext(ytURL(t.q + ' questões comentadas'), 'questões comentadas')}</li>`).join('');
+  return `<div class="recursos"><h4>Teoria e legislação</h4>${teoria ? `<ul>${teoria}</ul>` : '<p class="fonte">Sem fonte oficial cadastrada; use as buscas de vídeo abaixo.</p>'}
+    <h4>Vídeos (busca no YouTube por tópico)</h4><ul>${videos}</ul></div>`;
+}
+const linkMateriais = id => `<a href="#/materiais/${esc(id)}">Materiais de estudo</a>`;
+
+function viewMateriais() {
+  const f = foco();
+  const vis = cargos().map(c => c.id);
+  const alvo = f === 'geral' ? vis : [f];
+  const discs = D.disciplinas.disciplinas.filter(d => alvo.some(c => d.cargos[c]));
+  const provas = D.recursos.provasAnteriores.filter(p => p.cargos.some(c => alvo.includes(c)));
+  return `
+    <h2>Materiais de estudo</h2>
+    <p class="sub">Foco: <strong>${esc(nomeFoco(f))}</strong>. Teoria na fonte oficial e vídeos por tópico.</p>
+    <p class="aviso-caixa">${esc(D.recursos.aviso)}</p>
+    <h3>Provas e gabaritos anteriores</h3>
+    <p>${esc(D.recursos.provasObservacao)}</p>
+    <ul>${provas.map(p => `<li>${ext(p.url, p.titulo)} ${chip(p.banca)}</li>`).join('')}</ul>
+    <h3>Por disciplina</h3>
+    ${discs.map(d => `<details class="card mat" id="mat-${esc(d.id)}"><summary><strong>${esc(d.nome)}</strong></summary>${recursosHTML(d.id)}</details>`).join('')}
+    <p class="fonte">Os vídeos são buscas no YouTube: o painel não garante a qualidade nem a permanência de um vídeo específico.</p>`;
 }
 
 /* ---------- Visão geral ---------- */
@@ -123,6 +161,7 @@ function viewEditais() {
     <tr class="detalhe" id="det-${esc(d.id)}" hidden><td colspan="${cols.length + 2}">
       <p>${esc(d.resumo)}</p>
       ${d.legislacao ? `<p><strong>Legislação:</strong> ${esc(d.legislacao)}</p>` : ''}
+      ${recursosHTML(d.id)}
     </td></tr>`).join('');
   return `
     <h2>Editais — disciplina × concurso</h2>
@@ -165,7 +204,7 @@ function viewPrioridades() {
         const partes = vis.filter(v => d.cargos[v]).map(v => `${esc((cargoPorId(v) || {}).nome.replace(/^PC-TO — |^PRF — |^INSS — /, ''))}: ${esc(d.cargos[v].t)}`);
         return partes.length ? `<li>${esc(d.nome)} — ${partes.join(' · ')}</li>` : '';
       }).join('');
-      return `<article class="card"><h4>${esc(it.titulo)} ${elevada ? chip('elevada pelo foco', 'aviso') : ''}</h4><p>${esc(it.justificativa)}</p>${pesos ? `<ul class="pesos">${pesos}</ul>` : ''}</article>`;
+      return `<article class="card"><h4>${esc(it.titulo)} ${elevada ? chip('elevada pelo foco', 'aviso') : ''}</h4><p>${esc(it.justificativa)}</p>${pesos ? `<ul class="pesos">${pesos}</ul>` : ''}<p>${it.disciplinas.filter(id => D.recursos.disciplinas[id]).slice(0, 3).map(id => `<a href="#/materiais/${esc(id)}">Materiais: ${esc(discNome(id))}</a>`).join(' · ')}</p></article>`;
     }).join('')}</div></section>`;
   };
   return `
@@ -202,7 +241,7 @@ function viewPlano() {
       const key = `${iso}|${bi}`;
       const feito = !!ck[key];
       if (feito) feitoSemana += b.min;
-      const link = b.disc === 'simulado' ? ' <a href="#/simulado">abrir</a>' : b.disc === 'revisao' ? ' <a href="#/erros">caderno</a>' : '';
+      const link = b.disc === 'simulado' ? ' <a href="#/simulado">abrir</a>' : b.disc === 'revisao' ? ' <a href="#/erros">caderno</a>' : D.recursos.disciplinas[b.disc] ? ` <a href="#/materiais/${esc(b.disc)}">materiais</a>` : '';
       return `<li><label class="chk"><input type="checkbox" data-change="check" data-key="${esc(key)}" data-disc="${esc(b.disc)}" data-min="${b.min}" ${feito ? 'checked' : ''}>
         <span><strong>${esc(b.rotulo)}</strong><small> ${b.min} min · ${esc(discNome(b.disc))}</small>${link}</span></label></li>`;
     }).join('');
@@ -285,9 +324,10 @@ function metaQuestao(q) {
 }
 function gabaritoHTML(q) {
   const P = D.questoes.padrao;
-  return `<div class="gab"><p><strong>Gabarito: ${esc(q.gabarito)}</strong>${q.formato === 'ME' ? ' — ' + esc(q.alternativas[q.gabarito]) : q.gabarito === 'C' ? ' (Certo)' : ' (Errado)'}</p>
+  return `<div class="gab">${q.atencao ? `<p class="aviso-caixa"><strong>Conferir na lei seca:</strong> ${esc(q.atencao)}</p>` : ''}<p><strong>Gabarito: ${esc(q.gabarito)}</strong>${q.formato === 'ME' ? ' — ' + esc(q.alternativas[q.gabarito]) : q.gabarito === 'C' ? ' (Certo)' : ' (Errado)'}</p>
     <p>${esc(q.comentario)}</p>
-    <p class="fonte">Base: ${esc(q.base)} · ${esc(P.banca)} · ${esc(P.situacaoValidacao)}</p></div>`;
+    <p class="fonte">Base: ${esc(q.base)} · ${esc(P.banca)} · ${esc(P.situacaoValidacao)}</p>
+    <p>${D.recursos.disciplinas[q.disciplina] ? `<a href="#/materiais/${esc(q.disciplina)}">Estudar este assunto</a>` : ''}</p></div>`;
 }
 function filtrarQuestoes(f) {
   return QS().filter(q => (!f.cargo || q.cargos.includes(f.cargo)) && (!f.disc || q.disciplina === f.disc) && (!f.dif || q.dificuldade === f.dif) && (!f.fmt || q.formato === f.fmt));
